@@ -341,6 +341,65 @@ test('a different hour or a prior comparison case cannot inherit natal uprooting
     assert(natal.evaluate() === null, 'empty model matched a registered case');
 });
 
+const springDouble = '甲申|丙寅|甲申|庚午', springWu = '壬申|壬寅|壬午|甲辰';
+const autumnActivation = '辛巳|丙申|壬寅|庚戌', twoYin = '丙寅|庚寅|甲申|乙丑';
+const calibrationFor = (key) => modelFor(key).strengthSynthesis.yinShenConditionCalibration;
+test('two 申 clashes with month 寅 pass the example while the source limits the no-harm judgment to wood', () => {
+    const result = calibrationFor(springDouble);
+    assert(result.signals.length === 2 && new Set(result.signals.map((row) => row.structureRef)).size === 2
+        && result.signals.every((row) => row.conditionStatus === 'resolved' && row.favoredBranchActorKey === 'surface-branch:1:寅'
+            && row.fireEvidence.map((fire) => fire.symbol).join('') === '丙午'), 'wrong natal positions or surface evidence');
+    assert(result.observation.observation === 'wood-spared' && result.observation.yinActivatesShen === null
+        && result.computedRootEffect === null && result.computedClashWinner === null, 'the wood judgment was widened');
+});
+test('day 午 alone supplies surface fire in the 戰局 example without importing fortune clashes', () => {
+    const result = calibrationFor(springWu), signal = result.signals[0];
+    assert(result.signals.length === 1 && signal.fireEvidence.length === 1 && signal.fireEvidence[0].pillarIndex === 2
+        && signal.fireEvidence[0].symbol === '午' && signal.conditionStatus === 'resolved', 'fortune or hidden fire used');
+    assert(result.observation.directionComparison === 'yin-to-shen-activation-not-stated', 'context treated as direct validation');
+});
+test('the adjacent 战局 case lacks surface fire despite hidden 丙 and retains the joint pressure on wood', () => {
+    const result = calibrationFor('壬申|壬寅|壬申|辛丑');
+    assert(result.signals.length === 2 && result.signals.every((row) => row.reasonCode === 'surface-element-conditions-not-met'
+        && !row.fireEvidence.length && row.favoredBranchActorKey === null), 'fire inferred from 寅 or a reverse preference invented');
+    assert(result.observation.observation === 'wood-cannot-withstand-joint-clash' && !result.observation.uprootedRootActorKey
+        && result.computedRootEffect === null, 'joint pressure split across roots');
+});
+test('in 申 month the text explicitly activates 申 even though the 寅-month example does not match', () => {
+    const result = calibrationFor(autumnActivation), signal = result.signals[0], observation = result.observation;
+    assert(signal.reasonCode === 'target-not-month-command' && signal.favoredBranchActorKey === null
+        && observation.structureRef === signal.structureRef && observation.directionComparison === 'activation-outside-example-conditions',
+        'condition miss erased the observed direction or favored the reverse side');
+    assert(observation.rootObservation === 'source-asserted-bing-root-uprooted' && observation.uprootedRootActorKey === null
+        && result.computedRootEffect === null, 'an ambiguous 丙 root was localized');
+});
+test('only the month 寅 receives the signal when another natal 寅 clashes with the same 申', () => {
+    const result = calibrationFor(twoYin);
+    assert(result.signals.length === 2 && result.signals.find((row) => row.yinActorKey === 'surface-branch:0:寅').favoredBranchActorKey === null
+        && result.signals.find((row) => row.yinActorKey === 'surface-branch:1:寅').conditionStatus === 'resolved', 'month signal spread to a repeated branch');
+    assert(result.observation.id === 'YSC-04' && result.observation.yinActivatesShen === null, 'fire advice became a realized direction');
+});
+test('hidden-only fire does not meet the example and unknown charts may match without source calibration', () => {
+    const hidden = calibrationFor('壬申|壬寅|壬子|甲辰'), other = calibrationFor('壬申|壬寅|壬午|乙巳');
+    assert(!hidden.observation && !hidden.signals[0].fireEvidence.length && hidden.signals[0].reasonCode === 'surface-element-conditions-not-met', '藏丙 used as visible fire');
+    assert(other.signals[0].conditionStatus === 'resolved' && other.observation === null && other.computedClashWinner === null, 'near match imported authored outcome');
+    assert(calibrationFor(classical) === null, 'chart without 寅申 received calibration');
+});
+test('changed surface actors, mismatched chart snapshots and missing clash evidence suppress cached observations', () => {
+    const model = modelFor(springWu), base = model.strengthSynthesis, inv = base.contextualForcePartyMembershipInventory;
+    const evaluate = g.baziYinShenConditionCalibration.evaluate;
+    for (const key of ['visible:0:壬','surface-branch:2:午']) {
+        const result = evaluate(model, { ...base, contextualForcePartyMembershipInventory: {
+            ...inv, actorProfiles: inv.actorProfiles.filter((row) => row.actorKey !== key) } });
+        assert(result.status === 'surface-evidence-unresolved' && !result.signals.length && !result.observation, 'cached labels bypassed surface binding');
+    }
+    const evidence = model.strengthEvidence.evidence;
+    const changed = { ...model, strengthEvidence: { ...model.strengthEvidence, evidence: {
+        ...evidence, seasonalState: { ...evidence.seasonalState, monthZhi: '申' } } } };
+    assert(evaluate(changed, base).status === 'surface-evidence-unresolved', 'month snapshots disagreed silently');
+    assert(evaluate({ ...model, structures: [] }, base).status === 'clash-evidence-unresolved', 'missing structure retained a source outcome');
+});
+
 console.log(`\nQualitative Comparison Evidence tests: ${passed} passed, ${failed} failed.`);
 if (failed) process.exit(1);
 
