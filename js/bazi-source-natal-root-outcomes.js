@@ -19,11 +19,11 @@
     const positions = ['year','month','day','hour'];
     const only = (items) => items.length === 1 ? items[0] : null;
 
-    const bindClashes = (entry, model, synthesis) => {
+    const bindYinShenClashes = (pairs, model, synthesis) => {
         const contexts = rows(model.strengthEffects?.branchStructureContexts);
         const structures = rows(model.structures);
         const bindings = [];
-        for (const [shen, yin] of entry.pairs) {
+        for (const [shen, yin] of pairs) {
             const actors = [[shen,'申'], [yin,'寅']];
             if (!actors.every(([index, zhi]) => review.bindChartActor(`surface-branch:${index}:${zhi}`, model, synthesis))) return null;
             const matches = contexts.filter((item) => item.relationCode === 'BRANCH_SIX_CLASH'
@@ -83,7 +83,7 @@
             localClashForce: status === 'verified-source-weak-clash' ? 'source-asserted-ineffective' : null,
             rootOutcome, finalStrength: null
         });
-        const clashes = bindClashes(entry, model, synthesis);
+        const clashes = bindYinShenClashes(entry.pairs, model, synthesis);
         if (!clashes) return result('clash-identity-unresolved');
         if (entry.outcome === 'weak-clash') {
             if (!review.bindChartActor('visible:3:丙', model, synthesis)) return result('covering-stem-unresolved', clashes);
@@ -92,5 +92,5 @@
         const root = bindJiaRoot(entry, model, synthesis, clashes);
         return root ? result('verified-source-uprooted', clashes, root) : result('root-evidence-unresolved', clashes);
     };
-    g.baziSourceNatalRootOutcomes = freeze({ installed: true, cases, evaluate });
+    g.baziSourceNatalRootOutcomes = freeze({ installed: true, cases, evaluate, bindYinShenClashes });
 })(typeof window !== 'undefined' ? window : globalThis);
