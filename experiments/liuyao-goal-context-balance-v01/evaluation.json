@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "N1",
+    "group": "background",
+    "text": "庭前我把租房发票交齐了，房东起诉我拆隔断这案子会对我有利么",
+    "multi": false,
+    "route": "litigation_outcome",
+    "spans": [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "庭前我把租房发票交齐了",
+        "role": "background",
+        "goal": null
+      },
+      {
+        "start": 12,
+        "end": 29,
+        "text": "房东起诉我拆隔断这案子会对我有利么",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N2",
+    "group": "background",
+    "text": "木材行拖我的仓储费有望收回来吗，搬货清单我已经核实了",
+    "multi": false,
+    "route": "debt_collection",
+    "spans": [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "木材行拖我的仓储费有望收回来吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "搬货清单我已经核实了",
+        "role": "background",
+        "goal": null
+      }
+    ]
+  },
+  {
+    "id": "N3",
+    "group": "background",
+    "text": "儿子去外地学摄影了，他愿不愿回我昨晚发的合照",
+    "multi": false,
+    "route": "person_contact_response",
+    "spans": [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "儿子去外地学摄影了",
+        "role": "background",
+        "goal": null
+      },
+      {
+        "start": 10,
+        "end": 22,
+        "text": "他愿不愿回我昨晚发的合照",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N4",
+    "group": "background",
+    "text": "广播站会提我当播音组长吗，我今年刚拿到业务标兵",
+    "multi": false,
+    "route": "position_advancement",
+    "spans": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "广播站会提我当播音组长吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "text": "我今年刚拿到业务标兵",
+        "role": "background",
+        "goal": null
+      }
+    ]
+  },
+  {
+    "id": "N5",
+    "group": "background",
+    "text": "值班员记下了我的号码，昨天落在体操馆的雨裤还找得回不",
+    "multi": false,
+    "route": "lost_property_recovery",
+    "spans": [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "值班员记下了我的号码",
+        "role": "background",
+        "goal": null
+      },
+      {
+        "start": 11,
+        "end": 26,
+        "text": "昨天落在体操馆的雨裤还找得回不",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N6",
+    "group": "background",
+    "text": "正月到南昌见表姐能成行么，改签的钱我已经交了",
+    "multi": false,
+    "route": "travel_execution",
+    "spans": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "正月到南昌见表姐能成行么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 13,
+        "end": 22,
+        "text": "改签的钱我已经交了",
+        "role": "background",
+        "goal": null
+      }
+    ]
+  },
+  {
+    "id": "N7",
+    "group": "excluded",
+    "text": "合不合格这会儿先不提，女儿这回英语统测会排在年级前八名吗",
+    "multi": false,
+    "route": "exam_rank_result",
+    "spans": [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "合不合格这会儿先不提",
+        "role": "excluded",
+        "goal": null
+      },
+      {
+        "start": 11,
+        "end": 28,
+        "text": "女儿这回英语统测会排在年级前八名吗",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N8",
+    "group": "excluded",
+    "text": "换部门以后我的固定薪资会涨一档么，至于主管会不会走我不打算看",
+    "multi": false,
+    "route": "income_salary",
+    "spans": [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "换部门以后我的固定薪资会涨一档么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "text": "至于主管会不会走我不打算看",
+        "role": "excluded",
+        "goal": null
+      }
+    ]
+  },
+  {
+    "id": "N9",
+    "group": "excluded",
+    "text": "我没想占通勤顺不顺，只是想问地铁维修员的岗位会录我吗",
+    "multi": false,
+    "route": "job_application_outcome",
+    "spans": [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "我没想占通勤顺不顺",
+        "role": "excluded",
+        "goal": null
+      },
+      {
+        "start": 10,
+        "end": 26,
+        "text": "只是想问地铁维修员的岗位会录我吗",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N10",
+    "group": "excluded",
+    "text": "旧货会上那对戏曲锣我能买下来么，买回来是否能转手赚钱就免了",
+    "multi": false,
+    "route": "item_purchase",
+    "spans": [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "旧货会上那对戏曲锣我能买下来么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 16,
+        "end": 29,
+        "text": "买回来是否能转手赚钱就免了",
+        "role": "excluded",
+        "goal": null
+      }
+    ]
+  },
+  {
+    "id": "N11",
+    "group": "excluded",
+    "text": "先把住宿的问题放一边，周五去轮渡站的末班公交会临时停开吗",
+    "multi": false,
+    "route": "travel_disruption_transport",
+    "spans": [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "先把住宿的问题放一边",
+        "role": "excluded",
+        "goal": null
+      },
+      {
+        "start": 11,
+        "end": 28,
+        "text": "周五去轮渡站的末班公交会临时停开吗",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N12",
+    "group": "excluded",
+    "text": "孩子刚考的无线电操作资格能过吗，他以后去哪儿工作这一回不问",
+    "multi": false,
+    "route": "qualification_exam_outcome",
+    "spans": [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "孩子刚考的无线电操作资格能过吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 16,
+        "end": 29,
+        "text": "他以后去哪儿工作这一回不问",
+        "role": "excluded",
+        "goal": null
+      }
+    ]
+  },
+  {
+    "id": "N13",
+    "group": "restatement",
+    "text": "水电班拖的脚手架租金还能收吗？我想知道那笔钱到头来还拿不拿得回",
+    "multi": false,
+    "route": "debt_collection",
+    "spans": [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "水电班拖的脚手架租金还能收吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 15,
+        "end": 31,
+        "text": "我想知道那笔钱到头来还拿不拿得回",
+        "role": "restatement",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N14",
+    "group": "restatement",
+    "text": "法院会站在我们物业业主这边吗，就停车位那起官司来说我们能赢不",
+    "multi": false,
+    "route": "litigation_outcome",
+    "spans": [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "法院会站在我们物业业主这边吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 15,
+        "end": 30,
+        "text": "就停车位那起官司来说我们能赢不",
+        "role": "restatement",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N15",
+    "group": "restatement",
+    "text": "领唱的位置这次轮得到我吗？意思是我这个普通团员能不能升上去",
+    "multi": false,
+    "route": "position_advancement",
+    "spans": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "领唱的位置这次轮得到我吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 13,
+        "end": 29,
+        "text": "意思是我这个普通团员能不能升上去",
+        "role": "restatement",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N16",
+    "group": "restatement",
+    "text": "我会收到妹妹做的那本相册吗，她托人带的册子能到我这儿不",
+    "multi": false,
+    "route": "receive_item",
+    "spans": [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "我会收到妹妹做的那本相册吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 14,
+        "end": 27,
+        "text": "她托人带的册子能到我这儿不",
+        "role": "restatement",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N17",
+    "group": "restatement",
+    "text": "我的护膝丢在球场还能找着不，有什么希望再把那副护具拿回来",
+    "multi": false,
+    "route": "lost_property_recovery",
+    "spans": [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "我的护膝丢在球场还能找着不",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 14,
+        "end": 28,
+        "text": "有什么希望再把那副护具拿回来",
+        "role": "restatement",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N18",
+    "group": "restatement",
+    "text": "哥哥会回覆我寄给他的贺年卡么，他会捎个回音给我吗",
+    "multi": false,
+    "route": "person_contact_response",
+    "spans": [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "哥哥会回覆我寄给他的贺年卡么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "text": "他会捎个回音给我吗",
+        "role": "restatement",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N19",
+    "group": "related",
+    "text": "装修协会告我侵权最后判谁赢，他们没付的设计尾款还能要回几成",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "装修协会告我侵权最后判谁赢",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 14,
+        "end": 29,
+        "text": "他们没付的设计尾款还能要回几成",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N20",
+    "group": "related",
+    "text": "明早往博物馆的参观行程走得成么，馆里正在招的编目岗位会录用我吗",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "明早往博物馆的参观行程走得成么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 16,
+        "end": 31,
+        "text": "馆里正在招的编目岗位会录用我吗",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N21",
+    "group": "related",
+    "text": "堂妹去培训的学费肯还给我吗，我自己的导览员证能考过么",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "堂妹去培训的学费肯还给我吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 14,
+        "end": 26,
+        "text": "我自己的导览员证能考过么",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N22",
+    "group": "related",
+    "text": "厂里这次会不会提我做段长，新一季岗位工资调不调",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "厂里这次会不会提我做段长",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "text": "新一季岗位工资调不调",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N23",
+    "group": "related",
+    "text": "调解以前丈夫会给我回信么，我跟中介那场纠纷仲裁会判我赢吗",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "调解以前丈夫会给我回信么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 13,
+        "end": 28,
+        "text": "我跟中介那场纠纷仲裁会判我赢吗",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N24",
+    "group": "related",
+    "text": "从球队辞职后欠我的奖金能不能兑现，去中学应聘体育老师能不能进",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "从球队辞职后欠我的奖金能不能兑现",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "text": "去中学应聘体育老师能不能进",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N25",
+    "group": "same",
+    "text": "修打印机那笔预付款讨得回来吗，送投影仪过去垫的保管费也能追回来么",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "修打印机那笔预付款讨得回来吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "text": "送投影仪过去垫的保管费也能追回来么",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N26",
+    "group": "same",
+    "text": "放在戏楼的藤箱有可能找回来吗，上个月在澡堂忘的梳子呢",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "放在戏楼的藤箱有可能找回来吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 15,
+        "end": 26,
+        "text": "上个月在澡堂忘的梳子呢",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N27",
+    "group": "same",
+    "text": "申请海边的巡线工能录我吗，山上的维修工会不会聘我",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "申请海边的巡线工能录我吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 13,
+        "end": 24,
+        "text": "山上的维修工会不会聘我",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N28",
+    "group": "same",
+    "text": "傍晚去温州那次航班会不会拖点，周末回程那班晚不晚点",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "傍晚去温州那次航班会不会拖点",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "text": "周末回程那班晚不晚点",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N29",
+    "group": "same",
+    "text": "我期中考试能排班里第一么，同桌在隔壁竞赛班能排第一么",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "我期中考试能排班里第一么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 13,
+        "end": 26,
+        "text": "同桌在隔壁竞赛班能排第一么",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N30",
+    "group": "same",
+    "text": "我的藏书案会赢吗，弟弟的噪声官司会不会赢",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "我的藏书案会赢吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 9,
+        "end": 20,
+        "text": "弟弟的噪声官司会不会赢",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N31",
+    "group": "mixed",
+    "text": "调岗手续已经签了，我有希望升做车间副主任么，新年发的稳岗奖有我吗",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "调岗手续已经签了",
+        "role": "background",
+        "goal": null
+      },
+      {
+        "start": 9,
+        "end": 21,
+        "text": "我有希望升做车间副主任么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "text": "新年发的稳岗奖有我吗",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N32",
+    "group": "mixed",
+    "text": "我父亲肯回我发的语音不，我是说他会不会给我个答复，他告邻居那桩排水纠纷最后会赢么",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "我父亲肯回我发的语音不",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 12,
+        "end": 24,
+        "text": "我是说他会不会给我个答复",
+        "role": "restatement",
+        "goal": 1
+      },
+      {
+        "start": 25,
+        "end": 40,
+        "text": "他告邻居那桩排水纠纷最后会赢么",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N33",
+    "group": "mixed",
+    "text": "该不该换工作先不请你看，我这次能升为部门经理么，以前压着的车补欠款能讨回不",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "该不该换工作先不请你看",
+        "role": "excluded",
+        "goal": null
+      },
+      {
+        "start": 12,
+        "end": 23,
+        "text": "我这次能升为部门经理么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 24,
+        "end": 37,
+        "text": "以前压着的车补欠款能讨回不",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N34",
+    "group": "mixed",
+    "text": "去嘉兴参加同学会能成行不，回来的通宵客车会停班么，会费我已经汇了",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "去嘉兴参加同学会能成行不",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 13,
+        "end": 24,
+        "text": "回来的通宵客车会停班么",
+        "role": "request",
+        "goal": 2
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "text": "会费我已经汇了",
+        "role": "background",
+        "goal": null
+      }
+    ]
+  },
+  {
+    "id": "N35",
+    "group": "mixed",
+    "text": "考核能在班级榜前五吗，也就是这回能否排进前五名，姐姐会回我昨天的短信吗",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "考核能在班级榜前五吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 11,
+        "end": 23,
+        "text": "也就是这回能否排进前五名",
+        "role": "restatement",
+        "goal": 1
+      },
+      {
+        "start": 24,
+        "end": 35,
+        "text": "姐姐会回我昨天的短信吗",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N36",
+    "group": "mixed",
+    "text": "能到手套店当裁料员吗，小时工资先搁一边，我留在工坊的皮围裙还有着落吗",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "能到手套店当裁料员吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 11,
+        "end": 19,
+        "text": "小时工资先搁一边",
+        "role": "excluded",
+        "goal": null
+      },
+      {
+        "start": 20,
+        "end": 34,
+        "text": "我留在工坊的皮围裙还有着落吗",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N37",
+    "group": "joined",
+    "text": "人事科上午找过我我只想知道下回发薪底薪涨不涨",
+    "multi": false,
+    "route": "income_salary",
+    "spans": [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "人事科上午找过我",
+        "role": "background",
+        "goal": null
+      },
+      {
+        "start": 8,
+        "end": 22,
+        "text": "我只想知道下回发薪底薪涨不涨",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N38",
+    "group": "joined",
+    "text": "县城会不会下雨先不管我到底能不能去看望老同学",
+    "multi": false,
+    "route": "travel_execution",
+    "spans": [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "县城会不会下雨先不管",
+        "role": "excluded",
+        "goal": null
+      },
+      {
+        "start": 10,
+        "end": 22,
+        "text": "我到底能不能去看望老同学",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N39",
+    "group": "joined",
+    "text": "我儿子这次会考在学校能不能排头三名也就是成绩能否进前三",
+    "multi": false,
+    "route": "exam_rank_result",
+    "spans": [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "我儿子这次会考在学校能不能排头三名",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "也就是成绩能否进前三",
+        "role": "restatement",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N40",
+    "group": "joined",
+    "text": "他们愿意请我当校对吗还有上个项目的印刷费能追回来吗",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "他们愿意请我当校对吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 10,
+        "end": 25,
+        "text": "还有上个项目的印刷费能追回来吗",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N41",
+    "group": "joined",
+    "text": "这次我能把执业证考下来吗顺便问我老婆的语音会不会回",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "这次我能把执业证考下来吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 12,
+        "end": 25,
+        "text": "顺便问我老婆的语音会不会回",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N42",
+    "group": "joined",
+    "text": "画室欠的颜料费肯还我么还想看我借给布料铺的运费能不能拿回来",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "画室欠的颜料费肯还我么",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 11,
+        "end": 29,
+        "text": "还想看我借给布料铺的运费能不能拿回来",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N43",
+    "group": "plain",
+    "text": "搬家以后半年里我手头的经济状况会好转么",
+    "multi": false,
+    "route": "financial_fortune",
+    "spans": [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "搬家以后半年里我手头的经济状况会好转么",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N44",
+    "group": "plain",
+    "text": "我参加消防演练得的那笔奖金会发放吗",
+    "multi": false,
+    "route": "income_bonus",
+    "spans": [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "我参加消防演练得的那笔奖金会发放吗",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N45",
+    "group": "plain",
+    "text": "我和妻子两地分居以后婚姻会走向哪里",
+    "multi": false,
+    "route": "marital_relationship",
+    "spans": [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "我和妻子两地分居以后婚姻会走向哪里",
+        "role": "request",
+        "goal": 1
+      }
+    ]
+  },
+  {
+    "id": "N46",
+    "group": "plain",
+    "text": "孩子的班级名次能不能往前走；我今年调职后会不会加薪",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "孩子的班级名次能不能往前走",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 14,
+        "end": 25,
+        "text": "我今年调职后会不会加薪",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N47",
+    "group": "plain",
+    "text": "这家文具摊周末生意怎样；隔壁修鞋摊欠我的工具钱能要来么",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "这家文具摊周末生意怎样",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 12,
+        "end": 27,
+        "text": "隔壁修鞋摊欠我的工具钱能要来么",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  },
+  {
+    "id": "N48",
+    "group": "plain",
+    "text": "今年能和未婚夫领证吗；书局应聘有没有我",
+    "multi": true,
+    "route": null,
+    "spans": [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "今年能和未婚夫领证吗",
+        "role": "request",
+        "goal": 1
+      },
+      {
+        "start": 11,
+        "end": 19,
+        "text": "书局应聘有没有我",
+        "role": "request",
+        "goal": 2
+      }
+    ]
+  }
+]
