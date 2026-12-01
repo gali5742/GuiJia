@@ -28,6 +28,14 @@
             yinActivatesShen: null, uprootedRootActorKey: null }
     ]);
 
+    const verifiedSurface = (chartKey, model, synthesis) => {
+        const surface = scope.buildExplicitPillarSurfaceSnapshot(model);
+        const pillars = chartKey.split('|');
+        return surface.complete && surface.pillars.every(({gan,zhi,pillarIndex: i}) => gan + zhi === pillars[i]
+            && review.bindChartActor(`${i === 2 ? 'daymaster' : 'visible'}:${i}:${gan}`, model, synthesis)
+            && review.bindChartActor(`surface-branch:${i}:${zhi}`, model, synthesis));
+    };
+
     const evaluate = (model = {}, synthesis = {}) => {
         const chartKey = charts.buildStructuredChartKey(model, synthesis);
         if (!chartKey) return null;
@@ -40,10 +48,7 @@
         const result = (status, signals = [], observation = null) => freeze({
             chartKey, status, signals, observation, sourceUrl, computedClashWinner: null, computedRootEffect: null
         });
-        const surface = scope.buildExplicitPillarSurfaceSnapshot(model);
-        if (!surface.complete || !surface.pillars.every(({gan,zhi,pillarIndex: i}) => gan + zhi === pillars[i]
-            && review.bindChartActor(`${i === 2 ? 'daymaster' : 'visible'}:${i}:${gan}`, model, synthesis)
-            && review.bindChartActor(`surface-branch:${i}:${zhi}`, model, synthesis))) return result('surface-evidence-unresolved');
+        if (!verifiedSurface(chartKey, model, synthesis)) return result('surface-evidence-unresolved');
         const clashes = natal.bindYinShenClashes(pairs, model, synthesis);
         if (!clashes) return result('clash-evidence-unresolved');
         const signals = pairs.map(([shen, yin], index) => {
@@ -68,5 +73,5 @@
         }
         return result('evaluated', signals, observation);
     };
-    g.baziYinShenConditionCalibration = freeze({ installed: true, evaluate });
+    g.baziYinShenConditionCalibration = freeze({ installed: true, evaluate, verifiedSurface });
 })(typeof window !== 'undefined' ? window : globalThis);

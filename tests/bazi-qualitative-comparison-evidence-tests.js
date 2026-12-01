@@ -400,6 +400,63 @@ test('changed surface actors, mismatched chart snapshots and missing clash evide
     assert(evaluate({ ...model, structures: [] }, base).status === 'clash-evidence-unresolved', 'missing structure retained a source outcome');
 });
 
+const warmFirst = '甲申|丙子|庚辰|戊寅', warmSecond = '己酉|丙子|庚辰|甲申', haiRescue = '壬申|辛亥|辛酉|庚寅';
+const fireReview = g.baziNatalFireRootComparison.evaluate;
+test('the 寒暖 first chart binds the active root of month 丙 to hour 寅 under the year-hour clash', () => {
+    const base = modelFor(warmFirst).strengthSynthesis, result = base.natalFireRootComparison;
+    assert(result.status === 'verified-natal-fire-root-in-use' && result.rootUse.anchorActorKey === 'visible:1:丙'
+        && result.rootUse.inventoryRootActorKey === 'hidden:3:寅:丙:1' && result.rootUse.evidenceRecordIds.length
+        && result.rootUse.effectiveState === 'effective' && result.clash.shenActorKey === 'surface-branch:0:申'
+        && result.clash.yinActorKey === result.rootUse.bearingBranchActorKey, 'wrong holder, branch or hidden correspondence');
+    assert(result.evidence.some((span) => span.passage === 'second' && span.referent === 'first')
+        && result.foundation.rootEffectivenessClassification === null && base.rootActorStates.every((row) => row.effectiveState === null)
+        && result.finalStrength === null, 'paired provenance or scoped outcome lost');
+});
+test('the second chart has a visible 丙 with neither exact nor same-element natal roots', () => {
+    const result = modelFor(warmSecond).strengthSynthesis.natalFireRootComparison;
+    assert(result.status === 'verified-no-natal-fire-root' && result.foundation.actorKey === 'visible:1:丙'
+        && result.foundation.exactRootPresence === 'absent' && result.foundation.sameElementRootPresence === 'absent'
+        && result.rootUse === null && result.clash === null && result.evidence.every((span) => span.referent === 'second'), 'fortune or preceding root imported');
+});
+test('absence requires all four pillars of hidden evidence and rejects both injected fortune 丁 and conflicting evidence', () => {
+    const model = modelFor(warmSecond), base = model.strengthSynthesis, bridge = base.qianliQuantitySemanticBridgeInventory;
+    const all = bridge.hiddenModifierInventory;
+    for (const changed of [null, [], all.slice(1), [...all, all[0]], [...all, { ...all[0], gan: '丁', wuxing: '火', zhi: '戌' }]]) {
+        assert(fireReview(model, { ...base, qianliQuantitySemanticBridgeInventory: { ...bridge, hiddenModifierInventory: changed } })
+            .status === 'foundation-evidence-unresolved', 'unverified absence certified');
+    }
+    const inv = base.contextualForcePartyMembershipInventory;
+    const forged = { ...inv.evidenceRecords.find((row) => row.sourceScope === 'hidden-modifier'), gan: '丁', wuxing: '火' };
+    const result = fireReview(model, { ...base, contextualForcePartyMembershipInventory: { ...inv, evidenceRecords: [...inv.evidenceRecords,forged] } });
+    assert(result.status === 'source-inventory-disagreement', 'contradictory fire ignored');
+});
+test('missing or duplicate year-hour clash and missing hidden-root identity prevent positive root use', () => {
+    const model = modelFor(warmFirst), base = model.strengthSynthesis, effects = model.strengthEffects;
+    const contexts = effects.branchStructureContexts, clash = contexts.find((row) => row.relationCode === 'BRANCH_SIX_CLASH');
+    for (const changed of [contexts.filter((row) => row !== clash), [...contexts,clash]]) {
+        assert(fireReview({ ...model, strengthEffects: { ...effects, branchStructureContexts: changed } }, base)
+            .status === 'clash-evidence-unresolved', 'missing or ambiguous activation accepted');
+    }
+    const inv = base.contextualForcePartyMembershipInventory;
+    const result = fireReview(model, { ...base, contextualForcePartyMembershipInventory: { ...inv,
+        actorProfiles: inv.actorProfiles.filter((row) => row.actorKey !== 'hidden:3:寅:丙:1') } });
+    assert(result.status === 'hidden-actor-unresolved' && result.rootUse === null, 'cached positive root bypassed actor identity');
+});
+test('亥解申冲 requires the natal clash and exact 寅亥 harmony and establishes only a branch rescue', () => {
+    const model = modelFor(haiRescue), base = model.strengthSynthesis, result = base.natalFireRootComparison;
+    assert(result.status === 'verified-branch-rescue' && result.rescue.rescuer === 'surface-branch:1:亥'
+        && result.rescue.beneficiary === 'surface-branch:3:寅' && result.rootUse === null && result.foundation === null, 'rescue distributed over hidden stems');
+    for (const ref of [result.clash.structureRef, result.rescue.harmonyStructureRef]) {
+        assert(fireReview({ ...model, structures: model.structures.filter((row) => row.id !== ref) }, base)
+            .status === 'rescue-structure-unresolved', 'cached rescue or partial structure accepted');
+    }
+});
+test('near-matches and other distant clashes receive no imported fire-root or rescue judgment', () => {
+    for (const key of ['甲申|丙子|庚辰|丙寅', fourJia, autumnActivation, springWu]) {
+        assert(modelFor(key).strengthSynthesis.natalFireRootComparison === null, 'case-specific judgment generalized');
+    }
+});
+
 console.log(`\nQualitative Comparison Evidence tests: ${passed} passed, ${failed} failed.`);
 if (failed) process.exit(1);
 
