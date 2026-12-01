@@ -1,0 +1,611 @@
+{
+  "source": "b813d649262e941e511423ca0878c531c8f702b9",
+  "weightDigest": "996b45028d07c6a00d5f77d0e7d760df2210650abfeb508dfedef5f6e9d5b735",
+  "stats": {
+    "fresh": {
+      "all": {
+        "single": 36,
+        "multi": 24,
+        "known": 36,
+        "retained": {
+          "falseStop": 16,
+          "miss": 8,
+          "multiSelected": 5,
+          "correct": 14,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 13,
+          "miss": 12,
+          "multiSelected": 9,
+          "correct": 15,
+          "used": 34
+        },
+        "control": {
+          "falseStop": 6,
+          "miss": 12,
+          "multiSelected": 9,
+          "correct": 20,
+          "used": 46
+        },
+        "requests": {
+          "falseStop": 2,
+          "miss": 11,
+          "multiSelected": 8,
+          "correct": 23,
+          "used": 52
+        },
+        "referents": {
+          "falseStop": 6,
+          "miss": 7,
+          "multiSelected": 5,
+          "correct": 21,
+          "used": 32
+        },
+        "combined": {
+          "falseStop": 2,
+          "miss": 7,
+          "multiSelected": 5,
+          "correct": 23,
+          "used": 41
+        }
+      },
+      "same": {
+        "single": 12,
+        "multi": 0,
+        "known": 12,
+        "retained": {
+          "falseStop": 6,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 5,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 1,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 8,
+          "used": 12
+        },
+        "control": {
+          "falseStop": 1,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 8,
+          "used": 12
+        },
+        "requests": {
+          "falseStop": 2,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 8,
+          "used": 11
+        },
+        "referents": {
+          "falseStop": 2,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 8,
+          "used": 6
+        },
+        "combined": {
+          "falseStop": 2,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 8,
+          "used": 6
+        }
+      },
+      "ref": {
+        "single": 0,
+        "multi": 12,
+        "known": 0,
+        "retained": {
+          "falseStop": 0,
+          "miss": 3,
+          "multiSelected": 2,
+          "correct": 0,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 0,
+          "miss": 11,
+          "multiSelected": 8,
+          "correct": 0,
+          "used": 10
+        },
+        "control": {
+          "falseStop": 0,
+          "miss": 11,
+          "multiSelected": 8,
+          "correct": 0,
+          "used": 10
+        },
+        "requests": {
+          "falseStop": 0,
+          "miss": 10,
+          "multiSelected": 7,
+          "correct": 0,
+          "used": 9
+        },
+        "referents": {
+          "falseStop": 0,
+          "miss": 7,
+          "multiSelected": 5,
+          "correct": 0,
+          "used": 4
+        },
+        "combined": {
+          "falseStop": 0,
+          "miss": 7,
+          "multiSelected": 5,
+          "correct": 0,
+          "used": 4
+        }
+      },
+      "outcome": {
+        "single": 0,
+        "multi": 12,
+        "known": 0,
+        "retained": {
+          "falseStop": 0,
+          "miss": 5,
+          "multiSelected": 3,
+          "correct": 0,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 0,
+          "miss": 1,
+          "multiSelected": 1,
+          "correct": 0,
+          "used": 10
+        },
+        "control": {
+          "falseStop": 0,
+          "miss": 1,
+          "multiSelected": 1,
+          "correct": 0,
+          "used": 10
+        },
+        "requests": {
+          "falseStop": 0,
+          "miss": 1,
+          "multiSelected": 1,
+          "correct": 0,
+          "used": 10
+        },
+        "referents": {
+          "falseStop": 0,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 0,
+          "used": 9
+        },
+        "combined": {
+          "falseStop": 0,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 0,
+          "used": 9
+        }
+      },
+      "fact": {
+        "single": 12,
+        "multi": 0,
+        "known": 12,
+        "retained": {
+          "falseStop": 2,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 7,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 3,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 6,
+          "used": 1
+        },
+        "control": {
+          "falseStop": 2,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 7,
+          "used": 7
+        },
+        "requests": {
+          "falseStop": 0,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 8,
+          "used": 12
+        },
+        "referents": {
+          "falseStop": 1,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 8,
+          "used": 6
+        },
+        "combined": {
+          "falseStop": 0,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 8,
+          "used": 12
+        }
+      },
+      "excluded": {
+        "single": 12,
+        "multi": 0,
+        "known": 12,
+        "retained": {
+          "falseStop": 8,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 2,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 9,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 1,
+          "used": 1
+        },
+        "control": {
+          "falseStop": 3,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 5,
+          "used": 7
+        },
+        "requests": {
+          "falseStop": 0,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 7,
+          "used": 10
+        },
+        "referents": {
+          "falseStop": 3,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 5,
+          "used": 7
+        },
+        "combined": {
+          "falseStop": 0,
+          "miss": 0,
+          "multiSelected": 0,
+          "correct": 7,
+          "used": 10
+        }
+      }
+    },
+    "crossed": {
+      "all": {
+        "single": 24,
+        "multi": 24,
+        "known": 24,
+        "retained": {
+          "falseStop": 13,
+          "miss": 7,
+          "multiSelected": 6,
+          "correct": 10,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 1,
+          "miss": 7,
+          "multiSelected": 6,
+          "correct": 19,
+          "used": 40
+        },
+        "control": {
+          "falseStop": 1,
+          "miss": 7,
+          "multiSelected": 6,
+          "correct": 19,
+          "used": 40
+        },
+        "requests": {
+          "falseStop": 2,
+          "miss": 7,
+          "multiSelected": 6,
+          "correct": 18,
+          "used": 37
+        },
+        "referents": {
+          "falseStop": 7,
+          "miss": 7,
+          "multiSelected": 6,
+          "correct": 15,
+          "used": 21
+        },
+        "combined": {
+          "falseStop": 8,
+          "miss": 7,
+          "multiSelected": 6,
+          "correct": 14,
+          "used": 19
+        }
+      }
+    },
+    "factor": {
+      "all": {
+        "single": 24,
+        "multi": 24,
+        "known": 24,
+        "retained": {
+          "falseStop": 6,
+          "miss": 12,
+          "multiSelected": 6,
+          "correct": 10,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 8,
+          "miss": 8,
+          "multiSelected": 4,
+          "correct": 8,
+          "used": 17
+        },
+        "control": {
+          "falseStop": 7,
+          "miss": 9,
+          "multiSelected": 5,
+          "correct": 9,
+          "used": 25
+        },
+        "requests": {
+          "falseStop": 7,
+          "miss": 11,
+          "multiSelected": 7,
+          "correct": 9,
+          "used": 28
+        },
+        "referents": {
+          "falseStop": 6,
+          "miss": 9,
+          "multiSelected": 5,
+          "correct": 10,
+          "used": 20
+        },
+        "combined": {
+          "falseStop": 6,
+          "miss": 11,
+          "multiSelected": 7,
+          "correct": 10,
+          "used": 23
+        }
+      }
+    },
+    "goals": {
+      "all": {
+        "single": 21,
+        "multi": 21,
+        "known": 21,
+        "retained": {
+          "falseStop": 11,
+          "miss": 4,
+          "multiSelected": 3,
+          "correct": 6,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 17,
+          "miss": 3,
+          "multiSelected": 3,
+          "correct": 3,
+          "used": 19
+        },
+        "control": {
+          "falseStop": 11,
+          "miss": 3,
+          "multiSelected": 3,
+          "correct": 4,
+          "used": 26
+        },
+        "requests": {
+          "falseStop": 8,
+          "miss": 3,
+          "multiSelected": 3,
+          "correct": 5,
+          "used": 24
+        },
+        "referents": {
+          "falseStop": 11,
+          "miss": 2,
+          "multiSelected": 2,
+          "correct": 4,
+          "used": 23
+        },
+        "combined": {
+          "falseStop": 8,
+          "miss": 2,
+          "multiSelected": 2,
+          "correct": 5,
+          "used": 22
+        }
+      }
+    },
+    "related": {
+      "all": {
+        "single": 25,
+        "multi": 23,
+        "known": 22,
+        "retained": {
+          "falseStop": 6,
+          "miss": 9,
+          "multiSelected": 4,
+          "correct": 9,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 9,
+          "miss": 7,
+          "multiSelected": 3,
+          "correct": 7,
+          "used": 15
+        },
+        "control": {
+          "falseStop": 8,
+          "miss": 9,
+          "multiSelected": 3,
+          "correct": 7,
+          "used": 27
+        },
+        "requests": {
+          "falseStop": 7,
+          "miss": 11,
+          "multiSelected": 3,
+          "correct": 8,
+          "used": 29
+        },
+        "referents": {
+          "falseStop": 8,
+          "miss": 9,
+          "multiSelected": 3,
+          "correct": 7,
+          "used": 27
+        },
+        "combined": {
+          "falseStop": 7,
+          "miss": 11,
+          "multiSelected": 3,
+          "correct": 8,
+          "used": 29
+        }
+      }
+    },
+    "focus": {
+      "all": {
+        "single": 62,
+        "multi": 8,
+        "known": 56,
+        "retained": {
+          "falseStop": 2,
+          "miss": 2,
+          "multiSelected": 2,
+          "correct": 47,
+          "used": 0
+        },
+        "previous": {
+          "falseStop": 5,
+          "miss": 1,
+          "multiSelected": 1,
+          "correct": 44,
+          "used": 9
+        },
+        "control": {
+          "falseStop": 5,
+          "miss": 1,
+          "multiSelected": 1,
+          "correct": 44,
+          "used": 20
+        },
+        "requests": {
+          "falseStop": 4,
+          "miss": 1,
+          "multiSelected": 1,
+          "correct": 45,
+          "used": 28
+        },
+        "referents": {
+          "falseStop": 5,
+          "miss": 1,
+          "multiSelected": 1,
+          "correct": 44,
+          "used": 19
+        },
+        "combined": {
+          "falseStop": 4,
+          "miss": 1,
+          "multiSelected": 1,
+          "correct": 45,
+          "used": 27
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "old": {
+      "role": {
+        "background": {
+          "n": 12,
+          "exact": 10,
+          "binaryCorrect": 10
+        },
+        "excluded": {
+          "n": 12,
+          "exact": 8,
+          "binaryCorrect": 9
+        },
+        "mention": {
+          "n": 48,
+          "exact": 48,
+          "binaryCorrect": 48
+        }
+      },
+      "link": {
+        "same": {
+          "n": 12,
+          "binaryCorrect": 11,
+          "fineCorrect": 11
+        },
+        "ref": {
+          "n": 12,
+          "binaryCorrect": 0,
+          "fineCorrect": 0
+        },
+        "outcome": {
+          "n": 12,
+          "binaryCorrect": 10,
+          "fineCorrect": 0
+        }
+      }
+    },
+    "next": {
+      "role": {
+        "background": {
+          "n": 12,
+          "exact": 12,
+          "binaryCorrect": 12
+        },
+        "excluded": {
+          "n": 12,
+          "exact": 10,
+          "binaryCorrect": 11
+        },
+        "mention": {
+          "n": 48,
+          "exact": 48,
+          "binaryCorrect": 48
+        }
+      },
+      "link": {
+        "same": {
+          "n": 12,
+          "binaryCorrect": 9,
+          "fineCorrect": 9
+        },
+        "ref": {
+          "n": 12,
+          "binaryCorrect": 4,
+          "fineCorrect": 4
+        },
+        "outcome": {
+          "n": 12,
+          "binaryCorrect": 12,
+          "fineCorrect": 9
+        }
+      }
+    }
+  },
+  "retain": false,
+  "run": "https://github.com/gali5742/GuiJia/actions/runs/46646703633"
+}
