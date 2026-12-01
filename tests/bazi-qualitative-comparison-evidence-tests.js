@@ -457,6 +457,59 @@ test('near-matches and other distant clashes receive no imported fire-root or re
     }
 });
 
+const shenActivatesYin = '丁卯|辛亥|丙寅|丙申', distantSeal = '辛卯|丙申|癸卯|甲寅';
+const compareActivations = g.baziYinShenConditionCalibration.compareActivations;
+test('the two 闲神 passages explicitly activate opposite branches at equal spacing', () => {
+    for (const pair of [[shenActivatesYin,autumnActivation],[autumnActivation,shenActivatesYin]]) {
+        const result = compareActivations(...pair.map(modelFor));
+        assert(result.status === 'compared-source-activations' && result.sameSpacing && result.sameDirectionByBranch === false, 'spacing determined source direction');
+        for (const row of [result.left,result.right]) {
+            assert(row.chartKey === pair[row === result.left ? 0 : 1] && row.placement.interveningPillarCount === 0 && row.structureRef, 'source identity or physical spacing lost');
+            if (row.chartKey === shenActivatesYin) {
+                assert(row.fromActorKey === 'surface-branch:3:申' && row.toActorKey === 'surface-branch:2:寅', '申→寅 reversed');
+            } else assert(row.fromActorKey === 'surface-branch:2:寅' && row.toActorKey === 'surface-branch:1:申', '寅→申 reversed');
+        }
+    }
+});
+test('new 闲神 activation does not attach the other chart’s 丙 root outcome or negate the reverse direction', () => {
+    const obs = calibrationFor(shenActivatesYin).observation;
+    assert(obs.directionComparison === 'shen-to-yin-activation-stated' && obs.yinActivatesShen === null
+        && !obs.rootObservation && obs.uprootedRootActorKey === null, 'unmentioned direction or root outcome inferred');
+});
+test('the distant 八格 passage binds seal damage and preserves the two possible 卯 positions', () => {
+    const result = calibrationFor(distantSeal), obs = result.observation, signal = result.signals[0];
+    assert(signal.placement.betweenPositions.join(',') === 'day' && signal.placement.interveningPillarCount === 1
+        && signal.placement.shenPosition === 'month' && signal.placement.yinPosition === 'hour', 'wrong intervening position');
+    assert(obs.structureRef === signal.structureRef && obs.aspectEvidence.holderActorKey === signal.shenActorKey
+        && obs.helperCandidateActorKeys.join(',') === 'surface-branch:0:卯,surface-branch:2:卯'
+        && obs.aspectEvidence.helperPositionSpecified === false && !obs.activation && !obs.uprootedRootActorKey, 'seal damage assigned a direction, helper position or root');
+    assert(calibrationFor('辛卯|丙申|癸卯|壬戌') === null, 'the preceding 八格 chart inherited the later clash');
+});
+test('one verified placement representation follows each physical clash across R37, R38 and R39', () => {
+    const base = modelFor(twoShen).strengthSynthesis;
+    const joint = base.sourceNatalRootInteraction;
+    assert(joint.clashes.length === 2 && joint.rootOutcome.rootActorKey === 'hidden:2:寅:甲:0', 'joint outcome lost');
+    for (const clash of joint.clashes) {
+        const signal = base.yinShenConditionCalibration.signals.find((row) => row.structureRef === clash.structureRef);
+        assert(JSON.stringify(signal.placement) === JSON.stringify(clash.placement) && !clash.effectiveState, 'joint verdict became an individual force judgment');
+    }
+    assert(joint.clashes.map((row) => row.placement.interveningPillarCount).sort().join(',') === '0,1', 'distinct distances lost in the joint case');
+    for (const key of [warmFirst,haiRescue]) {
+        const record = modelFor(key).strengthSynthesis.natalFireRootComparison;
+        assert(record.clash.placement.betweenPositions.join(',') === 'month,day' && record.clash.placement.interveningPillarCount === 2,
+            'year-hour clash mislabeled');
+        assert(key === warmFirst ? record.rootUse.effectiveState === 'effective' : record.rescue && record.rootUse === null, 'same spacing merged root use with branch rescue');
+    }
+});
+test('direction comparisons reject unrelated outcomes, duplicate charts, synthetic placement and stale source views', () => {
+    const model = modelFor(shenActivatesYin), other = modelFor(autumnActivation);
+    for (const invalid of [model, null, modelFor('丁卯|辛亥|丙寅|甲申'), modelFor(distantSeal), modelFor(warmFirst)]) {
+        const result = compareActivations(model,invalid);
+        assert(result.status === 'distinct-source-activations-required' && result.sameDirectionByBranch === null, 'direction inferred without two independent activation statements');
+    }
+    assert(compareActivations({ ...model, structures: [] },other).left === null, 'cached source output survived missing live structure');
+});
+
 console.log(`\nQualitative Comparison Evidence tests: ${passed} passed, ${failed} failed.`);
 if (failed) process.exit(1);
 

@@ -18,13 +18,23 @@
             yinActivatesShen: null, uprootedRootActorKey: null },
         { id: 'YSC-03', chartKey: '辛巳|丙申|壬寅|庚戌', section: '闲神',
             span: '寅去冲动申金，使其克木', endpoint: 'day-yin-to-month-shen', observation: 'shen-activated-and-controls-wood',
-            yinActivatesShen: true, yinActorKey: 'surface-branch:2:寅', shenActorKey: 'surface-branch:1:申',
+            yinActivatesShen: true, yinActorKey: 'surface-branch:2:寅', shenActorKey: 'surface-branch:1:申', activationSource: '寅',
             rootSpan: '丙火之根反拔', rootObservation: 'source-asserted-bing-root-uprooted', uprootedRootActorKey: null },
         { id: 'YSC-04', chartKey: '丙寅|庚寅|甲申|乙丑', section: '震兑',
             span: '木嫩金坚，用火以攻之', endpoint: 'wood-and-metal-in-natal-context', observation: 'fire-called-for-against-metal',
             yinActivatesShen: null, uprootedRootActorKey: null },
         { id: 'YSC-05', chartKey: '壬申|壬寅|壬申|辛丑', section: '战局',
             span: '难当两申夹冲，五行无火，少制化之情', endpoint: 'wood-under-both-shen', observation: 'wood-cannot-withstand-joint-clash',
+            yinActivatesShen: null, uprootedRootActorKey: null },
+        { id: 'YSC-06', chartKey: '丁卯|辛亥|丙寅|丙申', section: '闲神',
+            span: '申金冲动寅木', endpoint: 'hour-shen-to-day-yin', observation: 'yin-activated-by-shen',
+            yinActivatesShen: null, yinActorKey: 'surface-branch:2:寅', shenActorKey: 'surface-branch:3:申', activationSource: '申',
+            uprootedRootActorKey: null },
+        { id: 'YSC-07', chartKey: '辛卯|丙申|癸卯|甲寅', section: '八格',
+            span: '寅申遥冲，卯木助之，印绶反伤', endpoint: 'month-shen-seal-aspect', observation: 'seal-in-shen-harmed',
+            aspectEvidence: { holderActorKey: 'surface-branch:1:申', aspect: 'seal', sourceBasis: '此亦以申金为用',
+                helperZhi: '卯', helperPositionSpecified: false },
+            yinActorKey: 'surface-branch:3:寅', shenActorKey: 'surface-branch:1:申',
             yinActivatesShen: null, uprootedRootActorKey: null }
     ]);
 
@@ -64,14 +74,42 @@
         const source = cases.find((item) => item.chartKey === chartKey);
         if (!source) return result('evaluated', signals);
         const observation = { ...source, directionComparison: 'yin-to-shen-activation-not-stated' };
-        if (source.yinActivatesShen === true) {
+        if (source.yinActorKey && source.shenActorKey) {
             const namedPair = signals.find((item) => item.yinActorKey === source.yinActorKey && item.shenActorKey === source.shenActorKey);
             if (!namedPair) return result('clash-evidence-unresolved');
             observation.structureRef = namedPair.structureRef;
-            observation.directionComparison = namedPair.conditionStatus === 'resolved'
-                ? 'activation-with-condition-matched' : 'activation-outside-example-conditions';
+            if (source.aspectEvidence) {
+                const zhi = source.aspectEvidence.helperZhi;
+                observation.helperCandidateActorKeys = pillars.flatMap((pillar, i) => pillar[1] === zhi ? [`surface-branch:${i}:${zhi}`] : []);
+            }
+            if (source.activationSource) {
+                const yinFirst = source.activationSource === '寅';
+                observation.activation = { fromActorKey: yinFirst ? namedPair.yinActorKey : namedPair.shenActorKey,
+                    toActorKey: yinFirst ? namedPair.shenActorKey : namedPair.yinActorKey,
+                    structureRef: namedPair.structureRef, placement: namedPair.placement };
+                observation.directionComparison = yinFirst ? (namedPair.conditionStatus === 'resolved'
+                    ? 'activation-with-condition-matched' : 'activation-outside-example-conditions') : 'shen-to-yin-activation-stated';
+            }
         }
         return result('evaluated', signals, observation);
     };
-    g.baziYinShenConditionCalibration = freeze({ installed: true, evaluate, verifiedSurface });
+
+    // Both operands must carry a current source statement about activation itself.
+    const compareActivations = (leftModel, rightModel) => {
+        const read = (model) => {
+            if (!model) return null;
+            const view = evaluate(model, model.strengthSynthesis || {});
+            const item = view?.observation;
+            return item?.activation ? { chartKey: view.chartKey, caseId: item.id, section: item.section,
+                span: item.span, activationSource: item.activationSource, ...item.activation } : null;
+        };
+        const left = read(leftModel), right = read(rightModel);
+        if (!left || !right || left.chartKey === right.chartKey) return freeze({
+            status: 'distinct-source-activations-required', left, right, sameSpacing: null, sameDirectionByBranch: null
+        });
+        return freeze({ status: 'compared-source-activations', left, right,
+            sameSpacing: left.placement.interveningPillarCount === right.placement.interveningPillarCount,
+            sameDirectionByBranch: left.activationSource === right.activationSource });
+    };
+    g.baziYinShenConditionCalibration = freeze({ installed: true, evaluate, verifiedSurface, compareActivations });
 })(typeof window !== 'undefined' ? window : globalThis);
