@@ -1,0 +1,218 @@
+[
+  {
+    "id": "T1",
+    "route": "position_advancement",
+    "kind": "aspect",
+    "lead": "值班室内部这次会提我做主任吗",
+    "same": "主任那个空缺会给我么",
+    "extra": "工资级别会跟着调吗",
+    "separator": "？"
+  },
+  {
+    "id": "T2",
+    "route": "income_salary",
+    "kind": "entity",
+    "lead": "转到总务以后我的月薪会上调么",
+    "same": "我固定拿到的那份薪水会变多吗",
+    "extra": "跟我同调过去的小邵底薪会变多吗",
+    "separator": "，"
+  },
+  {
+    "id": "T3",
+    "route": "debt_collection",
+    "kind": "entity",
+    "lead": "玻璃厂拖我的卸货费能讨回吗",
+    "same": "这笔卸车的钱他们最后会给我吗",
+    "extra": "那家纸厂欠的卸车钱也会给吗",
+    "separator": "；"
+  },
+  {
+    "id": "T4",
+    "route": "litigation_outcome",
+    "kind": "aspect",
+    "lead": "告网店盗用插画的案子能赢么",
+    "same": "法院最后能支持我的著作权诉求吗",
+    "extra": "欠付的插画稿费能收回来吗",
+    "separator": "？"
+  },
+  {
+    "id": "T5",
+    "route": "travel_execution",
+    "kind": "aspect",
+    "lead": "雪季到白山访师的计划能走成吗",
+    "same": "我能如期动身去拜访老师吗",
+    "extra": "山站到旅馆的末班车会晚点么",
+    "separator": "，"
+  },
+  {
+    "id": "T6",
+    "route": "lost_property_recovery",
+    "kind": "entity",
+    "lead": "丢在合唱教室的蓝裙子找得回来么",
+    "same": "演出时穿的那条蓝裙还有希望寻回吗",
+    "extra": "丢在后台的黑腰带也能寻回吗",
+    "separator": "；"
+  },
+  {
+    "id": "T7",
+    "route": "exam_rank_result",
+    "kind": "entity",
+    "lead": "儿子这次数学考能排班级前三吗",
+    "same": "数学前三个名次里会有我儿子吗",
+    "extra": "女儿的物理考排名也能进前三吗",
+    "separator": "？"
+  },
+  {
+    "id": "T8",
+    "route": "qualification_exam_outcome",
+    "kind": "aspect",
+    "lead": "我报的法语导游资格试能合格么",
+    "same": "这次我能考下法语导游证吗",
+    "extra": "培训机构欠我的书费能要回来吗",
+    "separator": "，"
+  },
+  {
+    "id": "T9",
+    "route": "receive_item",
+    "kind": "entity",
+    "lead": "同学寄的徽章下周会到手么",
+    "same": "那枚校友纪念章下礼拜我能收到吗",
+    "extra": "同学捎的运动衫下周也能收到吗",
+    "separator": "；"
+  },
+  {
+    "id": "T10",
+    "route": "person_contact_response",
+    "kind": "entity",
+    "lead": "给父亲发的那张旧照他会回复吗",
+    "same": "爸会给我那条照片消息回个话吗",
+    "extra": "哥哥会给我发他的照片消息回话吗",
+    "separator": "？"
+  },
+  {
+    "id": "T11",
+    "route": "job_application_outcome",
+    "kind": "aspect",
+    "lead": "外贸公司的单证员岗能应聘上吗",
+    "same": "那家外贸公司会要我做单证吗",
+    "extra": "入职后我那份兼职收入还能保住么",
+    "separator": "，"
+  },
+  {
+    "id": "T12",
+    "route": "income_bonus",
+    "kind": "entity",
+    "lead": "我报的设备改良奖能发给我么",
+    "same": "改良机器的那笔奖励金我能拿到么",
+    "extra": "带徒弟的那笔奖励金我也能拿到么",
+    "separator": "；"
+  },
+  {
+    "id": "T13",
+    "route": "marriage_match",
+    "kind": "aspect",
+    "lead": "我同未婚妻今年能正式成婚么",
+    "same": "我俩年内能不能办下结婚手续",
+    "extra": "婚后打算合开的菜馆能盈利吗",
+    "separator": "？"
+  },
+  {
+    "id": "T14",
+    "route": "business_operation",
+    "kind": "entity",
+    "lead": "新接的社区书摊淡季能做得起来吗",
+    "same": "这摊子到了淡季生意会好吗",
+    "extra": "我另外经营的影碟铺淡季生意会好吗",
+    "separator": "，"
+  },
+  {
+    "id": "T15",
+    "route": "investment_profit",
+    "kind": "aspect",
+    "lead": "投在纸浆生产线的那笔钱能赚钱么",
+    "same": "这笔生产线投资会有盈利吗",
+    "extra": "我目前适合卖掉所持份额吗",
+    "separator": "；"
+  },
+  {
+    "id": "T16",
+    "route": "travel_disruption_transport",
+    "kind": "entity",
+    "lead": "七点整发往青州的特快会不会停驶",
+    "same": "去青州那趟七点车还开么",
+    "extra": "正午去青州那趟车还开么",
+    "separator": "？"
+  },
+  {
+    "id": "T17",
+    "route": "item_purchase",
+    "kind": "entity",
+    "lead": "我托人找的古砚能买到手吗",
+    "same": "朋友询价的那方旧砚台我买得着吗",
+    "extra": "朋友询价的旧笔筒我也买得着吗",
+    "separator": "，"
+  },
+  {
+    "id": "T18",
+    "route": "debt_repayment",
+    "kind": "aspect",
+    "lead": "月底前我还得清借教练的钱吗",
+    "same": "给教练的欠款月底能结清么",
+    "extra": "教练替我垫的钱之外他还会借我新钱吗",
+    "separator": "；"
+  },
+  {
+    "id": "T19",
+    "route": "partnership",
+    "kind": "entity",
+    "lead": "我跟表姐合办苗木场行得通不",
+    "same": "苗木场由我俩一块做合适吗",
+    "extra": "另跟表兄办农具站合适吗",
+    "separator": "？"
+  },
+  {
+    "id": "T20",
+    "route": "investment_price_trend",
+    "kind": "entity",
+    "lead": "入冬前锌的现货价格会涨吗",
+    "same": "今年冬前这批锌的行情要往上走吗",
+    "extra": "同一时候铅的行情要往上走吗",
+    "separator": "，"
+  },
+  {
+    "id": "T21",
+    "route": "relationship_development",
+    "kind": "aspect",
+    "lead": "排练认识的贝斯手和我能发展下去吗",
+    "same": "我俩有希望从朋友变情侣吗",
+    "extra": "他新开的排练房有生意吗",
+    "separator": "；"
+  },
+  {
+    "id": "T22",
+    "route": "borrow_money",
+    "kind": "entity",
+    "lead": "我想找小姨借铺租能借到吗",
+    "same": "姨妈这回肯借钱给我交铺租么",
+    "extra": "姨父那边肯另外借一笔给我做押金么",
+    "separator": "？"
+  },
+  {
+    "id": "T23",
+    "route": "inventory_sale",
+    "kind": "aspect",
+    "lead": "店里堆的竹杯垫能在节前卖完不",
+    "same": "节前这批杯垫能清掉库存吗",
+    "extra": "下一批有必要再进货吗",
+    "separator": "，"
+  },
+  {
+    "id": "T24",
+    "route": "litigation_outcome",
+    "kind": "entity",
+    "lead": "排污管道的官司能判我方胜么",
+    "same": "我方在这件排污诉讼能赢么",
+    "extra": "我们在隔壁工地那宗诉讼能赢么",
+    "separator": "；"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "E1-0",
+    "block": "B1",
+    "kind": "aspect",
+    "route": "position_advancement",
+    "lead": "今年我能从见习领航员提到正式领航员吗",
+    "same": "我今年能在领航岗位上晋级么",
+    "extra": "我的领航员基本工资今年会涨吗",
+    "separator": "？"
+  },
+  {
+    "id": "E1-1",
+    "block": "B1",
+    "kind": "aspect",
+    "route": "income_salary",
+    "lead": "我这份领航工作今年的底薪能上调吗",
+    "same": "我的领航员基本工资今年会涨吗",
+    "extra": "我今年能在领航岗位上晋级么",
+    "separator": "？"
+  },
+  {
+    "id": "E2-0",
+    "block": "B2",
+    "kind": "entity",
+    "route": "debt_collection",
+    "lead": "徐师傅欠我的印花布钱还拿得回么",
+    "same": "赊给老徐的印花布货款有希望收齐吗",
+    "extra": "老唐赊的那批窗帘料的钱能不能收齐",
+    "separator": "，"
+  },
+  {
+    "id": "E2-1",
+    "block": "B2",
+    "kind": "entity",
+    "route": "debt_collection",
+    "lead": "唐师傅欠我的窗帘布钱还能拿回么",
+    "same": "老唐赊的那批窗帘料的钱能不能收齐",
+    "extra": "赊给老徐的印花布货款有希望收齐吗",
+    "separator": "，"
+  },
+  {
+    "id": "E3-0",
+    "block": "B3",
+    "kind": "aspect",
+    "route": "litigation_outcome",
+    "lead": "我诉展会主办方违规撤展最后判决能赢吗",
+    "same": "这起撤展纠纷法院会支持我的诉请吗",
+    "extra": "办展扣的那笔台架保证金能还到我手里么",
+    "separator": "；"
+  },
+  {
+    "id": "E3-1",
+    "block": "B3",
+    "kind": "aspect",
+    "route": "debt_collection",
+    "lead": "展会主办方少退的搭台押金我还能追回吗",
+    "same": "办展扣的那笔台架保证金能还到我手里么",
+    "extra": "这起撤展纠纷法院会支持我的诉请吗",
+    "separator": "；"
+  },
+  {
+    "id": "E4-0",
+    "block": "B4",
+    "kind": "entity",
+    "route": "travel_disruption_transport",
+    "lead": "清早到岬角的第一班观光船会停航么",
+    "same": "去岬角的首航那天还开吗",
+    "extra": "从岬角回来的末航那天还开吗",
+    "separator": "？"
+  },
+  {
+    "id": "E4-1",
+    "block": "B4",
+    "kind": "entity",
+    "route": "travel_disruption_transport",
+    "lead": "傍晚离开岬角的最后一班观光船会停航么",
+    "same": "从岬角回来的末航那天还开吗",
+    "extra": "去岬角的首航那天还开吗",
+    "separator": "？"
+  },
+  {
+    "id": "E5-0",
+    "block": "B5",
+    "kind": "aspect",
+    "route": "qualification_exam_outcome",
+    "lead": "我女儿报的击剑教练资格考试能过关吗",
+    "same": "孩子这次能考取击剑教练资格么",
+    "extra": "全省报考击剑教练的人里她会排第一吗",
+    "separator": "，"
+  },
+  {
+    "id": "E5-1",
+    "block": "B5",
+    "kind": "aspect",
+    "route": "exam_rank_result",
+    "lead": "我女儿这次击剑教练考试能拿全省头名么",
+    "same": "全省报考击剑教练的人里她会排第一吗",
+    "extra": "孩子这次能考取击剑教练资格么",
+    "separator": "，"
+  },
+  {
+    "id": "E6-0",
+    "block": "B6",
+    "kind": "entity",
+    "route": "person_contact_response",
+    "lead": "我给大哥寄的满月照他肯回信么",
+    "same": "老大收到我的满月照片会捎回音吗",
+    "extra": "小妹见了毕业照片会给我回个话吗",
+    "separator": "；"
+  },
+  {
+    "id": "E6-1",
+    "block": "B6",
+    "kind": "entity",
+    "route": "person_contact_response",
+    "lead": "我给妹妹寄的毕业照她肯回信么",
+    "same": "小妹见了毕业照片会给我回个话吗",
+    "extra": "老大收到我的满月照片会捎回音吗",
+    "separator": "；"
+  },
+  {
+    "id": "E7-0",
+    "block": "B7",
+    "kind": "aspect",
+    "route": "lost_property_recovery",
+    "lead": "落在火车上的木偶我还有希望找回来么",
+    "same": "遗失在列车上的那具人偶还能回到我这里吗",
+    "extra": "集市上那具人偶摊主会卖给我吗",
+    "separator": "？"
+  },
+  {
+    "id": "E7-1",
+    "block": "B7",
+    "kind": "aspect",
+    "route": "item_purchase",
+    "lead": "二手集市新看中的那个木偶我有希望买下来么",
+    "same": "集市上那具人偶摊主会卖给我吗",
+    "extra": "遗失在列车上的那具人偶还能回到我这里吗",
+    "separator": "？"
+  },
+  {
+    "id": "E8-0",
+    "block": "B8",
+    "kind": "entity",
+    "route": "job_application_outcome",
+    "lead": "我投的山顶旅舍守夜岗会录用我吗",
+    "same": "山上客栈会让我去值夜不",
+    "extra": "湖边客栈会请我去接电话不",
+    "separator": "，"
+  },
+  {
+    "id": "E8-1",
+    "block": "B8",
+    "kind": "entity",
+    "route": "job_application_outcome",
+    "lead": "我投的湖畔旅舍接线岗会录用我吗",
+    "same": "湖边客栈会请我去接电话不",
+    "extra": "山上客栈会让我去值夜不",
+    "separator": "，"
+  },
+  {
+    "id": "E9-0",
+    "block": "B9",
+    "kind": "aspect",
+    "route": "travel_execution",
+    "lead": "我答应去南通看展这件事能成行吗",
+    "same": "这回南通的展览我去得成么",
+    "extra": "看展那天车站的接驳专线还照常开吗",
+    "separator": "；"
+  },
+  {
+    "id": "E9-1",
+    "block": "B9",
+    "kind": "aspect",
+    "route": "travel_disruption_transport",
+    "lead": "南通车站到展馆的专线那天会停班吗",
+    "same": "看展那天车站的接驳专线还照常开吗",
+    "extra": "这回南通的展览我去得成么",
+    "separator": "；"
+  },
+  {
+    "id": "E10-0",
+    "block": "B10",
+    "kind": "entity",
+    "route": "income_bonus",
+    "lead": "车间给我的节水专项奖能领到么",
+    "same": "节约用水的那份奖金会发到我手里吗",
+    "extra": "演出评优的奖金能发到我手里吗",
+    "separator": "？"
+  },
+  {
+    "id": "E10-1",
+    "block": "B10",
+    "kind": "entity",
+    "route": "income_bonus",
+    "lead": "工会给我的文艺汇演奖能领到么",
+    "same": "演出评优的奖金能发到我手里吗",
+    "extra": "节约用水的那份奖金会发到我手里吗",
+    "separator": "？"
+  },
+  {
+    "id": "E11-0",
+    "block": "B11",
+    "kind": "aspect",
+    "route": "business_operation",
+    "lead": "老街新开的小酒坊下半年生意会好吗",
+    "same": "下半年这家老街酒坊的经营会有起色吗",
+    "extra": "我跟做砚的师傅能长期当酒坊的合伙人吗",
+    "separator": "，"
+  },
+  {
+    "id": "E11-1",
+    "block": "B11",
+    "kind": "aspect",
+    "route": "partnership",
+    "lead": "我同砚台师傅合营酒坊合作得下去么",
+    "same": "我跟做砚的师傅能长期当酒坊的合伙人吗",
+    "extra": "下半年这家老街酒坊的经营会有起色吗",
+    "separator": "，"
+  },
+  {
+    "id": "E12-0",
+    "block": "B12",
+    "kind": "entity",
+    "route": "litigation_outcome",
+    "lead": "我告旧书商仿印诗集的案子能胜诉吗",
+    "same": "诗集翻印那件著作权诉讼会判我赢不",
+    "extra": "损坏房梁的那宗诉讼会判我叔赢不",
+    "separator": "；"
+  },
+  {
+    "id": "E12-1",
+    "block": "B12",
+    "kind": "entity",
+    "route": "litigation_outcome",
+    "lead": "叔叔告装修商损坏横梁的案子能胜诉吗",
+    "same": "损坏房梁的那宗诉讼会判我叔赢不",
+    "extra": "诗集翻印那件著作权诉讼会判我赢不",
+    "separator": "；"
+  }
+]
