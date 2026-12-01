@@ -19,30 +19,34 @@
     const positions = ['year','month','day','hour'];
     const only = (items) => items.length === 1 ? items[0] : null;
 
-    const bindYinShenClashes = (pairs, model, synthesis) => {
+    const bindBranchPair = (relationCode, actors, model, synthesis) => {
+        if (actors.length !== 2 || actors[0][0] === actors[1][0]) return null;
         const contexts = rows(model.strengthEffects?.branchStructureContexts);
         const structures = rows(model.structures);
+        if (!actors.every(([index, zhi]) => review.bindChartActor(`surface-branch:${index}:${zhi}`, model, synthesis))) return null;
+        const matches = contexts.filter((item) => item.relationCode === relationCode
+            && item.participants?.length === 2 && actors.every(([index,zhi]) => item.participants.some((participant) =>
+                participant?.pillarIndex === index && participant.zhi === zhi && participant.position === positions[index])));
+        const match = only(matches);
+        if (!match?.structureRef || !only(contexts.filter((item) => item.structureRef === match.structureRef))
+            || only(structures.filter((item) => item.id === match.structureRef))?.code !== relationCode) return null;
+        return match.structureRef;
+    };
+    const bindYinShenClashes = (pairs, model, synthesis) => {
         const bindings = [];
         for (const [shen, yin] of pairs) {
-            const actors = [[shen,'申'], [yin,'寅']];
-            if (!actors.every(([index, zhi]) => review.bindChartActor(`surface-branch:${index}:${zhi}`, model, synthesis))) return null;
-            const matches = contexts.filter((item) => item.relationCode === 'BRANCH_SIX_CLASH'
-                && item.participants?.length === 2 && actors.every(([index,zhi]) => item.participants.some((participant) =>
-                    participant?.pillarIndex === index && participant.zhi === zhi && participant.position === positions[index])));
-            const match = only(matches);
-            if (!match?.structureRef || !only(contexts.filter((item) => item.structureRef === match.structureRef))
-                || only(structures.filter((item) => item.id === match.structureRef))?.code !== match.relationCode) return null;
-            bindings.push({ structureRef: match.structureRef, shenActorKey: `surface-branch:${shen}:申`, yinActorKey: `surface-branch:${yin}:寅` });
+            const structureRef = bindBranchPair('BRANCH_SIX_CLASH', [[shen,'申'], [yin,'寅']], model, synthesis);
+            if (!structureRef) return null;
+            bindings.push({ structureRef, shenActorKey: `surface-branch:${shen}:申`, yinActorKey: `surface-branch:${yin}:寅` });
         }
         return bindings;
     };
 
-    // NRO-03 identifies the wood root in 寅. It leaves attribution to visible month 甲 open.
-    const bindJiaRoot = (entry, model, synthesis, clashes) => {
-        if (entry.anchor && !review.bindChartActor(entry.anchor, model, synthesis)) return null;
+    const bindHiddenRoot = (key, model, synthesis) => {
+        const chartKey = charts.buildStructuredChartKey(model, synthesis);
+        if (!chartKey) return null;
         const branches = bridge.buildSurfaceBranchInventory(model);
-        if (branches.length !== 4 || !branches.every((row, i) => row.zhi === entry.chart.split('|')[i][1] && row.pillarIndex === i)) return null;
-        const key = 'hidden:2:寅:甲:0';
+        if (branches.length !== 4 || !branches.every((row, i) => row.zhi === chartKey.split('|')[i][1] && row.pillarIndex === i)) return null;
         const expected = bridge.buildHiddenModifierInventory(model, branches).find((row) => row.actorKey === key);
         const root = only(rows(synthesis.qianliQuantitySemanticBridgeInventory?.hiddenModifierInventory).filter((row) => row.actorKey === key));
         const fields = ['id','scope','position','pillarIndex','zhi','gan','level','wuxing','tenGod','parentSurfaceBranchId'];
@@ -52,6 +56,15 @@
         if (!only(rows(inventory?.actorProfiles).filter((row) => row.actorKey === key)) || !evidence.length
             || !evidence.every((row) => row.sourceScope === 'hidden-modifier' && row.sourceRecordId === root.id
                 && ['position','pillarIndex','zhi','gan','wuxing','tenGod'].every((field) => row[field] === root[field]))) return null;
+        return { root, evidenceRecordIds: evidence.map((row) => row.id) };
+    };
+    // NRO-03 identifies the wood root in 寅. It leaves attribution to visible month 甲 open.
+    const bindJiaRoot = (entry, model, synthesis, clashes) => {
+        if (entry.anchor && !review.bindChartActor(entry.anchor, model, synthesis)) return null;
+        const key = 'hidden:2:寅:甲:0';
+        const binding = bindHiddenRoot(key, model, synthesis);
+        if (!binding) return null;
+        const { root, evidenceRecordIds } = binding;
         let rootStateId = null;
         if (entry.anchor) {
             const state = only(rows(synthesis.rootActorStates).filter((row) => row.actorKey === key));
@@ -71,7 +84,7 @@
         }
         return { anchorActorKey: entry.anchor, anchorStatus: entry.anchor ? 'source-named-daymaster' : 'holder-unresolved',
             rootActorKey: key, hiddenRecordId: root.id, rootStateId,
-            evidenceRecordIds: evidence.map((row) => row.id), effectiveState: 'ineffective', physicalPresence: 'present' };
+            evidenceRecordIds, effectiveState: 'ineffective', physicalPresence: 'present' };
     };
 
     const evaluate = (model = {}, synthesis = {}) => {
@@ -92,5 +105,5 @@
         const root = bindJiaRoot(entry, model, synthesis, clashes);
         return root ? result('verified-source-uprooted', clashes, root) : result('root-evidence-unresolved', clashes);
     };
-    g.baziSourceNatalRootOutcomes = freeze({ installed: true, cases, evaluate, bindYinShenClashes });
+    g.baziSourceNatalRootOutcomes = freeze({ installed: true, cases, evaluate, bindBranchPair, bindYinShenClashes, bindHiddenRoot });
 })(typeof window !== 'undefined' ? window : globalThis);

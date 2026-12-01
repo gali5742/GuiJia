@@ -6,12 +6,14 @@
     const synthesis = GuiJia.baziStrengthSynthesis;
     const roots = GuiJia.baziSourceNatalRootOutcomes;
     const calibration = GuiJia.baziYinShenConditionCalibration;
-    if (!profile || !synthesis || !roots || !calibration) return;
+    const fireRoot = GuiJia.baziNatalFireRootComparison;
+    if (!profile || !synthesis || !roots || !calibration || !fireRoot) return;
     const extendSynthesis = (model = {}, base = {}) => {
         if (!base || base.state === 'unavailable') return base;
         return Object.freeze({ ...base, qualitativeComparisonEvidence: profile.buildProfile(model, base),
             sourceNatalRootInteraction: roots.evaluate(model, base),
             yinShenConditionCalibration: calibration.evaluate(model, base),
+            natalFireRootComparison: fireRoot.evaluate(model, base),
             boundaries: Object.freeze([...new Set([...(base.boundaries || []), profile.CONTRACT.boundary])]) });
     };
     synthesis.registerExtension('qualitative-comparison-evidence-v01', extendSynthesis);

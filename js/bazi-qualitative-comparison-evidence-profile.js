@@ -73,17 +73,28 @@
             const season = counter.resolveActorSeasonalContext(synthesis, binding.actorKey);
             if (season.status === 'resolved-actor-element-seasonal-state' && season.actorElement === binding.wuxing) context.seasonal = season;
         }
-        const hidden = inventory?.hiddenModifierInventory;
-        if (!Array.isArray(hidden) || hidden.some((row) => !row)) return context;
+        context.foundation = verifyVisibleFoundation(model, synthesis, binding.actorKey);
+        return context;
+    };
+
+    const verifyVisibleFoundation = (model, synthesis, actorKey) => {
+        const binding = review.bindChartActor(actorKey, model, synthesis);
+        if (binding?.scope !== 'visible') return null;
+        const branches = chart.buildStructuredChartKey(model, synthesis).split('|').map((pillar) => pillar[1]);
+        const hidden = synthesis.qianliQuantitySemanticBridgeInventory?.hiddenModifierInventory;
+        if (!Array.isArray(hidden) || hidden.some((row) => !row)) return null;
         const surface = bridge.buildSurfaceBranchInventory(model);
-        if (surface.length !== 4 || !surface.every((row, index) => row.zhi === branches[index] && row.pillarIndex === index)) return context;
-        const expected = bridge.buildHiddenModifierInventory(model, surface).filter((row) => row.wuxing === binding.wuxing);
-        const found = hidden.filter((row) => row.wuxing === binding.wuxing || row.gan === binding.gan);
+        if (surface.length !== 4 || !surface.every((row, index) => row.zhi === branches[index] && row.pillarIndex === index)) return null;
+        const canonical = bridge.buildHiddenModifierInventory(model, surface);
+        const matching = canonical.filter((row) => row.wuxing === binding.wuxing);
+        // When no root is expected, an empty or partial inventory cannot attest its absence.
+        const expected = matching.length ? matching : canonical;
+        const found = matching.length ? hidden.filter((row) => row.wuxing === binding.wuxing || row.gan === binding.gan) : hidden;
         const fields = ['id', 'actorKey', 'scope', 'position', 'pillarIndex', 'zhi', 'gan', 'level', 'wuxing', 'tenGod', 'parentSurfaceBranchId'];
         if (expected.length === found.length && expected.every((root) => found.some((row) => fields.every((key) => row[key] === root[key])))) {
-            context.foundation = counter.resolveVisibleStemFoundation(synthesis, binding.actorKey);
+            return counter.resolveVisibleStemFoundation(synthesis, binding.actorKey);
         }
-        return context;
+        return null;
     };
 
     const comparePairedRestraint = (left, right) => {
@@ -172,5 +183,5 @@
             newCompleteSourceCaseCount: 0, reusedClassicalCaseId: SOURCE.upstreamCaseId,
             sourceConditionalExamplesAreNewNatalCases: false, numericForce: null, relativeDominance: null, finalStrength: null });
     };
-    GuiJia.baziQualitativeComparisonEvidenceProfile = freeze({ installed: true, CONTRACT, compareRoots, comparePairedRestraint, buildProfile });
+    GuiJia.baziQualitativeComparisonEvidenceProfile = freeze({ installed: true, CONTRACT, compareRoots, comparePairedRestraint, verifyVisibleFoundation, buildProfile });
 })(typeof window !== 'undefined' ? window : globalThis);
