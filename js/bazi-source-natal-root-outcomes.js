@@ -37,7 +37,10 @@
         for (const [shen, yin] of pairs) {
             const structureRef = bindBranchPair('BRANCH_SIX_CLASH', [[shen,'申'], [yin,'寅']], model, synthesis);
             if (!structureRef) return null;
-            bindings.push({ structureRef, shenActorKey: `surface-branch:${shen}:申`, yinActorKey: `surface-branch:${yin}:寅` });
+            const betweenPositions = positions.slice(Math.min(shen, yin) + 1, Math.max(shen, yin));
+            bindings.push({ structureRef, shenActorKey: `surface-branch:${shen}:申`, yinActorKey: `surface-branch:${yin}:寅`,
+                placement: { shenPosition: positions[shen], yinPosition: positions[yin], betweenPositions,
+                    interveningPillarCount: betweenPositions.length } });
         }
         return bindings;
     };
