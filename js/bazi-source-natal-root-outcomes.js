@@ -9,11 +9,13 @@
     const sourceUrl = 'https://zh.wikisource.org/zh-hant/滴天髓闡微';
     const cases = freeze([
         { id: 'NRO-01', chart: '甲申|甲戌|甲寅|甲戌', locator: '干支总论·天全一气·四甲造',
-            span: '冲去禄神，其根已拔', anchor: 'daymaster:2:甲', pairs: [[0,2]], outcome: 'uprooted' },
+            span: '冲去禄神，其根已拔', actionSpan: '年支申金，冲去日主寅木', actionKind: 'removal',
+            anchor: 'daymaster:2:甲', pairs: [[0,2]], outcome: 'uprooted' },
         { id: 'NRO-02', chart: '甲寅|戊辰|丙寅|丙申', locator: '干支总论·地生天者，天衰怕冲·前造',
             span: '第嫌比肩盖头，冲之无力', anchor: null, pairs: [[3,0],[3,2]], outcome: 'weak-clash' },
         { id: 'NRO-03', chart: '壬申|甲辰|丙寅|丙申', locator: '干支总论·地生天者，天衰怕冲·后造',
-            span: '两申冲寅，甲木之根拔', anchor: null, pairs: [[0,2],[3,2]], outcome: 'uprooted' }
+            span: '两申冲寅，甲木之根拔', actionSpan: '两申冲寅', actionKind: 'joint-clash',
+            anchor: null, pairs: [[0,2],[3,2]], outcome: 'uprooted' }
     ]);
     const rows = (items) => Array.isArray(items) ? items.filter(Boolean) : [];
     const positions = ['year','month','day','hour'];
@@ -43,6 +45,15 @@
                     interveningPillarCount: betweenPositions.length } });
         }
         return bindings;
+    };
+    const directedPlacement = (pair, fromKey) => {
+        const fromYin = fromKey === pair.yinActorKey;
+        if (!fromYin && fromKey !== pair.shenActorKey) return null;
+        const fromPosition = fromYin ? pair.placement.yinPosition : pair.placement.shenPosition;
+        const toPosition = fromYin ? pair.placement.shenPosition : pair.placement.yinPosition;
+        return { fromActorKey: fromKey, toActorKey: fromYin ? pair.shenActorKey : pair.yinActorKey,
+            fromPosition, toPosition, pillarOrder: positions.indexOf(fromPosition) < positions.indexOf(toPosition)
+                ? 'earlier-to-later' : 'later-to-earlier', placement: pair.placement, structureRef: pair.structureRef };
     };
 
     const bindHiddenRoot = (key, model, synthesis) => {
@@ -97,7 +108,9 @@
         const result = (status, clashes = [], rootOutcome = null) => freeze({
             chartKey, caseId: entry.id, sourceUrl, locator: entry.locator, natalSpan: entry.span, status, clashes,
             localClashForce: status === 'verified-source-weak-clash' ? 'source-asserted-ineffective' : null,
-            rootOutcome, finalStrength: null
+            rootOutcome, finalStrength: null,
+            directedClash: rootOutcome && entry.actionKind ? { kind: entry.actionKind, span: entry.actionSpan,
+                placements: clashes.map((pair) => directedPlacement(pair, pair.shenActorKey)) } : null
         });
         const clashes = bindYinShenClashes(entry.pairs, model, synthesis);
         if (!clashes) return result('clash-identity-unresolved');
@@ -108,5 +121,5 @@
         const root = bindJiaRoot(entry, model, synthesis, clashes);
         return root ? result('verified-source-uprooted', clashes, root) : result('root-evidence-unresolved', clashes);
     };
-    g.baziSourceNatalRootOutcomes = freeze({ installed: true, cases, evaluate, bindBranchPair, bindYinShenClashes, bindHiddenRoot });
+    g.baziSourceNatalRootOutcomes = freeze({ installed: true, cases, evaluate, bindBranchPair, bindYinShenClashes, bindHiddenRoot, directedPlacement });
 })(typeof window !== 'undefined' ? window : globalThis);
