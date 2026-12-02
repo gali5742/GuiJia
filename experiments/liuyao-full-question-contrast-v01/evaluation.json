@@ -1,0 +1,742 @@
+[
+  {
+    "id": "fq-ev-1",
+    "kind": "线路",
+    "routes": [
+      "travel_disruption_transport",
+      "travel_execution"
+    ],
+    "cells": [
+      {
+        "text": "周三雁滩去栖霞的江轮会晚开么",
+        "span": "雁滩去栖霞的江轮",
+        "start": 2,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我想知道周三雁滩去栖霞的江轮能否照点开航",
+        "span": "雁滩去栖霞的江轮",
+        "start": 6,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我周三坐雁滩去栖霞的江轮回乡这趟能走成吗",
+        "span": "雁滩去栖霞的江轮",
+        "start": 4,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "周三搭从雁滩码头驶向栖霞的船还乡我能顺利出发么",
+        "span": "从雁滩码头驶向栖霞的船",
+        "start": 3,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "栖霞去雁滩的江轮周三会误点吗",
+        "span": "栖霞去雁滩的江轮",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "周三这天从栖霞码头驶向雁滩的船出港要延迟吗",
+        "span": "从栖霞码头驶向雁滩的船",
+        "start": 4,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "回老家那天我坐栖霞去雁滩的江轮能成行么",
+        "span": "栖霞去雁滩的江轮",
+        "start": 7,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "周三我能启程搭栖霞去雁滩的江轮回老家吗",
+        "span": "栖霞去雁滩的江轮",
+        "start": 7,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-ev-2",
+    "kind": "来件",
+    "routes": [
+      "receive_item",
+      "item_purchase"
+    ],
+    "cells": [
+      {
+        "text": "快递里的羊皮面活页簿星期六能到我手上吗",
+        "span": "羊皮面活页簿",
+        "start": 4,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我周六能收到朋友寄来的蒙羊皮的那本夹页册么",
+        "span": "蒙羊皮的那本夹页册",
+        "start": 11,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我想再买一本羊皮面活页簿还能买到吗",
+        "span": "羊皮面活页簿",
+        "start": 6,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "再添一本同样的羊皮面活页簿我买得着么",
+        "span": "羊皮面活页簿",
+        "start": 7,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "朋友寄的牛皮面活页簿周六会送到吗",
+        "span": "牛皮面活页簿",
+        "start": 4,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我能在星期六拿到包裹里的牛皮面活页簿么",
+        "span": "牛皮面活页簿",
+        "start": 12,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我还能另购一本牛皮面活页簿吗",
+        "span": "牛皮面活页簿",
+        "start": 7,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我现在想买第二本蒙牛皮的那本夹页册能如愿么",
+        "span": "蒙牛皮的那本夹页册",
+        "start": 8,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-ev-3",
+    "kind": "应聘",
+    "routes": [
+      "job_application_outcome",
+      "person_contact_response"
+    ],
+    "cells": [
+      {
+        "text": "我家表妹应聘灯光助理能被选上吗",
+        "span": "我家表妹",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "剧院会给我家表妹发灯光助理的录取通知么",
+        "span": "我家表妹",
+        "start": 4,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我家表妹今天会给我回电话吗",
+        "span": "我家表妹",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我今天能等来我姑家的小女儿的回电么",
+        "span": "我姑家的小女儿",
+        "start": 6,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "剧院招灯光助理会录取我家表弟吗",
+        "span": "我家表弟",
+        "start": 10,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我姑家的小儿子这次投灯光助理有希望入职么",
+        "span": "我姑家的小儿子",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我打的电话我家表弟今天会回过来吗",
+        "span": "我家表弟",
+        "start": 5,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "今天我家表弟会答复我留的电话口信么",
+        "span": "我家表弟",
+        "start": 2,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-ev-4",
+    "kind": "晋升",
+    "routes": [
+      "position_advancement",
+      "income_bonus"
+    ],
+    "cells": [
+      {
+        "text": "海事处的钟姐今年会升科长吗",
+        "span": "海事处的钟姐",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "今年在海事部门工作的钟姐能从科员被提拔到科长么",
+        "span": "在海事部门工作的钟姐",
+        "start": 2,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "这季度海事处的钟姐的执勤奖金能发下来吗",
+        "span": "海事处的钟姐",
+        "start": 3,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "海事处的钟姐能领到本季度那笔值勤奖么",
+        "span": "海事处的钟姐",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "今年科长的位子航管处的钟姐升得上去吗",
+        "span": "航管处的钟姐",
+        "start": 7,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "航管处的钟姐年内有机会获提拔当科长么",
+        "span": "航管处的钟姐",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "航管处的钟姐这季能拿到执勤奖吗",
+        "span": "航管处的钟姐",
+        "start": 0,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "本季度给值班人员的奖金在航管部门工作的钟姐领得到么",
+        "span": "在航管部门工作的钟姐",
+        "start": 11,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-ev-5",
+    "kind": "物件",
+    "routes": [
+      "lost_property_recovery",
+      "inventory_sale"
+    ],
+    "cells": [
+      {
+        "text": "搬库弄丢的那箱牡丹瓷盘还能找到吗",
+        "span": "那箱牡丹瓷盘",
+        "start": 5,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我能寻回迁仓时不见的那箱牡丹瓷盘么",
+        "span": "那箱牡丹瓷盘",
+        "start": 10,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "找回来后我能把那箱牡丹瓷盘全部卖完吗",
+        "span": "那箱牡丹瓷盘",
+        "start": 7,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "若寻回画牡丹的那批瓷碟这批存货能卖光么",
+        "span": "画牡丹的那批瓷碟",
+        "start": 3,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "仓库搬迁遗失的那箱芙蓉瓷盘找得回么",
+        "span": "那箱芙蓉瓷盘",
+        "start": 7,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我还能寻到搬家时失踪的画芙蓉的那批瓷碟吗",
+        "span": "画芙蓉的那批瓷碟",
+        "start": 11,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "如果找回那箱芙蓉瓷盘我能将整箱售清吗",
+        "span": "那箱芙蓉瓷盘",
+        "start": 4,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "寻回以后那箱芙蓉瓷盘能全部出货么",
+        "span": "那箱芙蓉瓷盘",
+        "start": 4,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-ev-6",
+    "kind": "纠纷",
+    "routes": [
+      "litigation_outcome",
+      "debt_collection"
+    ],
+    "cells": [
+      {
+        "text": "我打石墙修缮费那宗案子能不能胜诉",
+        "span": "石墙修缮费那宗案子",
+        "start": 2,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "法院审追讨补石墙工钱的诉讼会判我赢吗",
+        "span": "追讨补石墙工钱的诉讼",
+        "start": 3,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "石墙修缮费那宗案子涉及的工钱能一分不少地收回吗",
+        "span": "石墙修缮费那宗案子",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我最终能收齐石墙修缮费那宗案子拖欠的修理费么",
+        "span": "石墙修缮费那宗案子",
+        "start": 6,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "砖墙修缮费那宗案子判下来我会赢吗",
+        "span": "砖墙修缮费那宗案子",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我在砖墙修缮费那宗案子里能获得胜诉判决么",
+        "span": "砖墙修缮费那宗案子",
+        "start": 2,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我能要回砖墙修缮费那宗案子涉及的全额修缮款吗",
+        "span": "砖墙修缮费那宗案子",
+        "start": 4,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "追讨补砖墙工钱的诉讼里欠我的工钱能收齐么",
+        "span": "追讨补砖墙工钱的诉讼",
+        "start": 0,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-ev-7",
+    "kind": "考核",
+    "routes": [
+      "qualification_exam_outcome",
+      "exam_rank_result"
+    ],
+    "cells": [
+      {
+        "text": "初夏那回园艺师考试我有机会拿到资格证吗",
+        "span": "初夏那回园艺师考试",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我的初夏那回园艺师考试成绩够不够合格拿证",
+        "span": "初夏那回园艺师考试",
+        "start": 2,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我在初夏那回园艺师考试的总榜上进得了前三吗",
+        "span": "初夏那回园艺师考试",
+        "start": 2,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "夏初举办的园艺资格考公布的总排名我能在三名以内么",
+        "span": "夏初举办的园艺资格考",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "深秋那回园艺师考试我能顺利通过合格线吗",
+        "span": "深秋那回园艺师考试",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "参加秋末举办的园艺资格考我有望取得资格么",
+        "span": "秋末举办的园艺资格考",
+        "start": 2,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "深秋那回园艺师考试我的总成绩有望列入前三吗",
+        "span": "深秋那回园艺师考试",
+        "start": 0,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我在深秋那回园艺师考试的总名次会排到前三位么",
+        "span": "深秋那回园艺师考试",
+        "start": 2,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-ev-8",
+    "kind": "商业",
+    "routes": [
+      "partnership",
+      "lend_money"
+    ],
+    "cells": [
+      {
+        "text": "我跟河港的许掌柜合开杂货铺能办成吗",
+        "span": "河港的许掌柜",
+        "start": 2,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "与河港店里那位许老板一起经营杂货店这事有望谈妥么",
+        "span": "河港店里那位许老板",
+        "start": 1,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "把钱借给河港的许掌柜渡过淡季合适吗",
+        "span": "河港的许掌柜",
+        "start": 4,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "河港的许掌柜来借钱过淡季我该借给他么",
+        "span": "河港的许掌柜",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "山口的许掌柜愿意和我合营杂货铺吗",
+        "span": "山口的许掌柜",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "山口的许掌柜同我合开小百货店的事能成么",
+        "span": "山口的许掌柜",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我该把淡季的应急款借给山口的许掌柜吗",
+        "span": "山口的许掌柜",
+        "start": 11,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "山口店里那位许老板这回向我借周转金我宜不宜借出",
+        "span": "山口店里那位许老板",
+        "start": 0,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-ev-9",
+    "kind": "仓储",
+    "routes": [
+      "inventory_purchase",
+      "inventory_sale"
+    ],
+    "cells": [
+      {
+        "text": "这月我补进一批松木靠背椅做库存合适吗",
+        "span": "松木靠背椅",
+        "start": 7,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我这个月适合再进些松木靠背椅备货么",
+        "span": "松木靠背椅",
+        "start": 9,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "库里积下的松木靠背椅本月能卖完吗",
+        "span": "松木靠背椅",
+        "start": 5,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我店里现有的带靠背的松木椅子这个月能售清么",
+        "span": "带靠背的松木椅子",
+        "start": 6,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "这个月店里宜不宜进柏木靠背椅备货",
+        "span": "柏木靠背椅",
+        "start": 9,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我这月该多进一批带靠背的柏木椅子吗",
+        "span": "带靠背的柏木椅子",
+        "start": 8,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "目前库存的柏木靠背椅本月能销完吗",
+        "span": "柏木靠背椅",
+        "start": 5,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我这个月能把仓里那批柏木靠背椅都卖出去么",
+        "span": "柏木靠背椅",
+        "start": 10,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-ev-10",
+    "kind": "项目",
+    "routes": [
+      "investment_suitability",
+      "investment_profit"
+    ],
+    "cells": [
+      {
+        "text": "我现在适合买入东湾晒盐场的新股吗",
+        "span": "东湾晒盐场的新股",
+        "start": 7,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "目前投钱认购东湾盐田这次发行的股份是否合适",
+        "span": "东湾盐田这次发行的股份",
+        "start": 6,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "假如买了东湾晒盐场的新股我今年能获利吗",
+        "span": "东湾晒盐场的新股",
+        "start": 4,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我若购入东湾晒盐场的新股年终能得到盈利么",
+        "span": "东湾晒盐场的新股",
+        "start": 4,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "西湾晒盐场的新股我现在值得投资吗",
+        "span": "西湾晒盐场的新股",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "眼下我适不适合拿钱投西湾晒盐场的新股",
+        "span": "西湾晒盐场的新股",
+        "start": 10,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "今年我投资西湾晒盐场的新股能不能赚到钱",
+        "span": "西湾晒盐场的新股",
+        "start": 5,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "如果认购西湾盐田这次发行的股份到年底会有利润吗",
+        "span": "西湾盐田这次发行的股份",
+        "start": 4,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  }
+]

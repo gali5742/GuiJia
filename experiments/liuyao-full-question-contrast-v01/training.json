@@ -1,0 +1,742 @@
+[
+  {
+    "id": "fq-tr-1",
+    "kind": "线路",
+    "routes": [
+      "travel_disruption_transport",
+      "travel_execution"
+    ],
+    "cells": [
+      {
+        "text": "今晚砂河到柏坪的专线车会停运吗",
+        "span": "砂河到柏坪的专线车",
+        "start": 2,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "砂河到柏坪的专线车今天晚上还照开么",
+        "span": "砂河到柏坪的专线车",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "今晚我要搭砂河到柏坪的专线车看灯会能去成吗",
+        "span": "砂河到柏坪的专线车",
+        "start": 5,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我今晚搭从砂河发往柏坪的车去看灯会这趟能成行么",
+        "span": "从砂河发往柏坪的车",
+        "start": 4,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "柏坪到砂河的专线车今晚的班次会取消吗",
+        "span": "柏坪到砂河的专线车",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "今夜从柏坪发往砂河的车还能正常发车么",
+        "span": "从柏坪发往砂河的车",
+        "start": 2,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我能在今晚坐柏坪到砂河的专线车去看灯会吗",
+        "span": "柏坪到砂河的专线车",
+        "start": 6,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "今晚我坐柏坪到砂河的专线车的看灯之行能按计划出发么",
+        "span": "柏坪到砂河的专线车",
+        "start": 4,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-tr-2",
+    "kind": "亲属",
+    "routes": [
+      "person_contact_response",
+      "debt_repayment"
+    ],
+    "cells": [
+      {
+        "text": "我大嫂今晚会回我的短信吗",
+        "span": "我大嫂",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我今晚能等到我大哥的妻子的消息回复么",
+        "span": "我大哥的妻子",
+        "start": 6,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我大嫂下周能还清她借银行的钱吗",
+        "span": "我大嫂",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "到下周我大嫂能把她欠银行的贷款结清么",
+        "span": "我大嫂",
+        "start": 3,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "我发的消息今晚我弟媳会答我吗",
+        "span": "我弟媳",
+        "start": 7,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "今晚我弟媳能回信给我么",
+        "span": "我弟媳",
+        "start": 2,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "下周我弟媳能偿清她的银行贷款吗",
+        "span": "我弟媳",
+        "start": 2,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我想问我弟弟的妻子下周还得清欠银行的款吗",
+        "span": "我弟弟的妻子",
+        "start": 3,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-tr-3",
+    "kind": "物件",
+    "routes": [
+      "item_purchase",
+      "lost_property_recovery"
+    ],
+    "cells": [
+      {
+        "text": "我还能再买到一只竹纹印泥盒吗",
+        "span": "竹纹印泥盒",
+        "start": 8,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "想再添一只竹纹印泥盒还有机会买到么",
+        "span": "竹纹印泥盒",
+        "start": 5,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我遗失的那只竹纹印泥盒找得回来吗",
+        "span": "竹纹印泥盒",
+        "start": 6,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "上星期弄丢的带竹子花纹的印盒还有希望寻回么",
+        "span": "带竹子花纹的印盒",
+        "start": 6,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "店里我能买到第二只菊纹印泥盒吗",
+        "span": "菊纹印泥盒",
+        "start": 9,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我能另买一只同款的绘了菊花的印盒么",
+        "span": "绘了菊花的印盒",
+        "start": 9,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我丢在车站的菊纹印泥盒还能找到吗",
+        "span": "菊纹印泥盒",
+        "start": 6,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我能寻回那只不见了的菊纹印泥盒么",
+        "span": "菊纹印泥盒",
+        "start": 10,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-tr-4",
+    "kind": "考核",
+    "routes": [
+      "qualification_exam_outcome",
+      "exam_rank_result"
+    ],
+    "cells": [
+      {
+        "text": "我能通过秋季茶艺师考试拿到证吗",
+        "span": "秋季茶艺师考试",
+        "start": 4,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "秋天那场茶艺资格考我能考及格获证么",
+        "span": "秋天那场茶艺资格考",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我能在秋季茶艺师考试当中排进前十吗",
+        "span": "秋季茶艺师考试",
+        "start": 3,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "秋季茶艺师考试我的名次会在十名以内么",
+        "span": "秋季茶艺师考试",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "春季茶艺师考试我能通过资格线吗",
+        "span": "春季茶艺师考试",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我参加春季茶艺师考试有希望取得证书么",
+        "span": "春季茶艺师考试",
+        "start": 3,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "春季茶艺师考试我有望进入前十名吗",
+        "span": "春季茶艺师考试",
+        "start": 0,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我的开春的茶艺资格考成绩能排进头十位么",
+        "span": "开春的茶艺资格考",
+        "start": 2,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-tr-5",
+    "kind": "货款",
+    "routes": [
+      "debt_collection",
+      "commercial_transaction"
+    ],
+    "cells": [
+      {
+        "text": "榆木书柜那笔订单的尾款年底前能收齐吗",
+        "span": "榆木书柜那笔订单",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "年底前客户会结清榆木书柜那笔订单欠我的余款么",
+        "span": "榆木书柜那笔订单",
+        "start": 8,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "榆木书柜那笔订单的增购合同会签成吗",
+        "span": "榆木书柜那笔订单",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "为订制榆木柜子的那单再加一批货的合同能谈成么",
+        "span": "订制榆木柜子的那单",
+        "start": 1,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "我能在年前讨回榉木书柜那笔订单的全部尾款吗",
+        "span": "榉木书柜那笔订单",
+        "start": 7,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "到年底定做榉木柜子的那单剩下的货款能要回来么",
+        "span": "定做榉木柜子的那单",
+        "start": 3,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "针对榉木书柜那笔订单追加采购的合同能签下来吗",
+        "span": "榉木书柜那笔订单",
+        "start": 2,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "客户肯跟我签榉木书柜那笔订单的增订合同么",
+        "span": "榉木书柜那笔订单",
+        "start": 6,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-tr-6",
+    "kind": "事业",
+    "routes": [
+      "job_application_outcome",
+      "income_salary"
+    ],
+    "cells": [
+      {
+        "text": "我同门的师姐投的制版员岗位会录取她吗",
+        "span": "我同门的师姐",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "印厂会聘用跟我同师的那位师姐做制版员么",
+        "span": "跟我同师的那位师姐",
+        "start": 5,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我同门的师姐在现单位的底薪会提高吗",
+        "span": "我同门的师姐",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "现在这家公司会给我同门的师姐涨基本工资么",
+        "span": "我同门的师姐",
+        "start": 8,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "我同门的师妹能收到印厂制版员的聘书吗",
+        "span": "我同门的师妹",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "制版岗位这回能录用我同门的师妹么",
+        "span": "我同门的师妹",
+        "start": 9,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "现单位会给我同门的师妹上调固定薪资吗",
+        "span": "我同门的师妹",
+        "start": 5,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "跟我同师的那位师妹留在现在的单位底薪会涨么",
+        "span": "跟我同师的那位师妹",
+        "start": 0,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-tr-7",
+    "kind": "投资",
+    "routes": [
+      "investment_profit",
+      "investment_liquidation"
+    ],
+    "cells": [
+      {
+        "text": "我持有的城北花圃的份额今年有利润吗",
+        "span": "城北花圃的份额",
+        "start": 4,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "年底结算城北花圃的份额这笔投资能挣钱么",
+        "span": "城北花圃的份额",
+        "start": 4,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我本月能转让手里的城北花圃的份额变现吗",
+        "span": "城北花圃的份额",
+        "start": 9,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "北边苗圃那份投资这个月能脱手换成现金么",
+        "span": "北边苗圃那份投资",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "今年城南花圃的份额会给我带来盈利吗",
+        "span": "城南花圃的份额",
+        "start": 2,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我投进南边苗圃那份投资的钱今年能赚到收益么",
+        "span": "南边苗圃那份投资",
+        "start": 3,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "这个月我找得到人接手城南花圃的份额吗",
+        "span": "城南花圃的份额",
+        "start": 10,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我能在本月把城南花圃的份额卖掉变现么",
+        "span": "城南花圃的份额",
+        "start": 6,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-tr-8",
+    "kind": "往来",
+    "routes": [
+      "borrow_money",
+      "partnership"
+    ],
+    "cells": [
+      {
+        "text": "我向青石街的布商借周转金能借成吗",
+        "span": "青石街的布商",
+        "start": 2,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "在青石街做布匹生意的商人肯把那笔周转款借给我么",
+        "span": "在青石街做布匹生意的商人",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我和青石街的布商能合伙开印染铺吗",
+        "span": "青石街的布商",
+        "start": 2,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "与青石街的布商一起经营印染作坊的合作能成么",
+        "span": "青石街的布商",
+        "start": 1,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "荷西街的布商能借我一笔资金应急吗",
+        "span": "荷西街的布商",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "这笔周转用的钱我从荷西街的布商那里借得到么",
+        "span": "荷西街的布商",
+        "start": 9,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "荷西街的布商肯跟我合开印染店吗",
+        "span": "荷西街的布商",
+        "start": 0,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我同在荷西街做布匹生意的商人谈的印染铺合伙能办成么",
+        "span": "在荷西街做布匹生意的商人",
+        "start": 2,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-tr-9",
+    "kind": "婚恋",
+    "routes": [
+      "marriage_match",
+      "person_contact_response"
+    ],
+    "cells": [
+      {
+        "text": "我和介绍人说的那位琴师这桩婚事能成吗",
+        "span": "介绍人说的那位琴师",
+        "start": 2,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我这次与介绍人说的那位琴师相亲有望成婚么",
+        "span": "介绍人说的那位琴师",
+        "start": 4,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "介绍人说的那位琴师明早会回我那条语音吗",
+        "span": "介绍人说的那位琴师",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "到明天上午相亲时认识的琴师会回复我的留言么",
+        "span": "相亲时认识的琴师",
+        "start": 5,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "我和介绍人说的那位画师的婚事能谈妥吗",
+        "span": "介绍人说的那位画师",
+        "start": 2,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "与相亲时认识的画师议的这门亲事能定下来么",
+        "span": "相亲时认识的画师",
+        "start": 1,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "明天早上介绍人说的那位画师会给我回消息吗",
+        "span": "介绍人说的那位画师",
+        "start": 4,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我明早能等到介绍人说的那位画师的语音答复么",
+        "span": "介绍人说的那位画师",
+        "start": 6,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "fq-tr-10",
+    "kind": "案子",
+    "routes": [
+      "litigation_outcome",
+      "debt_collection"
+    ],
+    "cells": [
+      {
+        "text": "西坡砂场的工程款官司法官会判我胜吗",
+        "span": "西坡砂场的工程款官司",
+        "start": 0,
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "我打西山坡砂场讨工程费的案子能赢下来么",
+        "span": "西山坡砂场讨工程费的案子",
+        "start": 2,
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "我能收齐西坡砂场的工程款官司所涉的工程款吗",
+        "span": "西坡砂场的工程款官司",
+        "start": 4,
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "西坡砂场的工程款官司那笔拖欠的工程费用能全部到手么",
+        "span": "西坡砂场的工程款官司",
+        "start": 0,
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "东坡砂场的工程款官司我能胜诉吗",
+        "span": "东坡砂场的工程款官司",
+        "start": 0,
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "法院会在东坡砂场的工程款官司上支持我的诉求么",
+        "span": "东坡砂场的工程款官司",
+        "start": 4,
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "东坡砂场的工程款官司里欠下的工程费能悉数追回吗",
+        "span": "东坡砂场的工程款官司",
+        "start": 0,
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我能拿到东山坡砂场讨工程费的案子涉及的全部欠款么",
+        "span": "东山坡砂场讨工程费的案子",
+        "start": 4,
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  }
+]
