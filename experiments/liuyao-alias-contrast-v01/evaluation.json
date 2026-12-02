@@ -1,0 +1,434 @@
+[
+  {
+    "id": "contrast-ev-1",
+    "kind": "direction",
+    "route": "travel_disruption_transport",
+    "reverse": false,
+    "a": {
+      "text": "赤湾开往银沙的渡船明天会停航吗",
+      "span": "赤湾开往银沙的渡船",
+      "start": 0,
+      "end": 9
+    },
+    "aa": {
+      "text": "我担心从赤湾出发去银沙那班船明天开不了",
+      "span": "从赤湾出发去银沙那班船",
+      "start": 3,
+      "end": 14
+    },
+    "b": {
+      "text": "明天银沙开往赤湾的渡船还能照常开吗",
+      "span": "银沙开往赤湾的渡船",
+      "start": 2,
+      "end": 11
+    },
+    "bb": {
+      "text": "想问从银沙出发去赤湾那班船明天会不会取消",
+      "span": "从银沙出发去赤湾那班船",
+      "start": 2,
+      "end": 13
+    },
+    "other": {
+      "text": "我能买到明天赤湾开往银沙的渡船的票吗",
+      "span": "赤湾开往银沙的渡船",
+      "start": 6,
+      "end": 15
+    }
+  },
+  {
+    "id": "contrast-ev-2",
+    "kind": "direction",
+    "route": "travel_execution",
+    "reverse": true,
+    "a": {
+      "text": "我周日能成行去坐沿山脊走的观光线吗",
+      "span": "沿山脊走的观光线",
+      "start": 8,
+      "end": 16
+    },
+    "aa": {
+      "text": "周日走贴着山梁的游览线路这趟我去得成吗",
+      "span": "贴着山梁的游览线路",
+      "start": 3,
+      "end": 12
+    },
+    "b": {
+      "text": "我周日想走沿谷底走的观光线能去成吗",
+      "span": "沿谷底走的观光线",
+      "start": 5,
+      "end": 13
+    },
+    "bb": {
+      "text": "周日我能出发走贴着沟底的游览线路吗",
+      "span": "贴着沟底的游览线路",
+      "start": 7,
+      "end": 16
+    },
+    "other": {
+      "text": "沿山脊走的观光线周日会因落石封闭吗",
+      "span": "沿山脊走的观光线",
+      "start": 0,
+      "end": 8
+    }
+  },
+  {
+    "id": "contrast-ev-3",
+    "kind": "direction",
+    "route": "travel_disruption_transport",
+    "reverse": false,
+    "a": {
+      "text": "蒲镇去洛津的头班车周一会误点吗",
+      "span": "蒲镇去洛津的头班车",
+      "start": 0,
+      "end": 9
+    },
+    "aa": {
+      "text": "周一从蒲镇往洛津最早那班会晚开吗",
+      "span": "从蒲镇往洛津最早那班",
+      "start": 2,
+      "end": 12
+    },
+    "b": {
+      "text": "周一蒲镇去洛津的末班车会不会晚发",
+      "span": "蒲镇去洛津的末班车",
+      "start": 2,
+      "end": 11
+    },
+    "bb": {
+      "text": "我想知道从蒲镇往洛津最晚那班周一能准点发车么",
+      "span": "从蒲镇往洛津最晚那班",
+      "start": 4,
+      "end": 14
+    },
+    "other": {
+      "text": "周一我能赶上蒲镇去洛津的头班车去实习吗",
+      "span": "蒲镇去洛津的头班车",
+      "start": 6,
+      "end": 15
+    }
+  },
+  {
+    "id": "contrast-ev-4",
+    "kind": "person",
+    "route": "person_contact_response",
+    "reverse": true,
+    "a": {
+      "text": "我爱人的父亲今晚会回我电话吗",
+      "span": "我爱人的父亲",
+      "start": 0,
+      "end": 6
+    },
+    "aa": {
+      "text": "今晚我岳父会给我回电吗",
+      "span": "我岳父",
+      "start": 2,
+      "end": 5
+    },
+    "b": {
+      "text": "我想知道我爱人的母亲今夜会回我电话吗",
+      "span": "我爱人的母亲",
+      "start": 4,
+      "end": 10
+    },
+    "bb": {
+      "text": "晚上我岳母会打回来吗",
+      "span": "我岳母",
+      "start": 2,
+      "end": 5
+    },
+    "other": {
+      "text": "我爱人的父亲这个月能办成退休手续吗",
+      "span": "我爱人的父亲",
+      "start": 0,
+      "end": 6
+    }
+  },
+  {
+    "id": "contrast-ev-5",
+    "kind": "person",
+    "route": "exam_rank_result",
+    "reverse": false,
+    "a": {
+      "text": "双胞胎里的哥哥在本周棋赛能排进前三吗",
+      "span": "双胞胎里的哥哥",
+      "start": 0,
+      "end": 7
+    },
+    "aa": {
+      "text": "这周棋赛双生兄弟中先出生的那个有没有前三名",
+      "span": "双生兄弟中先出生的那个",
+      "start": 4,
+      "end": 15
+    },
+    "b": {
+      "text": "双胞胎里的弟弟这次棋赛有希望进前三吗",
+      "span": "双胞胎里的弟弟",
+      "start": 0,
+      "end": 7
+    },
+    "bb": {
+      "text": "本周棋赛前三名能有双生兄弟中后出生的那个吗",
+      "span": "双生兄弟中后出生的那个",
+      "start": 9,
+      "end": 20
+    },
+    "other": {
+      "text": "双胞胎里的哥哥能拿到这次棋赛发的交通补贴吗",
+      "span": "双胞胎里的哥哥",
+      "start": 0,
+      "end": 7
+    }
+  },
+  {
+    "id": "contrast-ev-6",
+    "kind": "person",
+    "route": "job_application_outcome",
+    "reverse": true,
+    "a": {
+      "text": "厂里会录用织布车间的乔师傅当培训员吗",
+      "span": "织布车间的乔师傅",
+      "start": 5,
+      "end": 13
+    },
+    "aa": {
+      "text": "在织造间干活的老乔能拿到厂里培训员的聘书吗",
+      "span": "在织造间干活的老乔",
+      "start": 0,
+      "end": 9
+    },
+    "b": {
+      "text": "染布车间的乔师傅能被厂里聘为培训员吗",
+      "span": "染布车间的乔师傅",
+      "start": 0,
+      "end": 8
+    },
+    "bb": {
+      "text": "厂里的培训员岗位会选上在染色间干活的老乔吗",
+      "span": "在染色间干活的老乔",
+      "start": 11,
+      "end": 20
+    },
+    "other": {
+      "text": "织布车间的乔师傅能通过周五的叉车证考试吗",
+      "span": "织布车间的乔师傅",
+      "start": 0,
+      "end": 8
+    }
+  },
+  {
+    "id": "contrast-ev-7",
+    "kind": "item",
+    "route": "lost_property_recovery",
+    "reverse": false,
+    "a": {
+      "text": "昨天丢的银边黑框眼镜还能找回来吗",
+      "span": "银边黑框眼镜",
+      "start": 4,
+      "end": 10
+    },
+    "aa": {
+      "text": "我想知道遗失的黑框上镶银线的那副镜子能否寻回",
+      "span": "黑框上镶银线的那副镜子",
+      "start": 7,
+      "end": 18
+    },
+    "b": {
+      "text": "落下的金边黑框眼镜我还能找到吗",
+      "span": "金边黑框眼镜",
+      "start": 3,
+      "end": 9
+    },
+    "bb": {
+      "text": "遗失的黑框上镶金线的那副镜子会找回来么",
+      "span": "黑框上镶金线的那副镜子",
+      "start": 3,
+      "end": 14
+    },
+    "other": {
+      "text": "若找回银边黑框眼镜店里肯帮我换镜片吗",
+      "span": "银边黑框眼镜",
+      "start": 3,
+      "end": 9
+    }
+  },
+  {
+    "id": "contrast-ev-8",
+    "kind": "item",
+    "route": "receive_item",
+    "reverse": true,
+    "a": {
+      "text": "姨妈托运的白鹭纹茶巾这周能送到我家吗",
+      "span": "白鹭纹茶巾",
+      "start": 5,
+      "end": 10
+    },
+    "aa": {
+      "text": "本周我能收到绣了白鹭的拭茶布吗",
+      "span": "绣了白鹭的拭茶布",
+      "start": 6,
+      "end": 14
+    },
+    "b": {
+      "text": "我这周能拿到托运的喜鹊纹茶巾吗",
+      "span": "喜鹊纹茶巾",
+      "start": 9,
+      "end": 14
+    },
+    "bb": {
+      "text": "本周绣了喜鹊的拭茶布能寄到我手里么",
+      "span": "绣了喜鹊的拭茶布",
+      "start": 2,
+      "end": 10
+    },
+    "other": {
+      "text": "白鹭纹茶巾这周能卖出我报的价吗",
+      "span": "白鹭纹茶巾",
+      "start": 0,
+      "end": 5
+    }
+  },
+  {
+    "id": "contrast-ev-9",
+    "kind": "item",
+    "route": "item_purchase",
+    "reverse": false,
+    "a": {
+      "text": "集上那把七弦小竖琴我明天能买下来吗",
+      "span": "七弦小竖琴",
+      "start": 4,
+      "end": 9
+    },
+    "aa": {
+      "text": "明天我有机会买到装七根弦的小箜篌么",
+      "span": "装七根弦的小箜篌",
+      "start": 8,
+      "end": 16
+    },
+    "b": {
+      "text": "我明天去集市能买下九弦小竖琴吗",
+      "span": "九弦小竖琴",
+      "start": 9,
+      "end": 14
+    },
+    "bb": {
+      "text": "明天装九根弦的小箜篌我买得到么",
+      "span": "装九根弦的小箜篌",
+      "start": 2,
+      "end": 10
+    },
+    "other": {
+      "text": "集上那把七弦小竖琴运回家的路上会摔坏吗",
+      "span": "七弦小竖琴",
+      "start": 4,
+      "end": 9
+    }
+  },
+  {
+    "id": "contrast-ev-10",
+    "kind": "event",
+    "route": "litigation_outcome",
+    "reverse": true,
+    "a": {
+      "text": "北棚漏雨赔偿案法院会判我胜诉吗",
+      "span": "北棚漏雨赔偿案",
+      "start": 0,
+      "end": 7
+    },
+    "aa": {
+      "text": "我能打赢为北侧棚屋渗水索赔的官司么",
+      "span": "为北侧棚屋渗水索赔的官司",
+      "start": 4,
+      "end": 16
+    },
+    "b": {
+      "text": "我在南棚漏雨赔偿案里会赢吗",
+      "span": "南棚漏雨赔偿案",
+      "start": 2,
+      "end": 9
+    },
+    "bb": {
+      "text": "为南侧棚屋渗水索赔的官司法官会判我赢吗",
+      "span": "为南侧棚屋渗水索赔的官司",
+      "start": 0,
+      "end": 12
+    },
+    "other": {
+      "text": "北棚漏雨赔偿案今年能执行到赔款吗",
+      "span": "北棚漏雨赔偿案",
+      "start": 0,
+      "end": 7
+    }
+  },
+  {
+    "id": "contrast-ev-11",
+    "kind": "event",
+    "route": "income_bonus",
+    "reverse": false,
+    "a": {
+      "text": "汛期巡堤夜班奖我这个月能领到吗",
+      "span": "汛期巡堤夜班奖",
+      "start": 0,
+      "end": 7
+    },
+    "aa": {
+      "text": "这个月会给我发防汛时晚上查堤的奖金吗",
+      "span": "防汛时晚上查堤的奖金",
+      "start": 7,
+      "end": 17
+    },
+    "b": {
+      "text": "我本月能拿到汛期巡堤日班奖么",
+      "span": "汛期巡堤日班奖",
+      "start": 6,
+      "end": 13
+    },
+    "bb": {
+      "text": "这个月防汛时白天查堤的奖金能发到我手上吗",
+      "span": "防汛时白天查堤的奖金",
+      "start": 3,
+      "end": 13
+    },
+    "other": {
+      "text": "汛期巡堤夜班奖明年会取消吗",
+      "span": "汛期巡堤夜班奖",
+      "start": 0,
+      "end": 7
+    }
+  },
+  {
+    "id": "contrast-ev-12",
+    "kind": "event",
+    "route": "job_application_outcome",
+    "reverse": true,
+    "a": {
+      "text": "石窟彩绘记录员的选聘会录用我么",
+      "span": "石窟彩绘记录员的选聘",
+      "start": 0,
+      "end": 10
+    },
+    "aa": {
+      "text": "我能通过招人给石窟壁画做记录的那场招聘吗",
+      "span": "招人给石窟壁画做记录的那场招聘",
+      "start": 4,
+      "end": 19
+    },
+    "b": {
+      "text": "石窟彩绘修复员的选聘我能拿到聘书吗",
+      "span": "石窟彩绘修复员的选聘",
+      "start": 0,
+      "end": 10
+    },
+    "bb": {
+      "text": "我能在招人给石窟壁画做修复的那场招聘中获聘吗",
+      "span": "招人给石窟壁画做修复的那场招聘",
+      "start": 3,
+      "end": 18
+    },
+    "other": {
+      "text": "石窟彩绘记录员的选聘原定下周的面试会延期吗",
+      "span": "石窟彩绘记录员的选聘",
+      "start": 0,
+      "end": 10
+    }
+  }
+]
