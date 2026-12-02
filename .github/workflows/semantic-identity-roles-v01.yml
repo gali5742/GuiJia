@@ -1,0 +1,41 @@
+name: Evaluate referent identity and argument roles
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-identity-roles-v01/run.mjs', 'experiments/liuyao-identity-roles-v01/training.json', 'experiments/liuyao-identity-roles-v01/evaluation.json', '.github/workflows/semantic-identity-roles-v01.yml']
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Verify split allocation and contamination
+        run: node --require ./scripts/liuyao-semantic-v013-candidate-v07-evaluation-read-guard.cjs experiments/liuyao-identity-roles-v01/run.mjs audit
+      - name: Install pinned encoder
+        run: |
+          npm install --prefix "$RUNNER_TEMP/runtime" --no-save --package-lock=false --no-audit --no-fund @huggingface/transformers@4.2.0
+          echo "GUIJIA_TRANSFORMERS_PACKAGE_DIR=$RUNNER_TEMP/runtime/node_modules/@huggingface/transformers" >> "$GITHUB_ENV"
+          echo "GUIJIA_ENCODER_CACHE_DIR=$RUNNER_TEMP/encoder" >> "$GITHUB_ENV"
+      - name: Train frozen comparison heads
+        run: |
+          node --require ./scripts/liuyao-semantic-v013-candidate-v07-evaluation-read-guard.cjs experiments/liuyao-identity-roles-v01/run.mjs train
+          echo "LOCK_DIGEST=$(sha256sum roles-weights.json | cut -d' ' -f1)" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: identity-roles-weights
+          path: roles-weights.json
+          if-no-files-found: error
+      - name: Evaluate fixed heads
+        run: node --require ./scripts/liuyao-semantic-v013-candidate-v07-evaluation-read-guard.cjs experiments/liuyao-identity-roles-v01/run.mjs score
+      - uses: actions/upload-artifact@v4
+        with:
+          name: identity-roles-results
+          path: roles-report.json
+          if-no-files-found: error

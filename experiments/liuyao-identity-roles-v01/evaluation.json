@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "roles-ev-1",
+    "kind": "direction",
+    "route": "travel_disruption_transport",
+    "reverse": false,
+    "a": {
+      "text": "石塘开往莲洲的快艇周五会停班吗",
+      "span": "石塘开往莲洲的快艇",
+      "start": 0,
+      "end": 9,
+      "terms": {
+        "text": "石塘开往莲洲的快艇",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "石塘",
+          "text": "石塘开往莲洲的快艇"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "莲洲",
+          "text": "石塘开往莲洲的快艇"
+        }
+      }
+    },
+    "aa": {
+      "text": "周五终点莲洲从石塘出发的快艇会取消吗",
+      "span": "终点莲洲从石塘出发的快艇",
+      "start": 2,
+      "end": 14,
+      "terms": {
+        "text": "终点莲洲从石塘出发的快艇",
+        "second": {
+          "start": 2,
+          "end": 4,
+          "span": "莲洲",
+          "text": "终点莲洲从石塘出发的快艇"
+        },
+        "first": {
+          "start": 5,
+          "end": 7,
+          "span": "石塘",
+          "text": "终点莲洲从石塘出发的快艇"
+        }
+      }
+    },
+    "b": {
+      "text": "我想问周五莲洲开往石塘的快艇开不开",
+      "span": "莲洲开往石塘的快艇",
+      "start": 5,
+      "end": 14,
+      "terms": {
+        "text": "莲洲开往石塘的快艇",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "莲洲",
+          "text": "莲洲开往石塘的快艇"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "石塘",
+          "text": "莲洲开往石塘的快艇"
+        }
+      }
+    },
+    "bb": {
+      "text": "终点石塘从莲洲出发的快艇周五会停开吗",
+      "span": "终点石塘从莲洲出发的快艇",
+      "start": 0,
+      "end": 12,
+      "terms": {
+        "text": "终点石塘从莲洲出发的快艇",
+        "second": {
+          "start": 2,
+          "end": 4,
+          "span": "石塘",
+          "text": "终点石塘从莲洲出发的快艇"
+        },
+        "first": {
+          "start": 5,
+          "end": 7,
+          "span": "莲洲",
+          "text": "终点石塘从莲洲出发的快艇"
+        }
+      }
+    },
+    "other": {
+      "text": "我能订上周五石塘开往莲洲的快艇的座位吗",
+      "span": "石塘开往莲洲的快艇",
+      "start": 6,
+      "end": 15,
+      "terms": {
+        "text": "石塘开往莲洲的快艇",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "石塘",
+          "text": "石塘开往莲洲的快艇"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "莲洲",
+          "text": "石塘开往莲洲的快艇"
+        }
+      }
+    },
+    "repeat": {
+      "text": "我想知道周五石塘开往莲洲的快艇还开不开",
+      "span": "石塘开往莲洲的快艇",
+      "start": 6,
+      "end": 15,
+      "terms": {
+        "text": "石塘开往莲洲的快艇",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "石塘",
+          "text": "石塘开往莲洲的快艇"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "莲洲",
+          "text": "石塘开往莲洲的快艇"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-2",
+    "kind": "direction",
+    "route": "travel_execution",
+    "reverse": true,
+    "a": {
+      "text": "我下周坐从槐镇去古屏的旅游车能去成吗",
+      "span": "从槐镇去古屏的旅游车",
+      "start": 4,
+      "end": 14,
+      "terms": {
+        "text": "从槐镇去古屏的旅游车",
+        "first": {
+          "start": 1,
+          "end": 3,
+          "span": "槐镇",
+          "text": "从槐镇去古屏的旅游车"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "古屏",
+          "text": "从槐镇去古屏的旅游车"
+        }
+      }
+    },
+    "aa": {
+      "text": "我下周能出发坐到古屏去且在槐镇上车的游览巴士么",
+      "span": "到古屏去且在槐镇上车的游览巴士",
+      "start": 7,
+      "end": 22,
+      "terms": {
+        "text": "到古屏去且在槐镇上车的游览巴士",
+        "second": {
+          "start": 1,
+          "end": 3,
+          "span": "古屏",
+          "text": "到古屏去且在槐镇上车的游览巴士"
+        },
+        "first": {
+          "start": 6,
+          "end": 8,
+          "span": "槐镇",
+          "text": "到古屏去且在槐镇上车的游览巴士"
+        }
+      }
+    },
+    "b": {
+      "text": "我下周搭从古屏去槐镇的旅游车能成行吗",
+      "span": "从古屏去槐镇的旅游车",
+      "start": 4,
+      "end": 14,
+      "terms": {
+        "text": "从古屏去槐镇的旅游车",
+        "first": {
+          "start": 1,
+          "end": 3,
+          "span": "古屏",
+          "text": "从古屏去槐镇的旅游车"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "槐镇",
+          "text": "从古屏去槐镇的旅游车"
+        }
+      }
+    },
+    "bb": {
+      "text": "下周搭到槐镇去且在古屏上车的游览巴士我能启程吗",
+      "span": "到槐镇去且在古屏上车的游览巴士",
+      "start": 3,
+      "end": 18,
+      "terms": {
+        "text": "到槐镇去且在古屏上车的游览巴士",
+        "second": {
+          "start": 1,
+          "end": 3,
+          "span": "槐镇",
+          "text": "到槐镇去且在古屏上车的游览巴士"
+        },
+        "first": {
+          "start": 6,
+          "end": 8,
+          "span": "古屏",
+          "text": "到槐镇去且在古屏上车的游览巴士"
+        }
+      }
+    },
+    "other": {
+      "text": "下周从槐镇去古屏的旅游车会因检修而停开吗",
+      "span": "从槐镇去古屏的旅游车",
+      "start": 2,
+      "end": 12,
+      "terms": {
+        "text": "从槐镇去古屏的旅游车",
+        "first": {
+          "start": 1,
+          "end": 3,
+          "span": "槐镇",
+          "text": "从槐镇去古屏的旅游车"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "古屏",
+          "text": "从槐镇去古屏的旅游车"
+        }
+      }
+    },
+    "repeat": {
+      "text": "下周我打算坐从槐镇去古屏的旅游车能成行吗",
+      "span": "从槐镇去古屏的旅游车",
+      "start": 6,
+      "end": 16,
+      "terms": {
+        "text": "从槐镇去古屏的旅游车",
+        "first": {
+          "start": 1,
+          "end": 3,
+          "span": "槐镇",
+          "text": "从槐镇去古屏的旅游车"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "古屏",
+          "text": "从槐镇去古屏的旅游车"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-3",
+    "kind": "direction",
+    "route": "travel_disruption_transport",
+    "reverse": false,
+    "a": {
+      "text": "竹浦发往芦台的夜车今晚会晚点吗",
+      "span": "竹浦发往芦台的夜车",
+      "start": 0,
+      "end": 9,
+      "terms": {
+        "text": "竹浦发往芦台的夜车",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "竹浦",
+          "text": "竹浦发往芦台的夜车"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "芦台",
+          "text": "竹浦发往芦台的夜车"
+        }
+      }
+    },
+    "aa": {
+      "text": "今晚在竹浦始发以芦台为终点的夜班车会推迟发车么",
+      "span": "在竹浦始发以芦台为终点的夜班车",
+      "start": 2,
+      "end": 17,
+      "terms": {
+        "text": "在竹浦始发以芦台为终点的夜班车",
+        "first": {
+          "start": 1,
+          "end": 3,
+          "span": "竹浦",
+          "text": "在竹浦始发以芦台为终点的夜班车"
+        },
+        "second": {
+          "start": 6,
+          "end": 8,
+          "span": "芦台",
+          "text": "在竹浦始发以芦台为终点的夜班车"
+        }
+      }
+    },
+    "b": {
+      "text": "芦台发往竹浦的夜车今晚能准时开吗",
+      "span": "芦台发往竹浦的夜车",
+      "start": 0,
+      "end": 9,
+      "terms": {
+        "text": "芦台发往竹浦的夜车",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "芦台",
+          "text": "芦台发往竹浦的夜车"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "竹浦",
+          "text": "芦台发往竹浦的夜车"
+        }
+      }
+    },
+    "bb": {
+      "text": "今晚在芦台始发以竹浦为终点的夜班车是否会延发",
+      "span": "在芦台始发以竹浦为终点的夜班车",
+      "start": 2,
+      "end": 17,
+      "terms": {
+        "text": "在芦台始发以竹浦为终点的夜班车",
+        "first": {
+          "start": 1,
+          "end": 3,
+          "span": "芦台",
+          "text": "在芦台始发以竹浦为终点的夜班车"
+        },
+        "second": {
+          "start": 6,
+          "end": 8,
+          "span": "竹浦",
+          "text": "在芦台始发以竹浦为终点的夜班车"
+        }
+      }
+    },
+    "other": {
+      "text": "我今晚坐竹浦发往芦台的夜车去办事能成行吗",
+      "span": "竹浦发往芦台的夜车",
+      "start": 4,
+      "end": 13,
+      "terms": {
+        "text": "竹浦发往芦台的夜车",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "竹浦",
+          "text": "竹浦发往芦台的夜车"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "芦台",
+          "text": "竹浦发往芦台的夜车"
+        }
+      }
+    },
+    "repeat": {
+      "text": "我想知道今晚竹浦发往芦台的夜车是否误点",
+      "span": "竹浦发往芦台的夜车",
+      "start": 6,
+      "end": 15,
+      "terms": {
+        "text": "竹浦发往芦台的夜车",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "竹浦",
+          "text": "竹浦发往芦台的夜车"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "芦台",
+          "text": "竹浦发往芦台的夜车"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-4",
+    "kind": "person",
+    "route": "person_contact_response",
+    "reverse": true,
+    "a": {
+      "text": "这周上午班的马教练会回我消息吗",
+      "span": "上午班的马教练",
+      "start": 2,
+      "end": 9,
+      "terms": {
+        "text": "上午班的马教练",
+        "first": {
+          "start": 0,
+          "end": 3,
+          "span": "上午班",
+          "text": "上午班的马教练"
+        },
+        "second": {
+          "start": 4,
+          "end": 7,
+          "span": "马教练",
+          "text": "上午班的马教练"
+        }
+      }
+    },
+    "aa": {
+      "text": "带早班训练的老马本周会答复我么",
+      "span": "带早班训练的老马",
+      "start": 0,
+      "end": 8,
+      "terms": {
+        "text": "带早班训练的老马",
+        "first": {
+          "start": 1,
+          "end": 3,
+          "span": "早班",
+          "text": "带早班训练的老马"
+        },
+        "second": {
+          "start": 6,
+          "end": 8,
+          "span": "老马",
+          "text": "带早班训练的老马"
+        }
+      }
+    },
+    "b": {
+      "text": "下午班的马教练这周会不会回我消息",
+      "span": "下午班的马教练",
+      "start": 0,
+      "end": 7,
+      "terms": {
+        "text": "下午班的马教练",
+        "first": {
+          "start": 0,
+          "end": 3,
+          "span": "下午班",
+          "text": "下午班的马教练"
+        },
+        "second": {
+          "start": 4,
+          "end": 7,
+          "span": "马教练",
+          "text": "下午班的马教练"
+        }
+      }
+    },
+    "bb": {
+      "text": "本周带午后班训练的老马能给我回复吗",
+      "span": "带午后班训练的老马",
+      "start": 2,
+      "end": 11,
+      "terms": {
+        "text": "带午后班训练的老马",
+        "first": {
+          "start": 1,
+          "end": 4,
+          "span": "午后班",
+          "text": "带午后班训练的老马"
+        },
+        "second": {
+          "start": 7,
+          "end": 9,
+          "span": "老马",
+          "text": "带午后班训练的老马"
+        }
+      }
+    },
+    "other": {
+      "text": "上午班的马教练这周能退我押金吗",
+      "span": "上午班的马教练",
+      "start": 0,
+      "end": 7,
+      "terms": {
+        "text": "上午班的马教练",
+        "first": {
+          "start": 0,
+          "end": 3,
+          "span": "上午班",
+          "text": "上午班的马教练"
+        },
+        "second": {
+          "start": 4,
+          "end": 7,
+          "span": "马教练",
+          "text": "上午班的马教练"
+        }
+      }
+    },
+    "repeat": {
+      "text": "我发的消息这周能得到上午班的马教练的回复么",
+      "span": "上午班的马教练",
+      "start": 10,
+      "end": 17,
+      "terms": {
+        "text": "上午班的马教练",
+        "first": {
+          "start": 0,
+          "end": 3,
+          "span": "上午班",
+          "text": "上午班的马教练"
+        },
+        "second": {
+          "start": 4,
+          "end": 7,
+          "span": "马教练",
+          "text": "上午班的马教练"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-5",
+    "kind": "person",
+    "route": "job_application_outcome",
+    "reverse": false,
+    "a": {
+      "text": "大伯家的儿子能被物流处聘为司机吗",
+      "span": "大伯家的儿子",
+      "start": 0,
+      "end": 6,
+      "terms": {
+        "text": "大伯家的儿子",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "大伯",
+          "text": "大伯家的儿子"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "儿子",
+          "text": "大伯家的儿子"
+        }
+      }
+    },
+    "aa": {
+      "text": "物流处会录用我爸的大哥家的男孩当司机吗",
+      "span": "我爸的大哥家的男孩",
+      "start": 6,
+      "end": 15,
+      "terms": {
+        "text": "我爸的大哥家的男孩",
+        "first": {
+          "start": 3,
+          "end": 5,
+          "span": "大哥",
+          "text": "我爸的大哥家的男孩"
+        },
+        "second": {
+          "start": 7,
+          "end": 9,
+          "span": "男孩",
+          "text": "我爸的大哥家的男孩"
+        }
+      }
+    },
+    "b": {
+      "text": "我想问二伯家的儿子应聘物流处司机能成功吗",
+      "span": "二伯家的儿子",
+      "start": 3,
+      "end": 9,
+      "terms": {
+        "text": "二伯家的儿子",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "二伯",
+          "text": "二伯家的儿子"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "儿子",
+          "text": "二伯家的儿子"
+        }
+      }
+    },
+    "bb": {
+      "text": "物流处能选上我爸的二哥家的男孩当司机吗",
+      "span": "我爸的二哥家的男孩",
+      "start": 6,
+      "end": 15,
+      "terms": {
+        "text": "我爸的二哥家的男孩",
+        "first": {
+          "start": 3,
+          "end": 5,
+          "span": "二哥",
+          "text": "我爸的二哥家的男孩"
+        },
+        "second": {
+          "start": 7,
+          "end": 9,
+          "span": "男孩",
+          "text": "我爸的二哥家的男孩"
+        }
+      }
+    },
+    "other": {
+      "text": "大伯家的儿子年底能考过调度员资格证么",
+      "span": "大伯家的儿子",
+      "start": 0,
+      "end": 6,
+      "terms": {
+        "text": "大伯家的儿子",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "大伯",
+          "text": "大伯家的儿子"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "儿子",
+          "text": "大伯家的儿子"
+        }
+      }
+    },
+    "repeat": {
+      "text": "物流处司机这份工作会录用大伯家的儿子吗",
+      "span": "大伯家的儿子",
+      "start": 12,
+      "end": 18,
+      "terms": {
+        "text": "大伯家的儿子",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "大伯",
+          "text": "大伯家的儿子"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "儿子",
+          "text": "大伯家的儿子"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-6",
+    "kind": "person",
+    "route": "exam_rank_result",
+    "reverse": true,
+    "a": {
+      "text": "田径队的替补跳高选手这次能进前八吗",
+      "span": "田径队的替补跳高选手",
+      "start": 0,
+      "end": 10,
+      "terms": {
+        "text": "田径队的替补跳高选手",
+        "first": {
+          "start": 4,
+          "end": 6,
+          "span": "替补",
+          "text": "田径队的替补跳高选手"
+        },
+        "second": {
+          "start": 6,
+          "end": 10,
+          "span": "跳高选手",
+          "text": "田径队的替补跳高选手"
+        }
+      }
+    },
+    "aa": {
+      "text": "校运会前八能有田径队里候补的跳高运动员么",
+      "span": "田径队里候补的跳高运动员",
+      "start": 7,
+      "end": 19,
+      "terms": {
+        "text": "田径队里候补的跳高运动员",
+        "first": {
+          "start": 4,
+          "end": 6,
+          "span": "候补",
+          "text": "田径队里候补的跳高运动员"
+        },
+        "second": {
+          "start": 7,
+          "end": 12,
+          "span": "跳高运动员",
+          "text": "田径队里候补的跳高运动员"
+        }
+      }
+    },
+    "b": {
+      "text": "田径队的主力跳高选手这回能进前八吗",
+      "span": "田径队的主力跳高选手",
+      "start": 0,
+      "end": 10,
+      "terms": {
+        "text": "田径队的主力跳高选手",
+        "first": {
+          "start": 4,
+          "end": 6,
+          "span": "主力",
+          "text": "田径队的主力跳高选手"
+        },
+        "second": {
+          "start": 6,
+          "end": 10,
+          "span": "跳高选手",
+          "text": "田径队的主力跳高选手"
+        }
+      }
+    },
+    "bb": {
+      "text": "这次前八有田径队里首发的跳高运动员吗",
+      "span": "田径队里首发的跳高运动员",
+      "start": 5,
+      "end": 17,
+      "terms": {
+        "text": "田径队里首发的跳高运动员",
+        "first": {
+          "start": 4,
+          "end": 6,
+          "span": "首发",
+          "text": "田径队里首发的跳高运动员"
+        },
+        "second": {
+          "start": 7,
+          "end": 12,
+          "span": "跳高运动员",
+          "text": "田径队里首发的跳高运动员"
+        }
+      }
+    },
+    "other": {
+      "text": "田径队的替补跳高选手能领到本次训练津贴吗",
+      "span": "田径队的替补跳高选手",
+      "start": 0,
+      "end": 10,
+      "terms": {
+        "text": "田径队的替补跳高选手",
+        "first": {
+          "start": 4,
+          "end": 6,
+          "span": "替补",
+          "text": "田径队的替补跳高选手"
+        },
+        "second": {
+          "start": 6,
+          "end": 10,
+          "span": "跳高选手",
+          "text": "田径队的替补跳高选手"
+        }
+      }
+    },
+    "repeat": {
+      "text": "这次比赛田径队的替补跳高选手能排在前八名吗",
+      "span": "田径队的替补跳高选手",
+      "start": 4,
+      "end": 14,
+      "terms": {
+        "text": "田径队的替补跳高选手",
+        "first": {
+          "start": 4,
+          "end": 6,
+          "span": "替补",
+          "text": "田径队的替补跳高选手"
+        },
+        "second": {
+          "start": 6,
+          "end": 10,
+          "span": "跳高选手",
+          "text": "田径队的替补跳高选手"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-7",
+    "kind": "item",
+    "route": "lost_property_recovery",
+    "reverse": false,
+    "a": {
+      "text": "落在客栈的双燕纹扇套我还能找回来吗",
+      "span": "双燕纹扇套",
+      "start": 5,
+      "end": 10,
+      "terms": {
+        "text": "双燕纹扇套",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "双燕",
+          "text": "双燕纹扇套"
+        },
+        "second": {
+          "start": 3,
+          "end": 5,
+          "span": "扇套",
+          "text": "双燕纹扇套"
+        }
+      }
+    },
+    "aa": {
+      "text": "我能寻回那只绣着两只燕子的扇袋么",
+      "span": "绣着两只燕子的扇袋",
+      "start": 6,
+      "end": 15,
+      "terms": {
+        "text": "绣着两只燕子的扇袋",
+        "first": {
+          "start": 2,
+          "end": 6,
+          "span": "两只燕子",
+          "text": "绣着两只燕子的扇袋"
+        },
+        "second": {
+          "start": 7,
+          "end": 9,
+          "span": "扇袋",
+          "text": "绣着两只燕子的扇袋"
+        }
+      }
+    },
+    "b": {
+      "text": "客栈里遗失的双蝶纹扇套还能寻到吗",
+      "span": "双蝶纹扇套",
+      "start": 6,
+      "end": 11,
+      "terms": {
+        "text": "双蝶纹扇套",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "双蝶",
+          "text": "双蝶纹扇套"
+        },
+        "second": {
+          "start": 3,
+          "end": 5,
+          "span": "扇套",
+          "text": "双蝶纹扇套"
+        }
+      }
+    },
+    "bb": {
+      "text": "那只绣着两只蝴蝶的扇袋有希望找回吗",
+      "span": "绣着两只蝴蝶的扇袋",
+      "start": 2,
+      "end": 11,
+      "terms": {
+        "text": "绣着两只蝴蝶的扇袋",
+        "first": {
+          "start": 2,
+          "end": 6,
+          "span": "两只蝴蝶",
+          "text": "绣着两只蝴蝶的扇袋"
+        },
+        "second": {
+          "start": 7,
+          "end": 9,
+          "span": "扇袋",
+          "text": "绣着两只蝴蝶的扇袋"
+        }
+      }
+    },
+    "other": {
+      "text": "找到双燕纹扇套以后我还能照原价卖掉吗",
+      "span": "双燕纹扇套",
+      "start": 2,
+      "end": 7,
+      "terms": {
+        "text": "双燕纹扇套",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "双燕",
+          "text": "双燕纹扇套"
+        },
+        "second": {
+          "start": 3,
+          "end": 5,
+          "span": "扇套",
+          "text": "双燕纹扇套"
+        }
+      }
+    },
+    "repeat": {
+      "text": "我还能寻回落在客栈的双燕纹扇套么",
+      "span": "双燕纹扇套",
+      "start": 10,
+      "end": 15,
+      "terms": {
+        "text": "双燕纹扇套",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "双燕",
+          "text": "双燕纹扇套"
+        },
+        "second": {
+          "start": 3,
+          "end": 5,
+          "span": "扇套",
+          "text": "双燕纹扇套"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-8",
+    "kind": "item",
+    "route": "receive_item",
+    "reverse": true,
+    "a": {
+      "text": "我托人从山里带的长嘴茶壶周末能到手吗",
+      "span": "长嘴茶壶",
+      "start": 8,
+      "end": 12,
+      "terms": {
+        "text": "长嘴茶壶",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "长嘴",
+          "text": "长嘴茶壶"
+        },
+        "second": {
+          "start": 2,
+          "end": 4,
+          "span": "茶壶",
+          "text": "长嘴茶壶"
+        }
+      }
+    },
+    "aa": {
+      "text": "周末我能收到那把出水口细长的茶器吗",
+      "span": "出水口细长的茶器",
+      "start": 8,
+      "end": 16,
+      "terms": {
+        "text": "出水口细长的茶器",
+        "first": {
+          "start": 3,
+          "end": 5,
+          "span": "细长",
+          "text": "出水口细长的茶器"
+        },
+        "second": {
+          "start": 6,
+          "end": 8,
+          "span": "茶器",
+          "text": "出水口细长的茶器"
+        }
+      }
+    },
+    "b": {
+      "text": "短嘴茶壶周末能带到我手上吗",
+      "span": "短嘴茶壶",
+      "start": 0,
+      "end": 4,
+      "terms": {
+        "text": "短嘴茶壶",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "短嘴",
+          "text": "短嘴茶壶"
+        },
+        "second": {
+          "start": 2,
+          "end": 4,
+          "span": "茶壶",
+          "text": "短嘴茶壶"
+        }
+      }
+    },
+    "bb": {
+      "text": "那把出水口短短的茶器周末会送达吗",
+      "span": "出水口短短的茶器",
+      "start": 2,
+      "end": 10,
+      "terms": {
+        "text": "出水口短短的茶器",
+        "first": {
+          "start": 3,
+          "end": 5,
+          "span": "短短",
+          "text": "出水口短短的茶器"
+        },
+        "second": {
+          "start": 6,
+          "end": 8,
+          "span": "茶器",
+          "text": "出水口短短的茶器"
+        }
+      }
+    },
+    "other": {
+      "text": "长嘴茶壶拿去旧货店能卖到五百吗",
+      "span": "长嘴茶壶",
+      "start": 0,
+      "end": 4,
+      "terms": {
+        "text": "长嘴茶壶",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "长嘴",
+          "text": "长嘴茶壶"
+        },
+        "second": {
+          "start": 2,
+          "end": 4,
+          "span": "茶壶",
+          "text": "长嘴茶壶"
+        }
+      }
+    },
+    "repeat": {
+      "text": "那把长嘴茶壶这个周末能交到我手里么",
+      "span": "长嘴茶壶",
+      "start": 2,
+      "end": 6,
+      "terms": {
+        "text": "长嘴茶壶",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "长嘴",
+          "text": "长嘴茶壶"
+        },
+        "second": {
+          "start": 2,
+          "end": 4,
+          "span": "茶壶",
+          "text": "长嘴茶壶"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-9",
+    "kind": "item",
+    "route": "item_purchase",
+    "reverse": false,
+    "a": {
+      "text": "明天我能买到十二齿的木耙么",
+      "span": "十二齿的木耙",
+      "start": 6,
+      "end": 12,
+      "terms": {
+        "text": "十二齿的木耙",
+        "first": {
+          "start": 0,
+          "end": 3,
+          "span": "十二齿",
+          "text": "十二齿的木耙"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "木耙",
+          "text": "十二齿的木耙"
+        }
+      }
+    },
+    "aa": {
+      "text": "明天市集上带十二个钉齿的木制耙子我能买下来吗",
+      "span": "带十二个钉齿的木制耙子",
+      "start": 5,
+      "end": 16,
+      "terms": {
+        "text": "带十二个钉齿的木制耙子",
+        "first": {
+          "start": 1,
+          "end": 6,
+          "span": "十二个钉齿",
+          "text": "带十二个钉齿的木制耙子"
+        },
+        "second": {
+          "start": 9,
+          "end": 11,
+          "span": "耙子",
+          "text": "带十二个钉齿的木制耙子"
+        }
+      }
+    },
+    "b": {
+      "text": "十五齿的木耙明天我能买着吗",
+      "span": "十五齿的木耙",
+      "start": 0,
+      "end": 6,
+      "terms": {
+        "text": "十五齿的木耙",
+        "first": {
+          "start": 0,
+          "end": 3,
+          "span": "十五齿",
+          "text": "十五齿的木耙"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "木耙",
+          "text": "十五齿的木耙"
+        }
+      }
+    },
+    "bb": {
+      "text": "我明天买得到带十五个钉齿的木制耙子么",
+      "span": "带十五个钉齿的木制耙子",
+      "start": 6,
+      "end": 17,
+      "terms": {
+        "text": "带十五个钉齿的木制耙子",
+        "first": {
+          "start": 1,
+          "end": 6,
+          "span": "十五个钉齿",
+          "text": "带十五个钉齿的木制耙子"
+        },
+        "second": {
+          "start": 9,
+          "end": 11,
+          "span": "耙子",
+          "text": "带十五个钉齿的木制耙子"
+        }
+      }
+    },
+    "other": {
+      "text": "买下十二齿的木耙后掌柜肯帮我送到家吗",
+      "span": "十二齿的木耙",
+      "start": 2,
+      "end": 8,
+      "terms": {
+        "text": "十二齿的木耙",
+        "first": {
+          "start": 0,
+          "end": 3,
+          "span": "十二齿",
+          "text": "十二齿的木耙"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "木耙",
+          "text": "十二齿的木耙"
+        }
+      }
+    },
+    "repeat": {
+      "text": "明天去集市我买得着十二齿的木耙吗",
+      "span": "十二齿的木耙",
+      "start": 9,
+      "end": 15,
+      "terms": {
+        "text": "十二齿的木耙",
+        "first": {
+          "start": 0,
+          "end": 3,
+          "span": "十二齿",
+          "text": "十二齿的木耙"
+        },
+        "second": {
+          "start": 4,
+          "end": 6,
+          "span": "木耙",
+          "text": "十二齿的木耙"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-10",
+    "kind": "event",
+    "route": "litigation_outcome",
+    "reverse": true,
+    "a": {
+      "text": "鱼塘承包纠纷案这次我能胜诉么",
+      "span": "鱼塘承包纠纷案",
+      "start": 0,
+      "end": 7,
+      "terms": {
+        "text": "鱼塘承包纠纷案",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "鱼塘",
+          "text": "鱼塘承包纠纷案"
+        },
+        "second": {
+          "start": 2,
+          "end": 7,
+          "span": "承包纠纷案",
+          "text": "鱼塘承包纠纷案"
+        }
+      }
+    },
+    "aa": {
+      "text": "这回我能赢下为养鱼水塘打的承包合同官司吗",
+      "span": "为养鱼水塘打的承包合同官司",
+      "start": 6,
+      "end": 19,
+      "terms": {
+        "text": "为养鱼水塘打的承包合同官司",
+        "first": {
+          "start": 1,
+          "end": 5,
+          "span": "养鱼水塘",
+          "text": "为养鱼水塘打的承包合同官司"
+        },
+        "second": {
+          "start": 7,
+          "end": 13,
+          "span": "承包合同官司",
+          "text": "为养鱼水塘打的承包合同官司"
+        }
+      }
+    },
+    "b": {
+      "text": "我在藕塘承包纠纷案里会获胜吗",
+      "span": "藕塘承包纠纷案",
+      "start": 2,
+      "end": 9,
+      "terms": {
+        "text": "藕塘承包纠纷案",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "藕塘",
+          "text": "藕塘承包纠纷案"
+        },
+        "second": {
+          "start": 2,
+          "end": 7,
+          "span": "承包纠纷案",
+          "text": "藕塘承包纠纷案"
+        }
+      }
+    },
+    "bb": {
+      "text": "这次为种藕水塘打的承包合同官司法庭会判我赢吗",
+      "span": "为种藕水塘打的承包合同官司",
+      "start": 2,
+      "end": 15,
+      "terms": {
+        "text": "为种藕水塘打的承包合同官司",
+        "first": {
+          "start": 1,
+          "end": 5,
+          "span": "种藕水塘",
+          "text": "为种藕水塘打的承包合同官司"
+        },
+        "second": {
+          "start": 7,
+          "end": 13,
+          "span": "承包合同官司",
+          "text": "为种藕水塘打的承包合同官司"
+        }
+      }
+    },
+    "other": {
+      "text": "鱼塘承包纠纷案结束后我能收齐赔偿款吗",
+      "span": "鱼塘承包纠纷案",
+      "start": 0,
+      "end": 7,
+      "terms": {
+        "text": "鱼塘承包纠纷案",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "鱼塘",
+          "text": "鱼塘承包纠纷案"
+        },
+        "second": {
+          "start": 2,
+          "end": 7,
+          "span": "承包纠纷案",
+          "text": "鱼塘承包纠纷案"
+        }
+      }
+    },
+    "repeat": {
+      "text": "这回打鱼塘承包纠纷案法官会判我赢么",
+      "span": "鱼塘承包纠纷案",
+      "start": 3,
+      "end": 10,
+      "terms": {
+        "text": "鱼塘承包纠纷案",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "鱼塘",
+          "text": "鱼塘承包纠纷案"
+        },
+        "second": {
+          "start": 2,
+          "end": 7,
+          "span": "承包纠纷案",
+          "text": "鱼塘承包纠纷案"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-11",
+    "kind": "event",
+    "route": "income_bonus",
+    "reverse": false,
+    "a": {
+      "text": "我的冬季护林值守奖年前会发下来吗",
+      "span": "冬季护林值守奖",
+      "start": 2,
+      "end": 9,
+      "terms": {
+        "text": "冬季护林值守奖",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "冬季",
+          "text": "冬季护林值守奖"
+        },
+        "second": {
+          "start": 2,
+          "end": 7,
+          "span": "护林值守奖",
+          "text": "冬季护林值守奖"
+        }
+      }
+    },
+    "aa": {
+      "text": "年前领得到寒冬看守山林的奖金吗",
+      "span": "寒冬看守山林的奖金",
+      "start": 5,
+      "end": 14,
+      "terms": {
+        "text": "寒冬看守山林的奖金",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "寒冬",
+          "text": "寒冬看守山林的奖金"
+        },
+        "second": {
+          "start": 7,
+          "end": 9,
+          "span": "奖金",
+          "text": "寒冬看守山林的奖金"
+        }
+      }
+    },
+    "b": {
+      "text": "夏季护林值守奖年前能发给我吗",
+      "span": "夏季护林值守奖",
+      "start": 0,
+      "end": 7,
+      "terms": {
+        "text": "夏季护林值守奖",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "夏季",
+          "text": "夏季护林值守奖"
+        },
+        "second": {
+          "start": 2,
+          "end": 7,
+          "span": "护林值守奖",
+          "text": "夏季护林值守奖"
+        }
+      }
+    },
+    "bb": {
+      "text": "我年前能拿到盛夏看守山林的奖金么",
+      "span": "盛夏看守山林的奖金",
+      "start": 6,
+      "end": 15,
+      "terms": {
+        "text": "盛夏看守山林的奖金",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "盛夏",
+          "text": "盛夏看守山林的奖金"
+        },
+        "second": {
+          "start": 7,
+          "end": 9,
+          "span": "奖金",
+          "text": "盛夏看守山林的奖金"
+        }
+      }
+    },
+    "other": {
+      "text": "冬季护林值守奖明年会被取消吗",
+      "span": "冬季护林值守奖",
+      "start": 0,
+      "end": 7,
+      "terms": {
+        "text": "冬季护林值守奖",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "冬季",
+          "text": "冬季护林值守奖"
+        },
+        "second": {
+          "start": 2,
+          "end": 7,
+          "span": "护林值守奖",
+          "text": "冬季护林值守奖"
+        }
+      }
+    },
+    "repeat": {
+      "text": "我想问冬季护林值守奖能否在过年前到手",
+      "span": "冬季护林值守奖",
+      "start": 3,
+      "end": 10,
+      "terms": {
+        "text": "冬季护林值守奖",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "冬季",
+          "text": "冬季护林值守奖"
+        },
+        "second": {
+          "start": 2,
+          "end": 7,
+          "span": "护林值守奖",
+          "text": "冬季护林值守奖"
+        }
+      }
+    }
+  },
+  {
+    "id": "roles-ev-12",
+    "kind": "event",
+    "route": "job_application_outcome",
+    "reverse": true,
+    "a": {
+      "text": "水路组的测绘员招聘我会被录取吗",
+      "span": "水路组的测绘员招聘",
+      "start": 0,
+      "end": 9,
+      "terms": {
+        "text": "水路组的测绘员招聘",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "水路",
+          "text": "水路组的测绘员招聘"
+        },
+        "second": {
+          "start": 4,
+          "end": 9,
+          "span": "测绘员招聘",
+          "text": "水路组的测绘员招聘"
+        }
+      }
+    },
+    "aa": {
+      "text": "我能拿到河道组招测量员的职位的聘书吗",
+      "span": "河道组招测量员的职位",
+      "start": 4,
+      "end": 14,
+      "terms": {
+        "text": "河道组招测量员的职位",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "河道",
+          "text": "河道组招测量员的职位"
+        },
+        "second": {
+          "start": 4,
+          "end": 7,
+          "span": "测量员",
+          "text": "河道组招测量员的职位"
+        }
+      }
+    },
+    "b": {
+      "text": "公路组的测绘员招聘我有机会获聘吗",
+      "span": "公路组的测绘员招聘",
+      "start": 0,
+      "end": 9,
+      "terms": {
+        "text": "公路组的测绘员招聘",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "公路",
+          "text": "公路组的测绘员招聘"
+        },
+        "second": {
+          "start": 4,
+          "end": 9,
+          "span": "测绘员招聘",
+          "text": "公路组的测绘员招聘"
+        }
+      }
+    },
+    "bb": {
+      "text": "我能被道路组招测量员的职位录用么",
+      "span": "道路组招测量员的职位",
+      "start": 3,
+      "end": 13,
+      "terms": {
+        "text": "道路组招测量员的职位",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "道路",
+          "text": "道路组招测量员的职位"
+        },
+        "second": {
+          "start": 4,
+          "end": 7,
+          "span": "测量员",
+          "text": "道路组招测量员的职位"
+        }
+      }
+    },
+    "other": {
+      "text": "水路组的测绘员招聘的面试会改到下个月吗",
+      "span": "水路组的测绘员招聘",
+      "start": 0,
+      "end": 9,
+      "terms": {
+        "text": "水路组的测绘员招聘",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "水路",
+          "text": "水路组的测绘员招聘"
+        },
+        "second": {
+          "start": 4,
+          "end": 9,
+          "span": "测绘员招聘",
+          "text": "水路组的测绘员招聘"
+        }
+      }
+    },
+    "repeat": {
+      "text": "我参加水路组的测绘员招聘能收到录用通知吗",
+      "span": "水路组的测绘员招聘",
+      "start": 3,
+      "end": 12,
+      "terms": {
+        "text": "水路组的测绘员招聘",
+        "first": {
+          "start": 0,
+          "end": 2,
+          "span": "水路",
+          "text": "水路组的测绘员招聘"
+        },
+        "second": {
+          "start": 4,
+          "end": 9,
+          "span": "测绘员招聘",
+          "text": "水路组的测绘员招聘"
+        }
+      }
+    }
+  }
+]

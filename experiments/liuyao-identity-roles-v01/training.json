@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "roles-tr-1",
+    "kind": "direction",
+    "a": {
+      "text": "茶陵开往荷池的车",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "茶陵",
+        "text": "茶陵开往荷池的车"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "荷池",
+        "text": "茶陵开往荷池的车"
+      }
+    },
+    "aa": {
+      "text": "终点荷池始发站茶陵的班车",
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "荷池",
+        "text": "终点荷池始发站茶陵的班车"
+      },
+      "first": {
+        "start": 7,
+        "end": 9,
+        "span": "茶陵",
+        "text": "终点荷池始发站茶陵的班车"
+      }
+    },
+    "b": {
+      "text": "荷池开往茶陵的车",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "荷池",
+        "text": "荷池开往茶陵的车"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "茶陵",
+        "text": "荷池开往茶陵的车"
+      }
+    },
+    "bb": {
+      "text": "终点茶陵始发站荷池的班车",
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "茶陵",
+        "text": "终点茶陵始发站荷池的班车"
+      },
+      "first": {
+        "start": 7,
+        "end": 9,
+        "span": "荷池",
+        "text": "终点茶陵始发站荷池的班车"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-2",
+    "kind": "direction",
+    "a": {
+      "text": "从麻岗飞往青涧的航班",
+      "first": {
+        "start": 1,
+        "end": 3,
+        "span": "麻岗",
+        "text": "从麻岗飞往青涧的航班"
+      },
+      "second": {
+        "start": 5,
+        "end": 7,
+        "span": "青涧",
+        "text": "从麻岗飞往青涧的航班"
+      }
+    },
+    "aa": {
+      "text": "目的地是青涧从麻岗起飞的飞机",
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "青涧",
+        "text": "目的地是青涧从麻岗起飞的飞机"
+      },
+      "first": {
+        "start": 7,
+        "end": 9,
+        "span": "麻岗",
+        "text": "目的地是青涧从麻岗起飞的飞机"
+      }
+    },
+    "b": {
+      "text": "从青涧飞往麻岗的航班",
+      "first": {
+        "start": 1,
+        "end": 3,
+        "span": "青涧",
+        "text": "从青涧飞往麻岗的航班"
+      },
+      "second": {
+        "start": 5,
+        "end": 7,
+        "span": "麻岗",
+        "text": "从青涧飞往麻岗的航班"
+      }
+    },
+    "bb": {
+      "text": "目的地是麻岗从青涧起飞的飞机",
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "麻岗",
+        "text": "目的地是麻岗从青涧起飞的飞机"
+      },
+      "first": {
+        "start": 7,
+        "end": 9,
+        "span": "青涧",
+        "text": "目的地是麻岗从青涧起飞的飞机"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-3",
+    "kind": "direction",
+    "a": {
+      "text": "银川至榆林的直通车",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "银川",
+        "text": "银川至榆林的直通车"
+      },
+      "second": {
+        "start": 3,
+        "end": 5,
+        "span": "榆林",
+        "text": "银川至榆林的直通车"
+      }
+    },
+    "aa": {
+      "text": "在银川上车到榆林下的那班",
+      "first": {
+        "start": 1,
+        "end": 3,
+        "span": "银川",
+        "text": "在银川上车到榆林下的那班"
+      },
+      "second": {
+        "start": 6,
+        "end": 8,
+        "span": "榆林",
+        "text": "在银川上车到榆林下的那班"
+      }
+    },
+    "b": {
+      "text": "榆林至银川的直通车",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "榆林",
+        "text": "榆林至银川的直通车"
+      },
+      "second": {
+        "start": 3,
+        "end": 5,
+        "span": "银川",
+        "text": "榆林至银川的直通车"
+      }
+    },
+    "bb": {
+      "text": "在榆林上车到银川下的那班",
+      "first": {
+        "start": 1,
+        "end": 3,
+        "span": "榆林",
+        "text": "在榆林上车到银川下的那班"
+      },
+      "second": {
+        "start": 6,
+        "end": 8,
+        "span": "银川",
+        "text": "在榆林上车到银川下的那班"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-4",
+    "kind": "direction",
+    "a": {
+      "text": "荻港发往泥湾的客轮",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "荻港",
+        "text": "荻港发往泥湾的客轮"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "泥湾",
+        "text": "荻港发往泥湾的客轮"
+      }
+    },
+    "aa": {
+      "text": "靠岸泥湾且从荻港始发的船",
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "泥湾",
+        "text": "靠岸泥湾且从荻港始发的船"
+      },
+      "first": {
+        "start": 6,
+        "end": 8,
+        "span": "荻港",
+        "text": "靠岸泥湾且从荻港始发的船"
+      }
+    },
+    "b": {
+      "text": "泥湾发往荻港的客轮",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "泥湾",
+        "text": "泥湾发往荻港的客轮"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "荻港",
+        "text": "泥湾发往荻港的客轮"
+      }
+    },
+    "bb": {
+      "text": "靠岸荻港且从泥湾始发的船",
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "荻港",
+        "text": "靠岸荻港且从泥湾始发的船"
+      },
+      "first": {
+        "start": 6,
+        "end": 8,
+        "span": "泥湾",
+        "text": "靠岸荻港且从泥湾始发的船"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-5",
+    "kind": "person",
+    "a": {
+      "text": "大舅的女儿",
+      "first": {
+        "start": 0,
+        "end": 1,
+        "span": "大",
+        "text": "大舅的女儿"
+      },
+      "second": {
+        "start": 3,
+        "end": 5,
+        "span": "女儿",
+        "text": "大舅的女儿"
+      }
+    },
+    "aa": {
+      "text": "大舅家的闺女",
+      "first": {
+        "start": 0,
+        "end": 1,
+        "span": "大",
+        "text": "大舅家的闺女"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "闺女",
+        "text": "大舅家的闺女"
+      }
+    },
+    "b": {
+      "text": "小舅的女儿",
+      "first": {
+        "start": 0,
+        "end": 1,
+        "span": "小",
+        "text": "小舅的女儿"
+      },
+      "second": {
+        "start": 3,
+        "end": 5,
+        "span": "女儿",
+        "text": "小舅的女儿"
+      }
+    },
+    "bb": {
+      "text": "小舅家的闺女",
+      "first": {
+        "start": 0,
+        "end": 1,
+        "span": "小",
+        "text": "小舅家的闺女"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "闺女",
+        "text": "小舅家的闺女"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-6",
+    "kind": "person",
+    "a": {
+      "text": "校队的正队长",
+      "first": {
+        "start": 3,
+        "end": 4,
+        "span": "正",
+        "text": "校队的正队长"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "队长",
+        "text": "校队的正队长"
+      }
+    },
+    "aa": {
+      "text": "校队带队的正职",
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "带队",
+        "text": "校队带队的正职"
+      },
+      "first": {
+        "start": 5,
+        "end": 7,
+        "span": "正职",
+        "text": "校队带队的正职"
+      }
+    },
+    "b": {
+      "text": "校队的副队长",
+      "first": {
+        "start": 3,
+        "end": 4,
+        "span": "副",
+        "text": "校队的副队长"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "队长",
+        "text": "校队的副队长"
+      }
+    },
+    "bb": {
+      "text": "校队带队的副职",
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "带队",
+        "text": "校队带队的副职"
+      },
+      "first": {
+        "start": 5,
+        "end": 7,
+        "span": "副职",
+        "text": "校队带队的副职"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-7",
+    "kind": "person",
+    "a": {
+      "text": "去年的领唱",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "去年",
+        "text": "去年的领唱"
+      },
+      "second": {
+        "start": 3,
+        "end": 5,
+        "span": "领唱",
+        "text": "去年的领唱"
+      }
+    },
+    "aa": {
+      "text": "上年度领头唱歌那位",
+      "first": {
+        "start": 0,
+        "end": 3,
+        "span": "上年度",
+        "text": "上年度领头唱歌那位"
+      },
+      "second": {
+        "start": 5,
+        "end": 7,
+        "span": "唱歌",
+        "text": "上年度领头唱歌那位"
+      }
+    },
+    "b": {
+      "text": "今年的领唱",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "今年",
+        "text": "今年的领唱"
+      },
+      "second": {
+        "start": 3,
+        "end": 5,
+        "span": "领唱",
+        "text": "今年的领唱"
+      }
+    },
+    "bb": {
+      "text": "本年度领头唱歌那位",
+      "first": {
+        "start": 0,
+        "end": 3,
+        "span": "本年度",
+        "text": "本年度领头唱歌那位"
+      },
+      "second": {
+        "start": 5,
+        "end": 7,
+        "span": "唱歌",
+        "text": "本年度领头唱歌那位"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-8",
+    "kind": "person",
+    "a": {
+      "text": "东院的孟老师",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "东院",
+        "text": "东院的孟老师"
+      },
+      "second": {
+        "start": 3,
+        "end": 6,
+        "span": "孟老师",
+        "text": "东院的孟老师"
+      }
+    },
+    "aa": {
+      "text": "在东边院区教课的老孟",
+      "first": {
+        "start": 1,
+        "end": 5,
+        "span": "东边院区",
+        "text": "在东边院区教课的老孟"
+      },
+      "second": {
+        "start": 8,
+        "end": 10,
+        "span": "老孟",
+        "text": "在东边院区教课的老孟"
+      }
+    },
+    "b": {
+      "text": "西院的孟老师",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "西院",
+        "text": "西院的孟老师"
+      },
+      "second": {
+        "start": 3,
+        "end": 6,
+        "span": "孟老师",
+        "text": "西院的孟老师"
+      }
+    },
+    "bb": {
+      "text": "在西边院区教课的老孟",
+      "first": {
+        "start": 1,
+        "end": 5,
+        "span": "西边院区",
+        "text": "在西边院区教课的老孟"
+      },
+      "second": {
+        "start": 8,
+        "end": 10,
+        "span": "老孟",
+        "text": "在西边院区教课的老孟"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-9",
+    "kind": "item",
+    "a": {
+      "text": "直柄雨伞",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "直柄",
+        "text": "直柄雨伞"
+      },
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "雨伞",
+        "text": "直柄雨伞"
+      }
+    },
+    "aa": {
+      "text": "带直把的雨具",
+      "first": {
+        "start": 1,
+        "end": 3,
+        "span": "直把",
+        "text": "带直把的雨具"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "雨具",
+        "text": "带直把的雨具"
+      }
+    },
+    "b": {
+      "text": "弯柄雨伞",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "弯柄",
+        "text": "弯柄雨伞"
+      },
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "雨伞",
+        "text": "弯柄雨伞"
+      }
+    },
+    "bb": {
+      "text": "带钩形把手的雨具",
+      "first": {
+        "start": 1,
+        "end": 5,
+        "span": "钩形把手",
+        "text": "带钩形把手的雨具"
+      },
+      "second": {
+        "start": 6,
+        "end": 8,
+        "span": "雨具",
+        "text": "带钩形把手的雨具"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-10",
+    "kind": "item",
+    "a": {
+      "text": "六孔陶笛",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "六孔",
+        "text": "六孔陶笛"
+      },
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "陶笛",
+        "text": "六孔陶笛"
+      }
+    },
+    "aa": {
+      "text": "开六个孔的泥制吹奏笛",
+      "first": {
+        "start": 1,
+        "end": 4,
+        "span": "六个孔",
+        "text": "开六个孔的泥制吹奏笛"
+      },
+      "second": {
+        "start": 7,
+        "end": 10,
+        "span": "吹奏笛",
+        "text": "开六个孔的泥制吹奏笛"
+      }
+    },
+    "b": {
+      "text": "八孔陶笛",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "八孔",
+        "text": "八孔陶笛"
+      },
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "陶笛",
+        "text": "八孔陶笛"
+      }
+    },
+    "bb": {
+      "text": "开八个孔的泥制吹奏笛",
+      "first": {
+        "start": 1,
+        "end": 4,
+        "span": "八个孔",
+        "text": "开八个孔的泥制吹奏笛"
+      },
+      "second": {
+        "start": 7,
+        "end": 10,
+        "span": "吹奏笛",
+        "text": "开八个孔的泥制吹奏笛"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-11",
+    "kind": "item",
+    "a": {
+      "text": "石榴纹的腰封",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "石榴",
+        "text": "石榴纹的腰封"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "腰封",
+        "text": "石榴纹的腰封"
+      }
+    },
+    "aa": {
+      "text": "绣了石榴花的那条束腰带",
+      "first": {
+        "start": 2,
+        "end": 5,
+        "span": "石榴花",
+        "text": "绣了石榴花的那条束腰带"
+      },
+      "second": {
+        "start": 8,
+        "end": 11,
+        "span": "束腰带",
+        "text": "绣了石榴花的那条束腰带"
+      }
+    },
+    "b": {
+      "text": "芍药纹的腰封",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "芍药",
+        "text": "芍药纹的腰封"
+      },
+      "second": {
+        "start": 4,
+        "end": 6,
+        "span": "腰封",
+        "text": "芍药纹的腰封"
+      }
+    },
+    "bb": {
+      "text": "绣了芍药花的那条束腰带",
+      "first": {
+        "start": 2,
+        "end": 5,
+        "span": "芍药花",
+        "text": "绣了芍药花的那条束腰带"
+      },
+      "second": {
+        "start": 8,
+        "end": 11,
+        "span": "束腰带",
+        "text": "绣了芍药花的那条束腰带"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-12",
+    "kind": "item",
+    "a": {
+      "text": "宽刃木凿",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "宽刃",
+        "text": "宽刃木凿"
+      },
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "木凿",
+        "text": "宽刃木凿"
+      }
+    },
+    "aa": {
+      "text": "刀口宽的那把凿子",
+      "first": {
+        "start": 2,
+        "end": 3,
+        "span": "宽",
+        "text": "刀口宽的那把凿子"
+      },
+      "second": {
+        "start": 6,
+        "end": 8,
+        "span": "凿子",
+        "text": "刀口宽的那把凿子"
+      }
+    },
+    "b": {
+      "text": "窄刃木凿",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "窄刃",
+        "text": "窄刃木凿"
+      },
+      "second": {
+        "start": 2,
+        "end": 4,
+        "span": "木凿",
+        "text": "窄刃木凿"
+      }
+    },
+    "bb": {
+      "text": "刀口窄的那把凿子",
+      "first": {
+        "start": 2,
+        "end": 3,
+        "span": "窄",
+        "text": "刀口窄的那把凿子"
+      },
+      "second": {
+        "start": 6,
+        "end": 8,
+        "span": "凿子",
+        "text": "刀口窄的那把凿子"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-13",
+    "kind": "event",
+    "a": {
+      "text": "翻译组的征文奖",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "翻译",
+        "text": "翻译组的征文奖"
+      },
+      "second": {
+        "start": 4,
+        "end": 7,
+        "span": "征文奖",
+        "text": "翻译组的征文奖"
+      }
+    },
+    "aa": {
+      "text": "征稿奖励里归译文组的那项",
+      "second": {
+        "start": 0,
+        "end": 4,
+        "span": "征稿奖励",
+        "text": "征稿奖励里归译文组的那项"
+      },
+      "first": {
+        "start": 6,
+        "end": 8,
+        "span": "译文",
+        "text": "征稿奖励里归译文组的那项"
+      }
+    },
+    "b": {
+      "text": "原创组的征文奖",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "原创",
+        "text": "原创组的征文奖"
+      },
+      "second": {
+        "start": 4,
+        "end": 7,
+        "span": "征文奖",
+        "text": "原创组的征文奖"
+      }
+    },
+    "bb": {
+      "text": "征稿奖励里归原创文章组的那项",
+      "second": {
+        "start": 0,
+        "end": 4,
+        "span": "征稿奖励",
+        "text": "征稿奖励里归原创文章组的那项"
+      },
+      "first": {
+        "start": 6,
+        "end": 10,
+        "span": "原创文章",
+        "text": "征稿奖励里归原创文章组的那项"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-14",
+    "kind": "event",
+    "a": {
+      "text": "秋招的化验员岗位",
+      "first": {
+        "start": 0,
+        "end": 1,
+        "span": "秋",
+        "text": "秋招的化验员岗位"
+      },
+      "second": {
+        "start": 3,
+        "end": 8,
+        "span": "化验员岗位",
+        "text": "秋招的化验员岗位"
+      }
+    },
+    "aa": {
+      "text": "秋季那次招检验员的职位",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "秋季",
+        "text": "秋季那次招检验员的职位"
+      },
+      "second": {
+        "start": 5,
+        "end": 8,
+        "span": "检验员",
+        "text": "秋季那次招检验员的职位"
+      }
+    },
+    "b": {
+      "text": "夏招的化验员岗位",
+      "first": {
+        "start": 0,
+        "end": 1,
+        "span": "夏",
+        "text": "夏招的化验员岗位"
+      },
+      "second": {
+        "start": 3,
+        "end": 8,
+        "span": "化验员岗位",
+        "text": "夏招的化验员岗位"
+      }
+    },
+    "bb": {
+      "text": "夏季那次招检验员的职位",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "夏季",
+        "text": "夏季那次招检验员的职位"
+      },
+      "second": {
+        "start": 5,
+        "end": 8,
+        "span": "检验员",
+        "text": "夏季那次招检验员的职位"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-15",
+    "kind": "event",
+    "a": {
+      "text": "北巷的采光权诉讼",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "北巷",
+        "text": "北巷的采光权诉讼"
+      },
+      "second": {
+        "start": 3,
+        "end": 8,
+        "span": "采光权诉讼",
+        "text": "北巷的采光权诉讼"
+      }
+    },
+    "aa": {
+      "text": "为北边胡同的房子争日照权的官司",
+      "first": {
+        "start": 1,
+        "end": 5,
+        "span": "北边胡同",
+        "text": "为北边胡同的房子争日照权的官司"
+      },
+      "second": {
+        "start": 9,
+        "end": 15,
+        "span": "日照权的官司",
+        "text": "为北边胡同的房子争日照权的官司"
+      }
+    },
+    "b": {
+      "text": "南巷的采光权诉讼",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "南巷",
+        "text": "南巷的采光权诉讼"
+      },
+      "second": {
+        "start": 3,
+        "end": 8,
+        "span": "采光权诉讼",
+        "text": "南巷的采光权诉讼"
+      }
+    },
+    "bb": {
+      "text": "为南边胡同的房子争日照权的官司",
+      "first": {
+        "start": 1,
+        "end": 5,
+        "span": "南边胡同",
+        "text": "为南边胡同的房子争日照权的官司"
+      },
+      "second": {
+        "start": 9,
+        "end": 15,
+        "span": "日照权的官司",
+        "text": "为南边胡同的房子争日照权的官司"
+      }
+    }
+  },
+  {
+    "id": "roles-tr-16",
+    "kind": "event",
+    "a": {
+      "text": "少儿组的手风琴赛",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "少儿",
+        "text": "少儿组的手风琴赛"
+      },
+      "second": {
+        "start": 4,
+        "end": 8,
+        "span": "手风琴赛",
+        "text": "少儿组的手风琴赛"
+      }
+    },
+    "aa": {
+      "text": "面向儿童的手风琴比赛",
+      "first": {
+        "start": 2,
+        "end": 4,
+        "span": "儿童",
+        "text": "面向儿童的手风琴比赛"
+      },
+      "second": {
+        "start": 5,
+        "end": 10,
+        "span": "手风琴比赛",
+        "text": "面向儿童的手风琴比赛"
+      }
+    },
+    "b": {
+      "text": "成人组的手风琴赛",
+      "first": {
+        "start": 0,
+        "end": 2,
+        "span": "成人",
+        "text": "成人组的手风琴赛"
+      },
+      "second": {
+        "start": 4,
+        "end": 8,
+        "span": "手风琴赛",
+        "text": "成人组的手风琴赛"
+      }
+    },
+    "bb": {
+      "text": "面向成年人的手风琴比赛",
+      "first": {
+        "start": 2,
+        "end": 5,
+        "span": "成年人",
+        "text": "面向成年人的手风琴比赛"
+      },
+      "second": {
+        "start": 6,
+        "end": 11,
+        "span": "手风琴比赛",
+        "text": "面向成年人的手风琴比赛"
+      }
+    }
+  }
+]
