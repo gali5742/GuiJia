@@ -1,0 +1,506 @@
+[
+  {
+    "id": "E1",
+    "kind": "direction",
+    "route": "travel_disruption_transport",
+    "reverse": false,
+    "lead": {
+      "text": "下午天津到大连的船会延后开航吗",
+      "start": 2,
+      "end": 7,
+      "span": "天津到大连"
+    },
+    "same": {
+      "text": "我在意的是从津门驶往大连那班船会不会误点",
+      "start": 5,
+      "end": 12,
+      "span": "从津门驶往大连"
+    },
+    "ref": {
+      "text": "同日大连往天津的船会误点吗",
+      "start": 2,
+      "end": 7,
+      "span": "大连往天津"
+    },
+    "outcome": {
+      "text": "坐天津到大连的船探望外公这趟能成行吗",
+      "start": 1,
+      "end": 6,
+      "span": "天津到大连"
+    },
+    "fact": {
+      "text": "大连返津的票已被我改签",
+      "start": 0,
+      "end": 4,
+      "span": "大连返津"
+    },
+    "excluded": {
+      "text": "暂时别看从大连回天津的那班",
+      "start": 4,
+      "end": 10,
+      "span": "从大连回天津"
+    }
+  },
+  {
+    "id": "E2",
+    "kind": "direction",
+    "route": "travel_disruption_transport",
+    "reverse": true,
+    "lead": {
+      "text": "我订的北门上山顶那班摆渡车会开吗",
+      "start": 3,
+      "end": 8,
+      "span": "北门上山顶"
+    },
+    "same": {
+      "text": "明早自北门往峰顶的接驳还照常运营么",
+      "start": 2,
+      "end": 8,
+      "span": "自北门往峰顶"
+    },
+    "ref": {
+      "text": "山顶下北门的摆渡车也照常开吗",
+      "start": 0,
+      "end": 5,
+      "span": "山顶下北门"
+    },
+    "outcome": {
+      "text": "我乘北门上山顶那班车去采风能成行么",
+      "start": 2,
+      "end": 7,
+      "span": "北门上山顶"
+    },
+    "fact": {
+      "text": "由山顶下北门的车昨天已经恢复了",
+      "start": 0,
+      "end": 6,
+      "span": "由山顶下北门"
+    },
+    "excluded": {
+      "text": "先不占下山到北门那一程",
+      "start": 3,
+      "end": 8,
+      "span": "下山到北门"
+    }
+  },
+  {
+    "id": "E3",
+    "kind": "direction",
+    "route": "travel_execution",
+    "reverse": false,
+    "lead": {
+      "text": "成都去重庆看川剧这趟我能出发吗",
+      "start": 0,
+      "end": 5,
+      "span": "成都去重庆"
+    },
+    "same": {
+      "text": "周末到剧院的行程从蓉赴渝能不能成",
+      "start": 8,
+      "end": 12,
+      "span": "从蓉赴渝"
+    },
+    "ref": {
+      "text": "下周从重庆返成都去聚会的计划能走成么",
+      "start": 2,
+      "end": 8,
+      "span": "从重庆返成都"
+    },
+    "outcome": {
+      "text": "成都去重庆那趟火车会不会晚点",
+      "start": 0,
+      "end": 5,
+      "span": "成都去重庆"
+    },
+    "fact": {
+      "text": "重庆返成都的票已经买妥",
+      "start": 0,
+      "end": 5,
+      "span": "重庆返成都"
+    },
+    "excluded": {
+      "text": "这回不问回蓉那趟",
+      "start": 4,
+      "end": 6,
+      "span": "回蓉"
+    }
+  },
+  {
+    "id": "E4",
+    "kind": "person",
+    "route": "person_contact_response",
+    "reverse": true,
+    "lead": {
+      "text": "家中长兄会回复我发的请柬吗",
+      "start": 0,
+      "end": 4,
+      "span": "家中长兄"
+    },
+    "same": {
+      "text": "写给我大哥的邀请能有回音么",
+      "start": 2,
+      "end": 5,
+      "span": "我大哥"
+    },
+    "ref": {
+      "text": "写给我二哥的那封也会有回音吗",
+      "start": 2,
+      "end": 5,
+      "span": "我二哥"
+    },
+    "outcome": {
+      "text": "家中长兄托人寄我的砚盒能到手么",
+      "start": 0,
+      "end": 4,
+      "span": "家中长兄"
+    },
+    "fact": {
+      "text": "二哥已经收过请帖了",
+      "start": 0,
+      "end": 2,
+      "span": "二哥"
+    },
+    "excluded": {
+      "text": "先不看我二哥给不给答复",
+      "start": 3,
+      "end": 6,
+      "span": "我二哥"
+    }
+  },
+  {
+    "id": "E5",
+    "kind": "person",
+    "route": "exam_rank_result",
+    "reverse": false,
+    "lead": {
+      "text": "期末榜上我小儿子能进前二十吗",
+      "start": 4,
+      "end": 8,
+      "span": "我小儿子"
+    },
+    "same": {
+      "text": "学校这次的前二十名里会有我家最小的男孩吗",
+      "start": 12,
+      "end": 19,
+      "span": "我家最小的男孩"
+    },
+    "ref": {
+      "text": "转去另一所学校的我大儿子能排进前二十么",
+      "start": 8,
+      "end": 12,
+      "span": "我大儿子"
+    },
+    "outcome": {
+      "text": "我小儿子考的射箭教练资格证能通过吗",
+      "start": 0,
+      "end": 4,
+      "span": "我小儿子"
+    },
+    "fact": {
+      "text": "我大儿子的期末成绩我昨天看过了",
+      "start": 0,
+      "end": 4,
+      "span": "我大儿子"
+    },
+    "excluded": {
+      "text": "不考虑老大名次怎样",
+      "start": 3,
+      "end": 5,
+      "span": "老大"
+    }
+  },
+  {
+    "id": "E6",
+    "kind": "person",
+    "route": "job_application_outcome",
+    "reverse": true,
+    "lead": {
+      "text": "我太太这回投的摄影助理岗位能录用吗",
+      "start": 0,
+      "end": 3,
+      "span": "我太太"
+    },
+    "same": {
+      "text": "片场会不会请我妻子去协助拍摄",
+      "start": 6,
+      "end": 9,
+      "span": "我妻子"
+    },
+    "ref": {
+      "text": "同去面试的我妹妹能被请去协拍么",
+      "start": 5,
+      "end": 8,
+      "span": "我妹妹"
+    },
+    "outcome": {
+      "text": "我太太能讨回上次拍片垫的餐钱吗",
+      "start": 0,
+      "end": 3,
+      "span": "我太太"
+    },
+    "fact": {
+      "text": "我妹妹已经撤回申请",
+      "start": 0,
+      "end": 3,
+      "span": "我妹妹"
+    },
+    "excluded": {
+      "text": "这次不问我妹有没有被挑上",
+      "start": 4,
+      "end": 6,
+      "span": "我妹"
+    }
+  },
+  {
+    "id": "E7",
+    "kind": "item",
+    "route": "item_purchase",
+    "reverse": false,
+    "lead": {
+      "text": "我还有机会买到蓝釉水盂么",
+      "start": 7,
+      "end": 11,
+      "span": "蓝釉水盂"
+    },
+    "same": {
+      "text": "架上那个上了蓝釉的水盂店家愿意卖我吗",
+      "start": 4,
+      "end": 11,
+      "span": "上了蓝釉的水盂"
+    },
+    "ref": {
+      "text": "架上的白釉水盂也买得下来吗",
+      "start": 3,
+      "end": 7,
+      "span": "白釉水盂"
+    },
+    "outcome": {
+      "text": "落在工作室的蓝釉水盂找得回来吗",
+      "start": 6,
+      "end": 10,
+      "span": "蓝釉水盂"
+    },
+    "fact": {
+      "text": "白釉那件水盂已经贴上价签",
+      "start": 0,
+      "end": 6,
+      "span": "白釉那件水盂"
+    },
+    "excluded": {
+      "text": "这回不用看白色水盂能不能买",
+      "start": 5,
+      "end": 9,
+      "span": "白色水盂"
+    }
+  },
+  {
+    "id": "E8",
+    "kind": "item",
+    "route": "lost_property_recovery",
+    "reverse": true,
+    "lead": {
+      "text": "在船舱丢的绣鹤荷包能找回吗",
+      "start": 5,
+      "end": 9,
+      "span": "绣鹤荷包"
+    },
+    "same": {
+      "text": "印象里遗在舱里的仙鹤图案小布袋还能找着么",
+      "start": 8,
+      "end": 15,
+      "span": "仙鹤图案小布袋"
+    },
+    "ref": {
+      "text": "同船遗失的绣鹿荷包还有下落吗",
+      "start": 5,
+      "end": 9,
+      "span": "绣鹿荷包"
+    },
+    "outcome": {
+      "text": "若找着了拍卖行肯收购我的绣鹤荷包么",
+      "start": 12,
+      "end": 16,
+      "span": "绣鹤荷包"
+    },
+    "fact": {
+      "text": "绣鹿那只荷包店员已经替我查过",
+      "start": 0,
+      "end": 6,
+      "span": "绣鹿那只荷包"
+    },
+    "excluded": {
+      "text": "不用问鹿纹布袋有没有下落",
+      "start": 3,
+      "end": 7,
+      "span": "鹿纹布袋"
+    }
+  },
+  {
+    "id": "E9",
+    "kind": "item",
+    "route": "receive_item",
+    "reverse": false,
+    "lead": {
+      "text": "叔叔寄来的黑檀镇纸能到我这里吗",
+      "start": 5,
+      "end": 9,
+      "span": "黑檀镇纸"
+    },
+    "same": {
+      "text": "那对黑檀木制的镇尺我收得到吗",
+      "start": 2,
+      "end": 9,
+      "span": "黑檀木制的镇尺"
+    },
+    "ref": {
+      "text": "他另寄的黄铜镇纸也能送到吗",
+      "start": 4,
+      "end": 8,
+      "span": "黄铜镇纸"
+    },
+    "outcome": {
+      "text": "寄售行肯把黑檀镇纸卖给我吗",
+      "start": 5,
+      "end": 9,
+      "span": "黑檀镇纸"
+    },
+    "fact": {
+      "text": "铜镇尺的包裹昨天就签收了",
+      "start": 0,
+      "end": 3,
+      "span": "铜镇尺"
+    },
+    "excluded": {
+      "text": "黄铜那对什么时候来先别问",
+      "start": 0,
+      "end": 4,
+      "span": "黄铜那对"
+    }
+  },
+  {
+    "id": "E10",
+    "kind": "event",
+    "route": "litigation_outcome",
+    "reverse": true,
+    "lead": {
+      "text": "我打的码头装卸合同案有望胜诉吗",
+      "start": 3,
+      "end": 10,
+      "span": "码头装卸合同案"
+    },
+    "same": {
+      "text": "围绕港区搬运合同的官司法院能判我赢么",
+      "start": 2,
+      "end": 11,
+      "span": "港区搬运合同的官司"
+    },
+    "ref": {
+      "text": "另一起码头仓租案能判我赢吗",
+      "start": 3,
+      "end": 8,
+      "span": "码头仓租案"
+    },
+    "outcome": {
+      "text": "码头装卸合同案涉及的人工欠款能收齐么",
+      "start": 0,
+      "end": 7,
+      "span": "码头装卸合同案"
+    },
+    "fact": {
+      "text": "仓库租金那场官司已经过了庭审",
+      "start": 0,
+      "end": 8,
+      "span": "仓库租金那场官司"
+    },
+    "excluded": {
+      "text": "先别看码头仓租案输赢",
+      "start": 3,
+      "end": 8,
+      "span": "码头仓租案"
+    }
+  },
+  {
+    "id": "E11",
+    "kind": "event",
+    "route": "income_bonus",
+    "reverse": false,
+    "lead": {
+      "text": "我报的排练考勤奖今年能领到么",
+      "start": 3,
+      "end": 8,
+      "span": "排练考勤奖"
+    },
+    "same": {
+      "text": "剧团会把排演出勤那项奖金发给我吗",
+      "start": 4,
+      "end": 12,
+      "span": "排演出勤那项奖金"
+    },
+    "ref": {
+      "text": "团里舞台布景奖的奖金我也拿得到么",
+      "start": 2,
+      "end": 7,
+      "span": "舞台布景奖"
+    },
+    "outcome": {
+      "text": "拿到排练考勤奖以后每月固定薪资会上调吗",
+      "start": 2,
+      "end": 7,
+      "span": "排练考勤奖"
+    },
+    "fact": {
+      "text": "布景评优奖已经公布过入围名单",
+      "start": 0,
+      "end": 5,
+      "span": "布景评优奖"
+    },
+    "excluded": {
+      "text": "不用看舞台布景奖今年归谁",
+      "start": 3,
+      "end": 8,
+      "span": "舞台布景奖"
+    }
+  },
+  {
+    "id": "E12",
+    "kind": "event",
+    "route": "job_application_outcome",
+    "reverse": true,
+    "lead": {
+      "text": "江北校区的图书岗会给我聘书么",
+      "start": 0,
+      "end": 8,
+      "span": "江北校区的图书岗"
+    },
+    "same": {
+      "text": "我能在北岸分校管图书的岗位入职吗",
+      "start": 3,
+      "end": 13,
+      "span": "北岸分校管图书的岗位"
+    },
+    "ref": {
+      "text": "江南校区的图书岗也肯录用我吗",
+      "start": 0,
+      "end": 8,
+      "span": "江南校区的图书岗"
+    },
+    "outcome": {
+      "text": "我为江北校区的图书岗垫的考试费能追回来吗",
+      "start": 2,
+      "end": 10,
+      "span": "江北校区的图书岗"
+    },
+    "fact": {
+      "text": "江南校区的岗位已经招完人",
+      "start": 0,
+      "end": 7,
+      "span": "江南校区的岗位"
+    },
+    "excluded": {
+      "text": "南岸分校的图书岗能否录用我没问",
+      "start": 0,
+      "end": 8,
+      "span": "南岸分校的图书岗"
+    }
+  }
+]

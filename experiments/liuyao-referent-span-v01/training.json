@@ -1,0 +1,674 @@
+[
+  {
+    "id": "T1",
+    "kind": "direction",
+    "route": "travel_disruption_transport",
+    "reverse": false,
+    "lead": {
+      "text": "周三汉口去长沙的动车会晚点么",
+      "start": 2,
+      "end": 7,
+      "span": "汉口去长沙"
+    },
+    "same": {
+      "text": "从汉口南下长沙那趟车能准点吗",
+      "start": 0,
+      "end": 7,
+      "span": "从汉口南下长沙"
+    },
+    "ref": {
+      "text": "长沙回汉口那趟动车会不会晚点",
+      "start": 0,
+      "end": 5,
+      "span": "长沙回汉口"
+    },
+    "outcome": {
+      "text": "我能买到汉口去长沙那班车的票吗",
+      "start": 4,
+      "end": 9,
+      "span": "汉口去长沙"
+    },
+    "fact": {
+      "text": "长沙回汉口的车票已经退了",
+      "start": 0,
+      "end": 5,
+      "span": "长沙回汉口"
+    },
+    "excluded": {
+      "text": "先不问回汉口的班次",
+      "start": 3,
+      "end": 6,
+      "span": "回汉口"
+    }
+  },
+  {
+    "id": "T2",
+    "kind": "direction",
+    "route": "travel_execution",
+    "reverse": true,
+    "lead": {
+      "text": "杭州去宁波参加画展能成行吗",
+      "start": 0,
+      "end": 5,
+      "span": "杭州去宁波"
+    },
+    "same": {
+      "text": "去看画展那趟从杭赴甬的行程能走成不",
+      "start": 6,
+      "end": 10,
+      "span": "从杭赴甬"
+    },
+    "ref": {
+      "text": "从宁波返杭的探亲行程能走成吗",
+      "start": 0,
+      "end": 5,
+      "span": "从宁波返杭"
+    },
+    "outcome": {
+      "text": "杭州去宁波那班客车会停运么",
+      "start": 0,
+      "end": 5,
+      "span": "杭州去宁波"
+    },
+    "fact": {
+      "text": "宁波返杭那次早就订好了",
+      "start": 0,
+      "end": 4,
+      "span": "宁波返杭"
+    },
+    "excluded": {
+      "text": "我没问返杭的路顺不顺",
+      "start": 3,
+      "end": 5,
+      "span": "返杭"
+    }
+  },
+  {
+    "id": "T3",
+    "kind": "direction",
+    "route": "travel_disruption_transport",
+    "reverse": false,
+    "lead": {
+      "text": "今晚东码头到灯塔的渡船会停吗",
+      "start": 2,
+      "end": 8,
+      "span": "东码头到灯塔"
+    },
+    "same": {
+      "text": "从东埠驶向灯塔的船今晚还开么",
+      "start": 0,
+      "end": 7,
+      "span": "从东埠驶向灯塔"
+    },
+    "ref": {
+      "text": "灯塔回东码头的船也会停开吗",
+      "start": 0,
+      "end": 6,
+      "span": "灯塔回东码头"
+    },
+    "outcome": {
+      "text": "今晚乘东码头到灯塔的渡船去看朋友能成行吗",
+      "start": 3,
+      "end": 9,
+      "span": "东码头到灯塔"
+    },
+    "fact": {
+      "text": "灯塔返东埠那趟已经发船了",
+      "start": 0,
+      "end": 5,
+      "span": "灯塔返东埠"
+    },
+    "excluded": {
+      "text": "不用看灯塔回码头的那班",
+      "start": 3,
+      "end": 8,
+      "span": "灯塔回码头"
+    }
+  },
+  {
+    "id": "T4",
+    "kind": "direction",
+    "route": "travel_disruption_transport",
+    "reverse": true,
+    "lead": {
+      "text": "凌晨关西飞首尔的飞机会误点吗",
+      "start": 2,
+      "end": 7,
+      "span": "关西飞首尔"
+    },
+    "same": {
+      "text": "从大阪关西赴首尔的早班机能如时起飞吗",
+      "start": 0,
+      "end": 8,
+      "span": "从大阪关西赴首尔"
+    },
+    "ref": {
+      "text": "早上首尔飞关西那班也会误点吗",
+      "start": 2,
+      "end": 7,
+      "span": "首尔飞关西"
+    },
+    "outcome": {
+      "text": "我能赶上关西飞首尔的出差行程吗",
+      "start": 4,
+      "end": 9,
+      "span": "关西飞首尔"
+    },
+    "fact": {
+      "text": "首尔返关西那张票已出票",
+      "start": 0,
+      "end": 5,
+      "span": "首尔返关西"
+    },
+    "excluded": {
+      "text": "回大阪那一程先放下",
+      "start": 0,
+      "end": 3,
+      "span": "回大阪"
+    }
+  },
+  {
+    "id": "T5",
+    "kind": "person",
+    "route": "exam_rank_result",
+    "reverse": false,
+    "lead": {
+      "text": "我家老二这次数学能考全年级头十名吗",
+      "start": 0,
+      "end": 4,
+      "span": "我家老二"
+    },
+    "same": {
+      "text": "统考榜前十能有我的二女儿吗",
+      "start": 7,
+      "end": 12,
+      "span": "我的二女儿"
+    },
+    "ref": {
+      "text": "我的大女儿能进她们年级前十吗",
+      "start": 0,
+      "end": 5,
+      "span": "我的大女儿"
+    },
+    "outcome": {
+      "text": "我家老二的翻译资格考能过吗",
+      "start": 0,
+      "end": 4,
+      "span": "我家老二"
+    },
+    "fact": {
+      "text": "老大的成绩单已经拿到了",
+      "start": 0,
+      "end": 2,
+      "span": "老大"
+    },
+    "excluded": {
+      "text": "先不问我大女儿能排第几",
+      "start": 3,
+      "end": 7,
+      "span": "我大女儿"
+    }
+  },
+  {
+    "id": "T6",
+    "kind": "person",
+    "route": "person_contact_response",
+    "reverse": true,
+    "lead": {
+      "text": "小姨妈会回我的家书吗",
+      "start": 0,
+      "end": 3,
+      "span": "小姨妈"
+    },
+    "same": {
+      "text": "我写给母亲的妹妹那封信有回音么",
+      "start": 3,
+      "end": 8,
+      "span": "母亲的妹妹"
+    },
+    "ref": {
+      "text": "母亲的姐姐也会回我的信吗",
+      "start": 0,
+      "end": 5,
+      "span": "母亲的姐姐"
+    },
+    "outcome": {
+      "text": "我能收到小姨妈寄来的枕套吗",
+      "start": 4,
+      "end": 7,
+      "span": "小姨妈"
+    },
+    "fact": {
+      "text": "大姨昨天就回信了",
+      "start": 0,
+      "end": 2,
+      "span": "大姨"
+    },
+    "excluded": {
+      "text": "母亲的姐姐回没回不用算",
+      "start": 0,
+      "end": 5,
+      "span": "母亲的姐姐"
+    }
+  },
+  {
+    "id": "T7",
+    "kind": "person",
+    "route": "job_application_outcome",
+    "reverse": false,
+    "lead": {
+      "text": "餐厅肯聘我先生当点心师吗",
+      "start": 4,
+      "end": 7,
+      "span": "我先生"
+    },
+    "same": {
+      "text": "面谈以后会留下我丈夫做点心么",
+      "start": 7,
+      "end": 10,
+      "span": "我丈夫"
+    },
+    "ref": {
+      "text": "那边会留下我弟弟做点心么",
+      "start": 5,
+      "end": 8,
+      "span": "我弟弟"
+    },
+    "outcome": {
+      "text": "我先生之前垫的材料钱拿得回来吗",
+      "start": 0,
+      "end": 3,
+      "span": "我先生"
+    },
+    "fact": {
+      "text": "我弟弟已去别处工作",
+      "start": 0,
+      "end": 3,
+      "span": "我弟弟"
+    },
+    "excluded": {
+      "text": "不用打听我弟弟有没有被录用",
+      "start": 4,
+      "end": 7,
+      "span": "我弟弟"
+    }
+  },
+  {
+    "id": "T8",
+    "kind": "person",
+    "route": "qualification_exam_outcome",
+    "reverse": true,
+    "lead": {
+      "text": "班长小韩报的电工资格考能过吗",
+      "start": 0,
+      "end": 4,
+      "span": "班长小韩"
+    },
+    "same": {
+      "text": "这次韩班长考得到电工证不",
+      "start": 2,
+      "end": 5,
+      "span": "韩班长"
+    },
+    "ref": {
+      "text": "一同报名的副班长老莫能考到证吗",
+      "start": 5,
+      "end": 10,
+      "span": "副班长老莫"
+    },
+    "outcome": {
+      "text": "班长小韩的笔试能拿第一吗",
+      "start": 0,
+      "end": 4,
+      "span": "班长小韩"
+    },
+    "fact": {
+      "text": "莫副班长已看过考试答案",
+      "start": 0,
+      "end": 4,
+      "span": "莫副班长"
+    },
+    "excluded": {
+      "text": "不占副班长这场考得好不好",
+      "start": 2,
+      "end": 5,
+      "span": "副班长"
+    }
+  },
+  {
+    "id": "T9",
+    "kind": "item",
+    "route": "lost_property_recovery",
+    "reverse": false,
+    "lead": {
+      "text": "我丢的木柄折扇还有机会找回来吗",
+      "start": 3,
+      "end": 7,
+      "span": "木柄折扇"
+    },
+    "same": {
+      "text": "弄丢的木头扇骨那把扇子我能再见到吗",
+      "start": 3,
+      "end": 11,
+      "span": "木头扇骨那把扇子"
+    },
+    "ref": {
+      "text": "同场丢掉的竹柄折扇也找得回来吗",
+      "start": 5,
+      "end": 9,
+      "span": "竹柄折扇"
+    },
+    "outcome": {
+      "text": "能在旧货铺买回木柄折扇吗",
+      "start": 7,
+      "end": 11,
+      "span": "木柄折扇"
+    },
+    "fact": {
+      "text": "竹柄折扇的失物招领已贴出",
+      "start": 0,
+      "end": 4,
+      "span": "竹柄折扇"
+    },
+    "excluded": {
+      "text": "竹柄那把扇子找不找得到先不问",
+      "start": 0,
+      "end": 6,
+      "span": "竹柄那把扇子"
+    }
+  },
+  {
+    "id": "T10",
+    "kind": "item",
+    "route": "receive_item",
+    "reverse": true,
+    "lead": {
+      "text": "寄给我的朱红画册下周会到么",
+      "start": 4,
+      "end": 8,
+      "span": "朱红画册"
+    },
+    "same": {
+      "text": "那本红色图录过几天能到我手上吗",
+      "start": 2,
+      "end": 6,
+      "span": "红色图录"
+    },
+    "ref": {
+      "text": "另外那本墨绿画册也会寄到吗",
+      "start": 4,
+      "end": 8,
+      "span": "墨绿画册"
+    },
+    "outcome": {
+      "text": "我遗失的朱红画册能不能找回来",
+      "start": 4,
+      "end": 8,
+      "span": "朱红画册"
+    },
+    "fact": {
+      "text": "绿封面的画册已经有人签收",
+      "start": 0,
+      "end": 6,
+      "span": "绿封面的画册"
+    },
+    "excluded": {
+      "text": "暂时不看墨绿那本到没到",
+      "start": 4,
+      "end": 8,
+      "span": "墨绿那本"
+    }
+  },
+  {
+    "id": "T11",
+    "kind": "item",
+    "route": "item_purchase",
+    "reverse": false,
+    "lead": {
+      "text": "我还能买到银盖墨水瓶吗",
+      "start": 5,
+      "end": 10,
+      "span": "银盖墨水瓶"
+    },
+    "same": {
+      "text": "展商肯把银色瓶盖那只墨水瓶卖给我么",
+      "start": 4,
+      "end": 13,
+      "span": "银色瓶盖那只墨水瓶"
+    },
+    "ref": {
+      "text": "摊位上的铜盖墨水瓶也能买下来吗",
+      "start": 4,
+      "end": 9,
+      "span": "铜盖墨水瓶"
+    },
+    "outcome": {
+      "text": "丢失的银盖墨水瓶能找到吗",
+      "start": 3,
+      "end": 8,
+      "span": "银盖墨水瓶"
+    },
+    "fact": {
+      "text": "铜盖那瓶已经撤柜",
+      "start": 0,
+      "end": 4,
+      "span": "铜盖那瓶"
+    },
+    "excluded": {
+      "text": "我不打听铜盖的墨水瓶买不买得下",
+      "start": 4,
+      "end": 10,
+      "span": "铜盖的墨水瓶"
+    }
+  },
+  {
+    "id": "T12",
+    "kind": "item",
+    "route": "inventory_sale",
+    "reverse": true,
+    "lead": {
+      "text": "羊毛围脖这一批能卖净吗",
+      "start": 0,
+      "end": 4,
+      "span": "羊毛围脖"
+    },
+    "same": {
+      "text": "我库存的羊毛织的围巾能全部出掉吗",
+      "start": 4,
+      "end": 10,
+      "span": "羊毛织的围巾"
+    },
+    "ref": {
+      "text": "仓内的棉线围脖能卖净吗",
+      "start": 3,
+      "end": 7,
+      "span": "棉线围脖"
+    },
+    "outcome": {
+      "text": "下月店里该再进羊毛围脖吗",
+      "start": 7,
+      "end": 11,
+      "span": "羊毛围脖"
+    },
+    "fact": {
+      "text": "棉线围脖已上架",
+      "start": 0,
+      "end": 4,
+      "span": "棉线围脖"
+    },
+    "excluded": {
+      "text": "先别看棉围脖的销路",
+      "start": 3,
+      "end": 6,
+      "span": "棉围脖"
+    }
+  },
+  {
+    "id": "T13",
+    "kind": "event",
+    "route": "litigation_outcome",
+    "reverse": false,
+    "lead": {
+      "text": "菜市棚租案我方能赢吗",
+      "start": 0,
+      "end": 5,
+      "span": "菜市棚租案"
+    },
+    "same": {
+      "text": "关于市场摊棚租约的纠纷会判我赢不",
+      "start": 2,
+      "end": 11,
+      "span": "市场摊棚租约的纠纷"
+    },
+    "ref": {
+      "text": "冷库租约案会判我赢吗",
+      "start": 0,
+      "end": 5,
+      "span": "冷库租约案"
+    },
+    "outcome": {
+      "text": "菜市棚租案拖着的那笔租金能追回吗",
+      "start": 0,
+      "end": 5,
+      "span": "菜市棚租案"
+    },
+    "fact": {
+      "text": "冷库租约案刚立案",
+      "start": 0,
+      "end": 5,
+      "span": "冷库租约案"
+    },
+    "excluded": {
+      "text": "冷库那场官司别算",
+      "start": 0,
+      "end": 6,
+      "span": "冷库那场官司"
+    }
+  },
+  {
+    "id": "T14",
+    "kind": "event",
+    "route": "income_bonus",
+    "reverse": true,
+    "lead": {
+      "text": "带徒奖我能拿到手么",
+      "start": 0,
+      "end": 3,
+      "span": "带徒奖"
+    },
+    "same": {
+      "text": "给我指导学徒那项奖励的钱会兑现吗",
+      "start": 2,
+      "end": 10,
+      "span": "指导学徒那项奖励"
+    },
+    "ref": {
+      "text": "今年的工艺创新奖能落到我手上吗",
+      "start": 3,
+      "end": 8,
+      "span": "工艺创新奖"
+    },
+    "outcome": {
+      "text": "带徒奖评上后我的基本工资能涨吗",
+      "start": 0,
+      "end": 3,
+      "span": "带徒奖"
+    },
+    "fact": {
+      "text": "工艺创新奖今年已经公示",
+      "start": 0,
+      "end": 5,
+      "span": "工艺创新奖"
+    },
+    "excluded": {
+      "text": "创新奖给不给先不问",
+      "start": 0,
+      "end": 3,
+      "span": "创新奖"
+    }
+  },
+  {
+    "id": "T15",
+    "kind": "event",
+    "route": "job_application_outcome",
+    "reverse": false,
+    "lead": {
+      "text": "我投的东港理货岗肯聘我么",
+      "start": 3,
+      "end": 8,
+      "span": "东港理货岗"
+    },
+    "same": {
+      "text": "东边港区点货的岗位有望录用我吗",
+      "start": 0,
+      "end": 9,
+      "span": "东边港区点货的岗位"
+    },
+    "ref": {
+      "text": "我投的西港理货岗也会录用我吗",
+      "start": 3,
+      "end": 8,
+      "span": "西港理货岗"
+    },
+    "outcome": {
+      "text": "申请东港理货岗交的钱能退到我手里么",
+      "start": 2,
+      "end": 7,
+      "span": "东港理货岗"
+    },
+    "fact": {
+      "text": "西港理货岗已停止招人",
+      "start": 0,
+      "end": 5,
+      "span": "西港理货岗"
+    },
+    "excluded": {
+      "text": "西港的岗位能不能进不管",
+      "start": 0,
+      "end": 5,
+      "span": "西港的岗位"
+    }
+  },
+  {
+    "id": "T16",
+    "kind": "event",
+    "route": "debt_collection",
+    "reverse": true,
+    "lead": {
+      "text": "修楼顶的钱他们肯还我吗",
+      "start": 0,
+      "end": 5,
+      "span": "修楼顶的钱"
+    },
+    "same": {
+      "text": "垫的那笔屋顶修缮费还能要回来不",
+      "start": 4,
+      "end": 9,
+      "span": "屋顶修缮费"
+    },
+    "ref": {
+      "text": "另外的地下室修缮费也讨得回来不",
+      "start": 3,
+      "end": 9,
+      "span": "地下室修缮费"
+    },
+    "outcome": {
+      "text": "我还能借到一笔修楼顶的钱吗",
+      "start": 7,
+      "end": 12,
+      "span": "修楼顶的钱"
+    },
+    "fact": {
+      "text": "地下室那笔工钱以前就结清了",
+      "start": 0,
+      "end": 7,
+      "span": "地下室那笔工钱"
+    },
+    "excluded": {
+      "text": "别占地下室修理费何时能退",
+      "start": 2,
+      "end": 8,
+      "span": "地下室修理费"
+    }
+  }
+]
