@@ -604,6 +604,55 @@ test('a changed pillar, missing branch binding or mismatched live chart cannot i
     assert(g.baziSourceBranchGeneration.evaluate(edited,base).status === 'chart-evidence-unresolved', 'cached chart accepted');
 });
 
+const directSource = g.baziVisibleStemFunctionRealizationSource;
+test('理气 first chart refines two different incoming functions to the same 甲', () => {
+    const base = modelFor(liqiFirst).strengthSynthesis, records = base.visibleStemFunctionRealizationSourceRecords;
+    assert(records.length === 2 && records.every((r) => r.targetActorKey === 'daymaster:2:甲' && r.flow === 'inbound-to-daymaster'
+        && r.realizationState === 'realized-in-source-context' && r.actorGlobalEffectiveState === null
+        && r.sourceContext.includes(r.sourceTerm) && r.sourceProvenance.sourceUrl), 'source provenance or scope lost');
+    for (const [key,type] of [['visible:1:庚','restraint'],['visible:3:壬','generation']]) {
+        const row = records.find((r) => r.sourceActorKey === key);
+        const refined = base.visibleStemFunctionRealizationRecords.filter((r) => r.sourcePatternId === row.sourcePatternId);
+        assert(row.functionType === type && refined.length === 1 && refined[0].upstreamDirectedFunctionRecordId
+            && base.visibleStemDirectedFunctionRecords.some((r) => r.id === row.upstreamDirectedFunctionRecordId),
+            'source result did not refine the existing directed function');
+        const contribution = base.visibleStemDaymasterContributionRecords.find((r) => r.sourceActorKey === key && r.functionType === type);
+        assert(contribution?.functionRealizationState === 'realized-in-source-context'
+            && contribution.resolutionStatus === 'unresolved-realized-edge-profile-context', 'source realization became a settled contribution');
+    }
+    assert(base.sourceBranchGeneration.support.reading === 'support-possible'
+        && base.sufficiency.status === 'insufficient' && !records.some((r) => r.targetActorKey === 'visible:0:丁'),
+        'branch capacity or lack of harm became a third realized edge or a final strength verdict');
+});
+test('理气 second chart retains unresolved 壬生甲 and 庚克甲 at identical positions', () => {
+    for (const key of [liqiSecond, '丁亥|庚辰|甲戌|壬申']) {
+        const base = modelFor(key).strengthSynthesis;
+        assert(!base.visibleStemFunctionRealizationSourceRecords.length, 'first case transferred');
+        const incoming = base.visibleStemFunctionRealizationRecords.filter((r) => r.targetActorKey === 'daymaster:2:甲'
+            && ['visible:1:庚','visible:3:壬'].includes(r.sourceActorKey));
+        assert(incoming.length === 2 && incoming.every((r) => r.realizationState === 'unresolved'), 'silence resolved as a verdict');
+    }
+});
+test('each 理气 reading requires its own unique directed function and the linked realization record', () => {
+    const model = modelFor(liqiFirst), base = model.strengthSynthesis, directed = base.visibleStemDirectedFunctionRecords;
+    const ren = directed.find((row) => row.sourceActor?.actorKey === 'visible:3:壬');
+    const existing = base.visibleStemFunctionRealizationRecords;
+    for (const fields of [{ visibleStemDirectedFunctionRecords: directed.filter((row) => row !== ren) },
+        { visibleStemDirectedFunctionRecords: [...directed,ren] },
+        { visibleStemFunctionRealizationRecords: existing.map((row) => row.upstreamDirectedFunctionRecordId === ren.id
+            ? { ...row, upstreamDirectedFunctionRecordId: 'unrelated' } : row) }]) {
+        const records = directSource.buildDirectSourceRecords(model,{ ...base,...fields });
+        assert(records.length === 1 && records[0].sourceActorKey === 'visible:1:庚', 'damage to one relation changed the other');
+    }
+});
+test('a cached first-chart key cannot authorize source readings against a changed live month branch', () => {
+    const model = modelFor(liqiFirst), base = model.strengthSynthesis, se = model.strengthEvidence;
+    const changed = { ...model, strengthEvidence: { ...se, evidence: { ...se.evidence,
+        seasonalState: { ...se.evidence.seasonalState, monthZhi:'辰' } } } };
+    assert(directSource.buildStructuredChartKey(changed,base) === liqiFirst
+        && !directSource.buildDirectSourceRecords(changed,base).length, 'stale branch evidence authorized the first chart');
+});
+
 console.log(`\nQualitative Comparison Evidence tests: ${passed} passed, ${failed} failed.`);
 if (failed) process.exit(1);
 

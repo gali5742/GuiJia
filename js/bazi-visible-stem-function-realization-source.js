@@ -9,7 +9,7 @@
     const priorSynthesisApi = GuiJia.baziStrengthSynthesis || null;
     const baseRealizationApi = GuiJia.baziVisibleStemFunctionRealization || null;
 
-    const VISIBLE_STEM_FUNCTION_REALIZATION_SOURCE_VERSION = '0.4';
+    const VISIBLE_STEM_FUNCTION_REALIZATION_SOURCE_VERSION = '0.5';
     const VISIBLE_STEM_FUNCTION_REALIZATION_SOURCE_RULE_ID = 'BAZI-STRENGTH-VISIBLE-STEM-FUNCTION-REALIZATION-SOURCE-001';
 
     const sourceRealizationStates = Object.freeze({
@@ -72,10 +72,24 @@
             chart:'癸酉 甲子 丁卯 丙午',
             term:'此造天干地支皆杀生印，印生身',
             supports:Object.freeze(['visible-gui-to-visible-jia-generation-realized'])
+        }),
+        Object.freeze({
+            source:'《滴天髓阐微·理气》前造',
+            chart:'丁亥 庚戌 甲辰 壬申',
+            term:'庚金禄旺克之；壬水贴身相生',
+            supports:Object.freeze(['month-geng-restrains-daymaster-jia','hour-ren-generates-daymaster-jia'])
         })
     ]);
 
     const COMPARISON_SOURCE = Object.freeze({ ...DTS_SOURCE, revisionId:null, retrievedOn:'2026-11-25' });
+    const LIQI_FIRST = Object.freeze({
+        chartKey:'丁亥|庚戌|甲辰|壬申', relationScope:'daymaster-related', targetActorKey:'daymaster:2:甲',
+        scope:'exact-source-case-only', requiresExistingDirectedFunction:true,
+        realizationState:sourceRealizationStates.REALIZED_IN_SOURCE_CONTEXT,
+        sourceCitation:'《滴天髓阐微·理气》前造',
+        sourceProvenance:Object.freeze({ title:DTS_SOURCE.title, sourceUrl:'https://taoly.app/library/bazi/di-tian-sui-chan-wei/007/',
+            revisionId:null, retrievedOn:'2026-12-02' })
+    });
     const DIRECT_SOURCE_PATTERNS = Object.freeze([
         Object.freeze({
             id:'DTS-PEER-REALIZATION-HOUR-GENG-HELPS-DAYMASTER-001',
@@ -195,6 +209,16 @@
             sourceContext:'此造天干地支皆杀生印，印生身，时归禄旺，尤妙四冲反为四助，金见水克木而生水，水见木不克火而生木，此自然不隔不占，无阻节之物。',
             endpointBinding:'原文明确把杀生印同时落在天干与地支。丁日主的天干只有年干癸为七杀、月干甲为正印，故天干 clause 唯一绑定癸→甲；地支杀印关系仍属独立 branch scope，不创建其 hidden/member edges。',
             scope:'exact-source-case-only'
+        }),
+        Object.freeze({
+            ...LIQI_FIRST, id:'DTS-LIQI-REN-GENERATES-DAYMASTER-JIA-001', sourceActorKey:'visible:3:壬',
+            functionType:'generation', sourceTerm:'壬水贴身相生', sourceContext:'九月甲木进气，壬水贴身相生，不伤丁火。',
+            endpointBinding:'前造壬在时干，身指甲日主。不伤丁火另述年丁所受结果。'
+        }),
+        Object.freeze({
+            ...LIQI_FIRST, id:'DTS-LIQI-GENG-RESTRAINS-DAYMASTER-JIA-001', sourceActorKey:'visible:1:庚',
+            functionType:'restraint', sourceTerm:'庚金禄旺克之', sourceContext:'甲木休困已极，庚金禄旺克之。',
+            endpointBinding:'前造月干庚为施者，之承接甲木。后文纠正似乎杀重身轻的总体判断。'
         })
     ]);
 
@@ -286,6 +310,22 @@
         identityFor(record) === identityFor(pattern)
     ) || null;
 
+    // These readings refine existing inbound functions. Recheck natal pillars and the link to the actual directed record.
+    const hasCurrentDirectedFunction = (pattern, model, synthesis, baseRecords) => {
+        const snapshot = GuiJia.baziElementPresenceScope?.buildExplicitPillarSurfaceSnapshot(model);
+        if (!snapshot?.complete || snapshot.pillars.map(({gan,zhi}) => gan + zhi).join('|') !== pattern.chartKey) return false;
+        const matching = (synthesis.visibleStemDirectedFunctionRecords || []).filter((row) => row.directed === true
+            && row.flow === 'inbound-to-daymaster' && row.sourceActor?.actorKey === pattern.sourceActorKey
+            && row.targetActor?.actorKey === pattern.targetActorKey && row.functionType === pattern.functionType);
+        if (matching.length !== 1) return false;
+        const edge = matching[0];
+        const effects = visibleEffects(model).filter((item) => item.actorKey === pattern.sourceActorKey || item.id === edge.visibleEffectId);
+        const records = baseRecords.filter((row) => identityFor(row) === identityFor(pattern));
+        return effects.length === 1 && effects[0].actorKey === pattern.sourceActorKey && effects[0].id === edge.visibleEffectId
+            && Boolean(edge.id) && records.length === 1 && records[0].directed === true
+            && records[0].upstreamDirectedFunctionRecordId === edge.id;
+    };
+
     const makeDirectSourceRecord = (pattern = {}, existingRecord = null, semanticModel = {}, synthesis = {}, index = 0) => {
         const actorKeys = participantKeysFor(pattern);
         const peer = pattern.directed === false;
@@ -340,6 +380,7 @@
         const baseRecords = synthesis.visibleStemFunctionRealizationRecords || [];
         return Object.freeze(DIRECT_SOURCE_PATTERNS
             .filter((pattern) => pattern.chartKey === key)
+            .filter((pattern) => !pattern.requiresExistingDirectedFunction || hasCurrentDirectedFunction(pattern, semanticModel, synthesis, baseRecords))
             .filter((pattern) => participantKeysFor(pattern).length === 2 && participantKeysFor(pattern).every((actorKey) => actors.has(actorKey)))
             .filter((pattern) => pattern.directed !== false || (synthesis.visibleStemDirectedFunctionRecords || []).filter((record) =>
                 record.directed === false && record.functionType === pattern.functionType
