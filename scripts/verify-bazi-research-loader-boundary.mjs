@@ -116,8 +116,8 @@ for (const relative of explicitModulePaths) {
 if (!bootstrap.includes("mode:'explicit-research-opt-in'")) {
     errors.push('bazi-research-bootstrap.js: research opt-in mode marker missing');
 }
-if (!bootstrap.includes("const VERSION = '0.60'")) {
-    errors.push('bazi-research-bootstrap.js: expected research bootstrap v0.60');
+if (!bootstrap.includes("const VERSION = '0.61'")) {
+    errors.push('bazi-research-bootstrap.js: expected research bootstrap v0.61');
 }
 
 const requiredTail = Object.freeze([
@@ -257,6 +257,7 @@ const requiredTail = Object.freeze([
     'js/bazi-yin-shen-condition-calibration.js',
     'js/bazi-qualitative-comparison-evidence-profile.js',
     'js/bazi-natal-fire-root-comparison.js',
+    'js/bazi-source-branch-generation.js',
     'js/bazi-qualitative-comparison-evidence.js'
 ]);
 let previousTailIndex = -1;

@@ -555,6 +555,55 @@ test('missing context and unsupported charts cannot supply directional cases; re
     assert(!auditOrder([stripped]).records.length && auditOrder().activation.status === 'undetermined', 'cached removal or empty corpus accepted');
 });
 
+const liqiFirst = '丁亥|庚戌|甲辰|壬申', liqiSecond = '乙亥|庚辰|甲戌|壬申';
+const generationView = (key) => modelFor(key).strengthSynthesis.sourceBranchGeneration;
+test('何知 independently attests hour 寅 supporting the use-element fire', () => {
+    const base = modelFor(withheld).strengthSynthesis;
+    const { support } = base.sourceBranchGeneration;
+    assert(support.fromActorKey === 'surface-branch:3:寅' && support.reading === 'support-attested'
+        && support.target.kind === 'use-element' && support.target.element === '火' && support.target.actorKey === null
+        && support.roleSpan === '以火为用' && Object.isFrozen(support.target), 'target scope or source assertion lost');
+    assert(base.yinShenConditionCalibration.observation.withheldClash.toActorKey === support.fromActorKey, 'wrong shared branch');
+});
+test('removing the clash leaves the independently evidenced support readable even with a cached synthesis', () => {
+    const model = modelFor(withheld), base = model.strengthSynthesis;
+    const ref = base.yinShenConditionCalibration.observation.structureRef;
+    const edited = { ...model, structures: model.structures.filter((row) => row.id !== ref) };
+    const result = g.baziQualitativeComparisonEvidence.extendSynthesis(edited,base);
+    assert(!result.yinShenConditionCalibration.observation && result.sourceBranchGeneration.support.reading === 'support-attested',
+        'clash was a prerequisite for support or a cached clash survived');
+});
+test('a mislabeled or duplicated hour evidence record withholds support independently of the clash', () => {
+    const model = modelFor(withheld), base = model.strengthSynthesis, se = model.strengthEvidence;
+    const rows = se.evidence.branchQi, hour = rows.find((row) => row.position === 'hour');
+    for (const branchQi of [rows.map((row) => row === hour ? { ...row, id: 'SE06' } : row), [...rows,hour]]) {
+        const edited = { ...model, strengthEvidence: { ...se, evidence: { ...se.evidence, branchQi } } };
+        const result = g.baziQualitativeComparisonEvidence.extendSynthesis(edited,base);
+        assert(result.sourceBranchGeneration.status === 'branch-evidence-unresolved' && result.sourceBranchGeneration.support === null
+            && result.yinShenConditionCalibration.observation.withheldClash, 'one missing witness erased or authorized both readings');
+    }
+});
+test('理气 binds 彼 and 此 to their respective day seats and preserves the modality of 能', () => {
+    const a = generationView(liqiFirst), b = generationView(liqiSecond);
+    assert(a.support.fromActorKey === 'surface-branch:2:辰' && a.support.reading === 'support-possible'
+        && a.support.referent === 'previous-chart-in-second-commentary' && !a.attributedReading, 'previous chart lost');
+    assert(b.support.fromActorKey === 'surface-branch:2:戌' && b.support.reading === 'support-unavailable'
+        && b.support.referent === 'current-chart' && b.attributedReading.status === 'reported-and-challenged'
+        && b.attributedReading.span === '含合忘冲', 'second chart or attribution lost');
+    assert([a,b].every((r) => r.support.target.actorKey === 'daymaster:2:甲'), 'seasonal or hidden target substituted');
+});
+test('a changed pillar, missing branch binding or mismatched live chart cannot inherit a reading', () => {
+    for (const key of [warmFirst,haiRescue,'乙亥|庚戌|甲辰|壬申']) assert(generationView(key) === null, 'near match accepted');
+    const model = modelFor(liqiSecond), base = model.strengthSynthesis, inv = base.contextualForcePartyMembershipInventory;
+    const incomplete = { ...base, contextualForcePartyMembershipInventory: { ...inv,
+        actorProfiles: inv.actorProfiles.filter((row) => row.actorKey !== 'surface-branch:2:戌') } };
+    assert(g.baziSourceBranchGeneration.evaluate(model,incomplete).support === null, 'unbound day seat accepted');
+    const se = model.strengthEvidence;
+    const edited = { ...model, strengthEvidence: { ...se, evidence: { ...se.evidence,
+        seasonalState: { ...se.evidence.seasonalState, monthZhi: '戌' } } } };
+    assert(g.baziSourceBranchGeneration.evaluate(edited,base).status === 'chart-evidence-unresolved', 'cached chart accepted');
+});
+
 console.log(`\nQualitative Comparison Evidence tests: ${passed} passed, ${failed} failed.`);
 if (failed) process.exit(1);
 
