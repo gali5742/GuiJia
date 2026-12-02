@@ -1,0 +1,544 @@
+{
+  "source": "91620938c8057c3c7b6d59c1c7a4b1be3711738c",
+  "digest": "d6082f89f1e404bafd5e414c37930e3b499851693c8cb036dbbb3616e09ef374",
+  "stats": {
+    "fresh": {
+      "single": 40,
+      "multi": 80,
+      "known": 40,
+      "retained": {
+        "miss": 28,
+        "falseStop": 23,
+        "correct": 15,
+        "multiSelected": 16,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 11,
+        "falseStop": 31,
+        "correct": 8,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 33,
+        "falseStop": 18,
+        "correct": 17,
+        "multiSelected": 18,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 35,
+        "falseStop": 15,
+        "correct": 19,
+        "multiSelected": 16,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 25,
+        "falseStop": 21,
+        "correct": 14,
+        "multiSelected": 11,
+        "afterStop": 0
+      }
+    },
+    "roles": {
+      "single": 36,
+      "multi": 60,
+      "known": 36,
+      "retained": {
+        "miss": 8,
+        "falseStop": 29,
+        "correct": 5,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 7,
+        "falseStop": 32,
+        "correct": 2,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 15,
+        "falseStop": 15,
+        "correct": 14,
+        "multiSelected": 9,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 19,
+        "falseStop": 12,
+        "correct": 17,
+        "multiSelected": 14,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 17,
+        "falseStop": 21,
+        "correct": 10,
+        "multiSelected": 12,
+        "afterStop": 0
+      }
+    },
+    "aliases": {
+      "single": 24,
+      "multi": 60,
+      "known": 24,
+      "retained": {
+        "miss": 13,
+        "falseStop": 18,
+        "correct": 5,
+        "multiSelected": 11,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 3,
+        "falseStop": 21,
+        "correct": 2,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 21,
+        "falseStop": 7,
+        "correct": 9,
+        "multiSelected": 14,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 32,
+        "falseStop": 6,
+        "correct": 11,
+        "multiSelected": 25,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 24,
+        "falseStop": 14,
+        "correct": 7,
+        "multiSelected": 17,
+        "afterStop": 0
+      }
+    },
+    "anchor": {
+      "single": 36,
+      "multi": 24,
+      "known": 36,
+      "retained": {
+        "miss": 4,
+        "falseStop": 22,
+        "correct": 11,
+        "multiSelected": 4,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 0,
+        "falseStop": 16,
+        "correct": 13,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 8,
+        "falseStop": 14,
+        "correct": 16,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 7,
+        "falseStop": 6,
+        "correct": 23,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 6,
+        "falseStop": 10,
+        "correct": 20,
+        "multiSelected": 6,
+        "afterStop": 0
+      }
+    },
+    "previous": {
+      "single": 36,
+      "multi": 24,
+      "known": 36,
+      "retained": {
+        "miss": 8,
+        "falseStop": 16,
+        "correct": 14,
+        "multiSelected": 5,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 1,
+        "falseStop": 10,
+        "correct": 18,
+        "multiSelected": 1,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 3,
+        "falseStop": 9,
+        "correct": 17,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 6,
+        "falseStop": 8,
+        "correct": 19,
+        "multiSelected": 4,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 4,
+        "falseStop": 10,
+        "correct": 17,
+        "multiSelected": 2,
+        "afterStop": 0
+      }
+    },
+    "crossed": {
+      "single": 24,
+      "multi": 24,
+      "known": 24,
+      "retained": {
+        "miss": 7,
+        "falseStop": 13,
+        "correct": 10,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 2,
+        "falseStop": 20,
+        "correct": 3,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 9,
+        "falseStop": 11,
+        "correct": 10,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 11,
+        "falseStop": 7,
+        "correct": 15,
+        "multiSelected": 10,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 11,
+        "falseStop": 10,
+        "correct": 12,
+        "multiSelected": 10,
+        "afterStop": 0
+      }
+    },
+    "factor": {
+      "single": 24,
+      "multi": 24,
+      "known": 24,
+      "retained": {
+        "miss": 12,
+        "falseStop": 6,
+        "correct": 10,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 10,
+        "falseStop": 8,
+        "correct": 9,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 13,
+        "falseStop": 4,
+        "correct": 10,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 13,
+        "falseStop": 7,
+        "correct": 9,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 14,
+        "falseStop": 7,
+        "correct": 9,
+        "multiSelected": 7,
+        "afterStop": 0
+      }
+    },
+    "goals": {
+      "single": 21,
+      "multi": 21,
+      "known": 21,
+      "retained": {
+        "miss": 4,
+        "falseStop": 11,
+        "correct": 6,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 2,
+        "falseStop": 8,
+        "correct": 5,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 4,
+        "falseStop": 9,
+        "correct": 6,
+        "multiSelected": 4,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 6,
+        "falseStop": 6,
+        "correct": 6,
+        "multiSelected": 4,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 7,
+        "falseStop": 7,
+        "correct": 6,
+        "multiSelected": 5,
+        "afterStop": 0
+      }
+    },
+    "related": {
+      "single": 25,
+      "multi": 23,
+      "known": 22,
+      "retained": {
+        "miss": 10,
+        "falseStop": 6,
+        "correct": 9,
+        "multiSelected": 5,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 11,
+        "falseStop": 8,
+        "correct": 7,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 15,
+        "falseStop": 7,
+        "correct": 8,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 16,
+        "falseStop": 6,
+        "correct": 10,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 15,
+        "falseStop": 7,
+        "correct": 10,
+        "multiSelected": 6,
+        "afterStop": 0
+      }
+    },
+    "focus": {
+      "single": 62,
+      "multi": 8,
+      "known": 56,
+      "retained": {
+        "miss": 2,
+        "falseStop": 2,
+        "correct": 47,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 1,
+        "falseStop": 5,
+        "correct": 44,
+        "multiSelected": 1,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 5,
+        "falseStop": 7,
+        "correct": 43,
+        "multiSelected": 5,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 5,
+        "falseStop": 4,
+        "correct": 47,
+        "multiSelected": 5,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 5,
+        "falseStop": 3,
+        "correct": 48,
+        "multiSelected": 5,
+        "afterStop": 0
+      }
+    }
+  },
+  "diagnostic": {
+    "same": {
+      "single": 40,
+      "multi": 0,
+      "known": 40,
+      "retained": {
+        "miss": 0,
+        "falseStop": 23,
+        "correct": 15,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 0,
+        "falseStop": 31,
+        "correct": 8,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 0,
+        "falseStop": 18,
+        "correct": 17,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 0,
+        "falseStop": 15,
+        "correct": 19,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 0,
+        "falseStop": 21,
+        "correct": 14,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "exact": {
+        "separate": 22,
+        "joint": 25,
+        "aux": 19
+      }
+    },
+    "ref": {
+      "single": 0,
+      "multi": 40,
+      "known": 0,
+      "retained": {
+        "miss": 14,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 9,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 5,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 22,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 13,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 22,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 13,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 15,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 9,
+        "afterStop": 0
+      },
+      "exact": {
+        "separate": 17,
+        "joint": 17,
+        "aux": 25
+      }
+    },
+    "outcome": {
+      "single": 0,
+      "multi": 40,
+      "known": 0,
+      "retained": {
+        "miss": 14,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "aligned": {
+        "miss": 6,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "separate": {
+        "miss": 11,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 5,
+        "afterStop": 0
+      },
+      "joint": {
+        "miss": 13,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "aux": {
+        "miss": 10,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "exact": {
+        "separate": 20,
+        "joint": 15,
+        "aux": 13
+      }
+    }
+  },
+  "retain": false
+}
