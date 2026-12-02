@@ -35,6 +35,10 @@
             aspectEvidence: { holderActorKey: 'surface-branch:1:申', aspect: 'seal', sourceBasis: '此亦以申金为用',
                 helperZhi: '卯', helperPositionSpecified: false },
             yinActorKey: 'surface-branch:3:寅', shenActorKey: 'surface-branch:1:申',
+            yinActivatesShen: null, uprootedRootActorKey: null },
+        { id: 'YSC-08', chartKey: '丙申|己亥|庚辰|戊寅', section: '何知', span: '亥水当权，申金含生忘冲',
+            endpoint: 'year-shen-toward-hour-yin', observation: 'shen-withholds-clash',
+            yinActorKey: 'surface-branch:3:寅', shenActorKey: 'surface-branch:0:申', contextActorKey: 'surface-branch:1:亥',
             yinActivatesShen: null, uprootedRootActorKey: null }
     ]);
 
@@ -74,6 +78,9 @@
         const source = cases.find((item) => item.chartKey === chartKey);
         if (!source) return result('evaluated', signals);
         const observation = { ...source, directionComparison: 'yin-to-shen-activation-not-stated' };
+        if (source.observation === 'wood-cannot-withstand-joint-clash') {
+            observation.jointClash = signals.map((pair) => natal.directedPlacement(pair, pair.shenActorKey));
+        }
         if (source.yinActorKey && source.shenActorKey) {
             const namedPair = signals.find((item) => item.yinActorKey === source.yinActorKey && item.shenActorKey === source.shenActorKey);
             if (!namedPair) return result('clash-evidence-unresolved');
@@ -84,11 +91,12 @@
             }
             if (source.activationSource) {
                 const yinFirst = source.activationSource === '寅';
-                observation.activation = { fromActorKey: yinFirst ? namedPair.yinActorKey : namedPair.shenActorKey,
-                    toActorKey: yinFirst ? namedPair.shenActorKey : namedPair.yinActorKey,
-                    structureRef: namedPair.structureRef, placement: namedPair.placement };
+                observation.activation = natal.directedPlacement(namedPair, yinFirst ? namedPair.yinActorKey : namedPair.shenActorKey);
                 observation.directionComparison = yinFirst ? (namedPair.conditionStatus === 'resolved'
                     ? 'activation-with-condition-matched' : 'activation-outside-example-conditions') : 'shen-to-yin-activation-stated';
+            }
+            if (source.observation === 'shen-withholds-clash') {
+                observation.withheldClash = natal.directedPlacement(namedPair, namedPair.shenActorKey);
             }
         }
         return result('evaluated', signals, observation);
@@ -105,11 +113,42 @@
         };
         const left = read(leftModel), right = read(rightModel);
         if (!left || !right || left.chartKey === right.chartKey) return freeze({
-            status: 'distinct-source-activations-required', left, right, sameSpacing: null, sameDirectionByBranch: null
+            status: 'distinct-source-activations-required', left, right, sameSpacing: null, sameDirectionByBranch: null, samePillarOrder: null
         });
         return freeze({ status: 'compared-source-activations', left, right,
             sameSpacing: left.placement.interveningPillarCount === right.placement.interveningPillarCount,
-            sameDirectionByBranch: left.activationSource === right.activationSource });
+            sameDirectionByBranch: left.activationSource === right.activationSource, samePillarOrder: left.pillarOrder === right.pillarOrder });
     };
-    g.baziYinShenConditionCalibration = freeze({ installed: true, evaluate, verifiedSurface, compareActivations });
+
+    const auditPillarOrder = (models = []) => {
+        const findings = new Map();
+        for (const model of models) {
+            if (!model) continue;
+            const synthesis = model.strengthSynthesis || {};
+            const view = evaluate(model, synthesis);
+            if (view?.status !== 'evaluated' || findings.has(view.chartKey)) continue;
+            const observation = view.observation;
+            const single = observation?.activation || observation?.withheldClash;
+            if (single || observation?.jointClash) {
+                const kind = single ? (observation.activation ? 'activation' : 'withheld-clash') : 'joint-clash';
+                findings.set(view.chartKey, { chartKey: view.chartKey, caseId: observation.id, span: observation.span,
+                    section: observation.section, sourceUrl: view.sourceUrl, kind, placements: single ? [single] : observation.jointClash });
+                continue;
+            }
+            const root = natal.evaluate(model, synthesis);
+            if (root?.directedClash) findings.set(view.chartKey, { chartKey: view.chartKey, caseId: root.caseId,
+                section: root.locator, sourceUrl: root.sourceUrl, ...root.directedClash });
+        }
+        const records = [...findings.values()].sort((a,b) => a.caseId.localeCompare(b.caseId));
+        const positive = records.filter((item) => item.kind === 'removal' || item.kind === 'activation');
+        const activations = positive.filter((item) => item.kind === 'activation');
+        const testLaterOnly = (items) => {
+            const counterexamples = items.filter((item) => item.placements[0].pillarOrder === 'earlier-to-later');
+            return { status: counterexamples.length ? 'refuted-by-reviewed-case' : 'undetermined',
+                reviewedCaseIds: items.map((item) => item.caseId), counterexampleCaseIds: counterexamples.map((item) => item.caseId) };
+        };
+        return freeze({ records, singleSourcePositiveClash: testLaterOnly(positive), activation: testLaterOnly(activations),
+            adjacentActivation: testLaterOnly(activations.filter((item) => item.placements[0].placement.interveningPillarCount === 0)) });
+    };
+    g.baziYinShenConditionCalibration = freeze({ installed: true, evaluate, verifiedSurface, compareActivations, auditPillarOrder });
 })(typeof window !== 'undefined' ? window : globalThis);

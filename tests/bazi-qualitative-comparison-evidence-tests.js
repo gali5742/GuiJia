@@ -510,6 +510,51 @@ test('direction comparisons reject unrelated outcomes, duplicate charts, synthet
     assert(compareActivations({ ...model, structures: [] },other).left === null, 'cached source output survived missing live structure');
 });
 
+const withheld = '丙申|己亥|庚辰|戊寅';
+const auditOrder = g.baziYinShenConditionCalibration.auditPillarOrder;
+test('a year-to-day removal refutes a later-only positive clash claim while leaving activation open', () => {
+    const findings = auditOrder([fourJia,shenActivatesYin,autumnActivation].map(modelFor));
+    const removal = findings.records.find((item) => item.caseId === 'NRO-01');
+    assert(removal.kind === 'removal' && removal.placements[0].fromPosition === 'year' && removal.placements[0].toPosition === 'day'
+        && removal.placements[0].pillarOrder === 'earlier-to-later' && removal.span.includes('冲去'), 'removal direction not source-bound');
+    assert(findings.singleSourcePositiveClash.status === 'refuted-by-reviewed-case'
+        && findings.singleSourcePositiveClash.counterexampleCaseIds.join() === 'NRO-01', 'earlier removal lost');
+    for (const scoped of [findings.activation, findings.adjacentActivation]) {
+        assert(scoped.status === 'undetermined' && scoped.reviewedCaseIds.join() === 'YSC-03,YSC-06'
+            && !scoped.counterexampleCaseIds.length, 'removal used as an activation or absence used as proof');
+    }
+    const pair = compareActivations(modelFor(shenActivatesYin), modelFor(autumnActivation));
+    assert(pair.samePillarOrder && !pair.sameDirectionByBranch && pair.left.pillarOrder === 'later-to-earlier'
+        && pair.right.pillarOrder === 'later-to-earlier', 'branch and pillar directions conflated');
+});
+test('何知 retains the natal year-to-hour clash and the source-withheld direction without negating its reverse', () => {
+    const v = calibrationFor(withheld), w = v.observation.withheldClash;
+    assert(v.signals.length === 1 && w.structureRef === v.signals[0].structureRef && w.fromActorKey === 'surface-branch:0:申'
+        && w.toActorKey === 'surface-branch:3:寅' && w.pillarOrder === 'earlier-to-later'
+        && v.observation.contextActorKey === 'surface-branch:1:亥', 'physical clash or author’s withheld direction missing');
+    assert(!v.observation.activation && v.observation.yinActivatesShen === null && v.computedRootEffect === null, 'opposite action or root effect invented');
+    const a = auditOrder([modelFor(withheld)]);
+    assert(a.records[0].kind === 'withheld-clash' && a.singleSourcePositiveClash.status === 'undetermined'
+        && !a.singleSourcePositiveClash.reviewedCaseIds.length, 'withheld clash counted as a positive action');
+});
+test('joint 申 actions straddle 寅 and remain one observation per chart in the order audit', () => {
+    const audit = auditOrder([modelFor(twoShen),modelFor('壬申|壬寅|壬申|辛丑')]);
+    assert(audit.records.length === 2 && audit.records.every((row) => row.kind === 'joint-clash'
+        && row.placements.length === 2 && new Set(row.placements.map((x) => x.pillarOrder)).size === 2
+        && new Set(row.placements.map((x) => x.toActorKey)).size === 1), 'collective scope collapsed or split');
+    assert(!audit.singleSourcePositiveClash.reviewedCaseIds.length, 'one group supplied two independent direction observations');
+});
+test('missing context and unsupported charts cannot supply directional cases; repeated charts are counted once', () => {
+    const m = modelFor(withheld), base = m.strengthSynthesis, inv = base.contextualForcePartyMembershipInventory;
+    const broken = { ...m, strengthSynthesis: { ...base, contextualForcePartyMembershipInventory: { ...inv,
+        actorProfiles: inv.actorProfiles.filter((row) => row.actorKey !== 'surface-branch:1:亥') } } };
+    assert(!auditOrder([broken,modelFor(distantSeal),modelFor(haiRescue),null]).records.length, 'unverified assertion or branch aspect supplied an action');
+    const a = modelFor(fourJia), b = modelFor(autumnActivation);
+    assert(JSON.stringify(auditOrder([a,b,a,broken])) === JSON.stringify(auditOrder([b,a])), 'order or duplicated model changed audit');
+    const stripped = { ...a, strengthSynthesis: { ...a.strengthSynthesis, rootActorStates: [] } };
+    assert(!auditOrder([stripped]).records.length && auditOrder().activation.status === 'undetermined', 'cached removal or empty corpus accepted');
+});
+
 console.log(`\nQualitative Comparison Evidence tests: ${passed} passed, ${failed} failed.`);
 if (failed) process.exit(1);
 
