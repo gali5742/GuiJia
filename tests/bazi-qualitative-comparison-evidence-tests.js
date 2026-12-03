@@ -653,6 +653,61 @@ test('a cached first-chart key cannot authorize source readings against a change
         && !directSource.buildDirectSourceRecords(changed,base).length, 'stale branch evidence authorized the first chart');
 });
 
+const yiGengUntransformed = '乙未|庚辰|戊辰|丙辰';
+const transformationFor = (key) => modelFor(key).strengthSynthesis.natalStemTransformationReading;
+test('the same year 乙 and month 庚 in 辰 month have opposite explicit transformation readings', () => {
+    const yes = transformationFor(liqiSecond), no = transformationFor(yiGengUntransformed);
+    for (const view of [yes,no]) {
+        assert(view.status === 'verified-source-reading' && view.chartKey.split('|')[1] === '庚辰' && view.combination.structureRef
+            && view.combination.participantActorKeys.join(',') === 'visible:0:乙,visible:1:庚', 'pair or month mismatch');
+    }
+    assert(yes.reading.state === 'transformation-attested' && yes.reading.resultElement === '金'
+        && yes.reading.consequenceSpan === '反助其暴', 'result or source consequence lost');
+    assert(no.reading.state === 'transformation-denied' && no.reading.span.includes('合而不化') && no.reading.resultElement === null
+        && no.reading.consequenceSpan === null, 'negative case inherited a product or consequence');
+});
+test('the 丁壬 structural pair in the first 理气 chart has no stated transformation outcome', () => {
+    const base = modelFor(liqiFirst).strengthSynthesis, view = base.natalStemTransformationReading;
+    assert(view.combination.participantActorKeys.join(',') === 'visible:0:丁,visible:3:壬'
+        && view.reading.state === 'transformation-not-stated' && view.reading.span === null && view.reading.resultElement === null,
+        'silence assigned a transformation or a denial');
+    assert(base.visibleStemFunctionRealizationSourceRecords.length === 2, 'R43 directed judgments lost');
+});
+test('combination evidence requires its current unique structure id; display wording cannot supply a result', () => {
+    const model = modelFor(liqiSecond), base = model.strengthSynthesis;
+    const read = (structures) => g.baziNatalStemTransformationReadings.evaluate({ ...model,structures },base);
+    const ref = base.natalStemTransformationReading.combination.structureRef;
+    const pair = model.structures.find((r) => r.id === ref), rest = model.structures.filter((r) => r !== pair);
+    for (const structures of [rest, [...rest,pair,pair], [...rest,{ ...pair,id:'unlinked' }], [...rest,{ ...pair,code:'STEM_CLASH' }],
+        [...model.structures,{ ...pair,code:'STEM_CLASH' }]]) {
+        const result = read(structures);
+        assert(result.status === 'combination-evidence-unresolved' && result.reading === null,
+            'missing, ambiguous or mismatched structure accepted');
+    }
+    assert(read([...rest,{ ...pair,text:'合而不化' }]).reading.resultElement === '金', 'display text overrode the source');
+});
+test('a near chart, changed month or missing operand cannot inherit a cached transformation', () => {
+    assert(transformationFor('乙亥|庚辰|甲戌|甲子') === null, 'same pillars at the combination generalized');
+    const model = modelFor(liqiSecond), base = model.strengthSynthesis, inv = base.contextualForcePartyMembershipInventory;
+    const evaluate = g.baziNatalStemTransformationReadings.evaluate;
+    const noYi = { ...base,contextualForcePartyMembershipInventory:{ ...inv,
+        actorProfiles:inv.actorProfiles.filter((row) => row.actorKey !== 'visible:0:乙') } };
+    const unbound = evaluate(model,noYi);
+    assert(unbound.status === 'actor-evidence-unresolved' && unbound.reading === null, 'operand ignored');
+    const se = model.strengthEvidence, changed = { ...model,strengthEvidence:{ ...se,evidence:{ ...se.evidence,
+        seasonalState:{ ...se.evidence.seasonalState,monthZhi:'戌' } } } };
+    const stale = evaluate(changed,base);
+    assert(stale.status === 'chart-evidence-unresolved' && stale.reading === null, 'stale chart accepted');
+});
+test('the source-named metal result does not become a new actor or a directed daymaster outcome', () => {
+    const base = modelFor(liqiSecond).strengthSynthesis, view = base.natalStemTransformationReading;
+    assert(Object.isFrozen(view.reading) && !Object.hasOwn(view.reading,'actorKey') && !Object.hasOwn(view.combination,'targetActorKey')
+        && base.contextualForcePartyTransformationResultIdentity.resolvedRuntimeSourceEndpointCount === 0
+        && base.visibleStemFunctionRealizationSourceRecords.length === 0, 'transformation reading became executable');
+    assert(base.sourceBranchGeneration.attributedReading.status === 'reported-and-challenged'
+        && base.sourceBranchGeneration.support.reading === 'support-unavailable', 'quoted popular view replaced author attribution');
+});
+
 console.log(`\nQualitative Comparison Evidence tests: ${passed} passed, ${failed} failed.`);
 if (failed) process.exit(1);
 
