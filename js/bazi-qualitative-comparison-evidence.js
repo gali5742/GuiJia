@@ -8,7 +8,8 @@
     const calibration = GuiJia.baziYinShenConditionCalibration;
     const fireRoot = GuiJia.baziNatalFireRootComparison;
     const generation = GuiJia.baziSourceBranchGeneration;
-    if (!profile || !synthesis || !roots || !calibration || !fireRoot || !generation) return;
+    const transformation = GuiJia.baziNatalStemTransformationReadings;
+    if (!profile || !synthesis || !roots || !calibration || !fireRoot || !generation || !transformation) return;
     const extendSynthesis = (model = {}, base = {}) => {
         if (!base || base.state === 'unavailable') return base;
         return Object.freeze({ ...base, qualitativeComparisonEvidence: profile.buildProfile(model, base),
@@ -16,6 +17,7 @@
             yinShenConditionCalibration: calibration.evaluate(model, base),
             natalFireRootComparison: fireRoot.evaluate(model, base),
             sourceBranchGeneration: generation.evaluate(model, base),
+            natalStemTransformationReading: transformation.evaluate(model, base),
             boundaries: Object.freeze([...new Set([...(base.boundaries || []), profile.CONTRACT.boundary])]) });
     };
     synthesis.registerExtension('qualitative-comparison-evidence-v01', extendSynthesis);
