@@ -75,7 +75,7 @@ async function score(){
     stats[panel]=summary(rows.filter(r=>r.panel===panel),arms);
   }
   const reportFile='experiments/liuyao-full-question-contrast-v01/outputs/report.json.gz';
-  assert.equal(execFileSync('git',['hash-object',reportFile],{encoding:'utf8'}).trim(),'356bddced56e072c50dcd6235a1d8824e43afa31'));
+  assert.equal(execFileSync('git',['hash-object',reportFile],{encoding:'utf8'}).trim(),'356bddced56e072c50dcd6235a1d8824e43afa31');
   const archive=JSON.parse(gunzipSync(readFileSync(reportFile)));
   const index=new Map(archive.rows.map(r=>[r.panel+'/'+r.id,r]));
   const differences=[];
