@@ -1,0 +1,632 @@
+[
+  {
+    "id": "out-tr-1",
+    "routes": [
+      "travel_disruption_transport",
+      "travel_disruption_transport"
+    ],
+    "cells": [
+      {
+        "text": "白沙那个夜班船今晚发船会晚吗",
+        "marks": [
+          [
+            9,
+            13
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "白沙的夜航船今天能按时离港么",
+        "marks": [
+          [
+            9,
+            13
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "白沙夜班船这一趟到港会迟么",
+        "marks": [
+          [
+            8,
+            12
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "白沙夜航这班能按船表上的点靠岸吗",
+        "marks": [
+          [
+            13,
+            15
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "青浦那艘夜班船今晚几点开会推迟发船吗",
+        "marks": [
+          [
+            13,
+            17
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "青浦夜航今天还准点开么",
+        "marks": [
+          [
+            7,
+            10
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "青浦夜班船今晚会晚到码头吗",
+        "marks": [
+          [
+            8,
+            12
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "青浦的夜航船这趟能按时抵达么",
+        "marks": [
+          [
+            9,
+            13
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "out-tr-2",
+    "routes": [
+      "litigation_outcome",
+      "litigation_outcome"
+    ],
+    "cells": [
+      {
+        "text": "木行那宗案我的货款请求会获支持吗",
+        "marks": [
+          [
+            7,
+            15
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "木行那案里法院会判对方给付货款么",
+        "marks": [
+          [
+            8,
+            15
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "木行这案对方的反诉会被驳回么",
+        "marks": [
+          [
+            7,
+            13
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "木行那场官司法官会拒绝对面的反诉吗",
+        "marks": [
+          [
+            9,
+            16
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "竹行那案法院会支持我讨货款吗",
+        "marks": [
+          [
+            7,
+            13
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "竹行这宗官司会判令付给我货款么",
+        "marks": [
+          [
+            7,
+            14
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "竹行案里对方的反诉能被法院驳回吗",
+        "marks": [
+          [
+            7,
+            15
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "竹行那场诉讼法庭会否决对家的反诉么",
+        "marks": [
+          [
+            9,
+            16
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "out-tr-3",
+    "routes": [
+      "income_salary",
+      "income_salary"
+    ],
+    "cells": [
+      {
+        "text": "影院这份工我的底薪会涨吗",
+        "marks": [
+          [
+            7,
+            11
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "影院给我的基本工资会上调么",
+        "marks": [
+          [
+            10,
+            12
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "影院这边本月工资能准时到账吗",
+        "marks": [
+          [
+            9,
+            13
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "影院这份工这月会按发薪日打钱么",
+        "marks": [
+          [
+            8,
+            14
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "剧场那份工我的基本薪水会提高吗",
+        "marks": [
+          [
+            7,
+            14
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "剧场能给我加底薪么",
+        "marks": [
+          [
+            5,
+            8
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "剧场的这月薪水能按期入账吗",
+        "marks": [
+          [
+            8,
+            12
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "剧场这边会在约好的日子发工资么",
+        "marks": [
+          [
+            11,
+            14
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "out-tr-4",
+    "routes": [
+      "receive_item",
+      "receive_item"
+    ],
+    "cells": [
+      {
+        "text": "铁匠捎来的零件能赶在周四前送到么",
+        "marks": [
+          [
+            8,
+            15
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "铁匠那包零件周四前能签收吗",
+        "marks": [
+          [
+            10,
+            12
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "铁匠寄的零件这次能一件不少地到齐吗",
+        "marks": [
+          [
+            9,
+            16
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "铁匠那袋寄来的东西数量会齐么",
+        "marks": [
+          [
+            9,
+            13
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "木匠托人送的配件周四前我能收到吗",
+        "marks": [
+          [
+            13,
+            15
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "木匠那包东西能赶上周四交货么",
+        "marks": [
+          [
+            7,
+            13
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "木匠送来的配件数目会全吗",
+        "marks": [
+          [
+            7,
+            11
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "木匠寄我的配件会缺件么",
+        "marks": [
+          [
+            7,
+            10
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "out-tr-5",
+    "routes": [
+      "qualification_exam_outcome",
+      "person_contact_response"
+    ],
+    "cells": [
+      {
+        "text": "小鲁今年的救生证考得过吗",
+        "marks": [
+          [
+            8,
+            11
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "小鲁这次能拿下救生资格么",
+        "marks": [
+          [
+            5,
+            11
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "小鲁今晚会回我的电话吗",
+        "marks": [
+          [
+            5,
+            10
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "我晚上等得到小鲁的回电么",
+        "marks": [
+          [
+            9,
+            11
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "小康这回能考过救生员么",
+        "marks": [
+          [
+            5,
+            10
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "小康能把救生证考下来吗",
+        "marks": [
+          [
+            7,
+            10
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "小康今天晚上会给我回个电话么",
+        "marks": [
+          [
+            9,
+            13
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "小康今晚会打回来吗",
+        "marks": [
+          [
+            5,
+            8
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  },
+  {
+    "id": "out-tr-6",
+    "routes": [
+      "job_application_outcome",
+      "position_advancement"
+    ],
+    "cells": [
+      {
+        "text": "阿唯去报的调音岗有戏录用吗",
+        "marks": [
+          [
+            8,
+            12
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "阿唯能拿到调音岗的聘书么",
+        "marks": [
+          [
+            3,
+            11
+          ]
+        ],
+        "object": 0,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "阿唯今年在原单位有望升职吗",
+        "marks": [
+          [
+            8,
+            12
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "原单位今年能提拔阿唯么",
+        "marks": [
+          [
+            6,
+            8
+          ]
+        ],
+        "object": 0,
+        "goal": 1,
+        "form": 1
+      },
+      {
+        "text": "阿闻这次应聘调音岗能被选中吗",
+        "marks": [
+          [
+            10,
+            13
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 0
+      },
+      {
+        "text": "阿闻能等到调音岗的录用函么",
+        "marks": [
+          [
+            9,
+            12
+          ]
+        ],
+        "object": 1,
+        "goal": 0,
+        "form": 1
+      },
+      {
+        "text": "今年阿闻留在原单位能升上去吗",
+        "marks": [
+          [
+            10,
+            13
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 0
+      },
+      {
+        "text": "阿闻今年能获原单位晋升么",
+        "marks": [
+          [
+            9,
+            11
+          ]
+        ],
+        "object": 1,
+        "goal": 1,
+        "form": 1
+      }
+    ]
+  }
+]
