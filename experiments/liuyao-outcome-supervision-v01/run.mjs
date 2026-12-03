@@ -74,13 +74,22 @@ async function score(){
     }
     stats[panel]=summary(rows.filter(r=>r.panel===panel),arms);
   }
-  const last=JSON.parse(readFileSync('experiments/liuyao-full-question-contrast-v01/outputs/metrics.json')).stats;
-  for(const [k,s] of Object.entries(stats))if(k!=='fresh'){
-    for(const key of ['miss','falseStop','multiSelected','correct','afterStop']){
-      assert.equal(s.prior[key],last[k==='grid'?'fresh':k].aux[key]);
-      assert.equal(s.retained[key],last[k==='grid'?'fresh':k].retained[key]);
+  const reportFile='experiments/liuyao-full-question-contrast-v01/outputs/report.json.gz';
+  assert.equal(execFileSync('git',['hash-object',reportFile],{encoding:'utf8'}).trim(),'356bddced56e072c50dcd6235a1d8824e43afa31'));
+  const archive=JSON.parse(gunzipSync(readFileSync(reportFile)));
+  const index=new Map(archive.rows.map(r=>[r.panel+'/'+r.id,r]));
+  const differences=[];
+  for(const row of rows.filter(r=>r.panel!=='fresh')){
+    const p=row.panel==='grid'?'fresh':row.panel;
+    const ref=index.get(p+'/'+row.id);
+    assert.equal(ref.text,row.text);assert.equal(ref.multi,row.multi);assert.equal(ref.route,row.route);
+    for(const [now,then] of [['retained','retained'],['prior','aux']]){
+      const x=row.states[now],y=ref.states[then];
+      if(x.stop!==y.stop||x.route!==y.route)differences.push({panel:row.panel,id:row.id,arm:now,current:[x.stop,x.route],archive:[y.stop,y.route]});
     }
   }
+  assert.equal(index.size,rows.filter(r=>r.panel!=='fresh').length);
+  console.log('REPLAY '+JSON.stringify(differences));
   const fresh=rows.filter(r=>r.panel==='fresh'),diagnostic={};
   for(const k of ['same','ref','outcome','ellipsisSame','ellipsisOutcome','background','excluded']){
     const sub=fresh.filter(r=>r.variant===k),expected={ellipsisSame:'same',ellipsisOutcome:'outcome',background:'context',excluded:'context'}[k]??k;
@@ -95,8 +104,8 @@ async function score(){
     bits.forEach((v,i)=>{if(v&&p[i])phrase.tp++;else if(v)phrase.fn++;else if(p[i])phrase.fp++;});
   }
   const clear=(s,b)=>s.selected.miss<=s[b].miss&&s.selected.falseStop<=s[b].falseStop&&s.selected.multiSelected<=s[b].multiSelected&&s.selected.correct>=s[b].correct;
-  const retain=Object.values(stats).every(s=>clear(s,'retained')&&clear(s,'prior'))&&diagnostic.outcome.exact.selected>diagnostic.outcome.exact.prior&&diagnostic.ellipsisOutcome.exact.selected>=diagnostic.ellipsisOutcome.exact.prior;
-  const metrics={source:model.source,digest:hash(bytes),stats,diagnostic,phrase,retain};
+  const retain=differences.length===0&&Object.values(stats).every(s=>clear(s,'retained')&&clear(s,'prior'))&&diagnostic.outcome.exact.selected>diagnostic.outcome.exact.prior&&diagnostic.ellipsisOutcome.exact.selected>=diagnostic.ellipsisOutcome.exact.prior;
+  const metrics={source:model.source,digest:hash(bytes),stats,diagnostic,phrase,differences,retain};
   writeFileSync('result-report.json',JSON.stringify({...metrics,rows},null,2)+'\n');
   console.log('METRICS '+JSON.stringify(metrics));
   for(const k of ['same','outcome','ellipsisOutcome','background']){
