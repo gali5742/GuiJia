@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ask-tr-1",
+    "routes": [
+      "travel_execution",
+      "travel_disruption_transport"
+    ],
+    "leads": [
+      "周五我去看海的行程能成吗",
+      "周五去看海那班大巴会取消吗"
+    ],
+    "requests": [
+      "这趟我动得了身不",
+      "那天还发不发车"
+    ],
+    "fact": "客运站昨天就把时刻表贴出来了",
+    "exclude": "回来的时间我自己安排就行",
+    "indirect": "还有个发不发车的事也请看一眼",
+    "reported": "发不发车的事站里已经回我了"
+  },
+  {
+    "id": "ask-tr-2",
+    "routes": [
+      "qualification_exam_outcome",
+      "exam_rank_result"
+    ],
+    "leads": [
+      "阿晨的手语考核能过关么",
+      "阿晨这场手语考核能入前三吗"
+    ],
+    "requests": [
+      "合格证拿得下不",
+      "头三名里有没有份"
+    ],
+    "fact": "上一场的成绩单早就领过了",
+    "exclude": "报名那笔费用不在这次要问的里面",
+    "indirect": "我惦记的还有名次能不能到前三",
+    "reported": "她说老师也提过能不能到前三"
+  },
+  {
+    "id": "ask-tr-3",
+    "routes": [
+      "income_salary",
+      "income_bonus"
+    ],
+    "leads": [
+      "造纸厂明年会给我加底薪吗",
+      "造纸厂这回会发全勤奖金吗"
+    ],
+    "requests": [
+      "固定的那部分能涨点么",
+      "出满勤那份钱拿得到不"
+    ],
+    "fact": "人事问过我奖金往哪个账户打",
+    "exclude": "钱哪天到账不用替我看",
+    "indirect": "另一个想弄清的是全勤奖会不会发",
+    "reported": "全勤奖会不会发那张通知我早就见过"
+  },
+  {
+    "id": "ask-tr-4",
+    "routes": [
+      "lost_property_recovery",
+      "item_purchase"
+    ],
+    "leads": [
+      "我掉在茶楼的木梳还有望找回吗",
+      "我想另买同款木梳还能买着么"
+    ],
+    "requests": [
+      "丢的那把有着落吗",
+      "再花钱配一把有戏没"
+    ],
+    "fact": "柜台已经问过我是哪天来喝茶的",
+    "exclude": "找它要花多少钱先放一放",
+    "indirect": "另外劳烦看看同款还有没有得卖",
+    "reported": "同款还有没有得卖是掌柜当时问伙计的话"
+  },
+  {
+    "id": "ask-tr-5",
+    "routes": [
+      "job_application_outcome",
+      "income_salary"
+    ],
+    "leads": [
+      "小艾投的博物馆讲解岗能应聘上吗",
+      "小艾在现在的书店会涨工资吗"
+    ],
+    "requests": [
+      "那份新工作会要她么",
+      "手头这份薪水能往上调调不"
+    ],
+    "fact": "书店之前通知过她今年照常排班",
+    "exclude": "新工作的薪资我不打算占",
+    "indirect": "我还挂心她原单位给不给加薪",
+    "reported": "她原单位给不给加薪她已经打听明白"
+  },
+  {
+    "id": "ask-tr-6",
+    "routes": [
+      "debt_collection",
+      "partnership"
+    ],
+    "leads": [
+      "颜家欠我的浇地钱收得回来么",
+      "我同颜家一起经营水泵站能成吗"
+    ],
+    "requests": [
+      "垫了的钱还要得回不",
+      "两家能搭伙干起来吗"
+    ],
+    "fact": "去年搭不搭伙我们已经谈过一次",
+    "exclude": "明年赚多少这一项先按下",
+    "indirect": "还想听听我们两个合开水泵站的希望",
+    "reported": "我们两个合开水泵站的事邻居已经听说了"
+  },
+  {
+    "id": "ask-tr-7",
+    "routes": [
+      "receive_item",
+      "inventory_sale"
+    ],
+    "leads": [
+      "顾师傅寄的新茶样品月底能收到吗",
+      "顾师傅寄来的茶样月底能否卖光"
+    ],
+    "requests": [
+      "到月底我手上拿得到么",
+      "月底前能都卖掉不"
+    ],
+    "fact": "邮局刚和我核实过收件人是谁",
+    "exclude": "运费怎么算这回就不算了",
+    "indirect": "货能不能都卖掉也想请你看看",
+    "reported": "货能不能都卖掉昨天会上谈过了"
+  },
+  {
+    "id": "ask-tr-8",
+    "routes": [
+      "position_advancement",
+      "person_contact_response"
+    ],
+    "leads": [
+      "冯师兄这回能升主任吗",
+      "冯师兄会回复我的邀请吗"
+    ],
+    "requests": [
+      "往上提一级有指望不",
+      "我发的邀请能等来回音吗"
+    ],
+    "fact": "他上月还问过我愿不愿意换组",
+    "exclude": "他的奖金用不着看",
+    "indirect": "能不能等到他的答复也麻烦看下",
+    "reported": "能不能等到他的答复是我妈昨天问我的"
+  },
+  {
+    "id": "ask-tr-9",
+    "routes": [
+      "litigation_outcome",
+      "debt_collection"
+    ],
+    "leads": [
+      "粮仓押金案我能告赢吗",
+      "粮仓拖着的押金我实际拿得回来么"
+    ],
+    "requests": [
+      "法庭上我有胜算吗",
+      "到头来钱能回我兜里不"
+    ],
+    "fact": "开庭的具体日子法院已经通知我了",
+    "exclude": "律师费多少我另问律师",
+    "indirect": "另外也想了解押金实际上能否收齐",
+    "reported": "押金实际上能否收齐我看过律师的意见了"
+  },
+  {
+    "id": "ask-tr-10",
+    "routes": [
+      "investment_profit",
+      "investment_liquidation"
+    ],
+    "leads": [
+      "我投的柳林苗圃今年能赚钱吗",
+      "我手上柳林苗圃的股权能转出去吗"
+    ],
+    "requests": [
+      "最后算下来有赚头不",
+      "想脱手能有人买吗"
+    ],
+    "fact": "买进的价钱我记得很清楚",
+    "exclude": "当初值不值得买不用回头看",
+    "indirect": "转让的事我也想占一下",
+    "reported": "转让的事财务已经来问过一遍"
+  },
+  {
+    "id": "ask-tr-11",
+    "routes": [
+      "travel_disruption_transport",
+      "travel_disruption_transport"
+    ],
+    "leads": [
+      "明早盐港的海船开航会误点吗",
+      "明早盐港的海船进终点港会误点吗"
+    ],
+    "requests": [
+      "离开码头能踩点不",
+      "靠到对岸时赶得上原定时间么"
+    ],
+    "fact": "昨天问开的时间是替家里老人查表",
+    "exclude": "晚了能不能退票这项先略掉",
+    "indirect": "还有靠岸时间会不会拖也帮我瞧瞧",
+    "reported": "靠岸时间会不会拖是昨晚广播聊的事"
+  },
+  {
+    "id": "ask-tr-12",
+    "routes": [
+      "income_salary",
+      "income_salary"
+    ],
+    "leads": [
+      "饼铺这个月的工资能照日子发吗",
+      "饼铺下季会调高我的基本工资吗"
+    ],
+    "requests": [
+      "卡里的钱会准点进来么",
+      "每月固定拿的能不能再多点"
+    ],
+    "fact": "会计刚发过上月的发薪记录",
+    "exclude": "节礼和红包先不谈",
+    "indirect": "我也想弄清底薪会不会往上调",
+    "reported": "底薪会不会往上调早会时师傅问过人事"
+  },
+  {
+    "id": "ask-tr-13",
+    "routes": [
+      "business_operation",
+      "borrow_money"
+    ],
+    "leads": [
+      "我新开的裱画铺撑得住这个淡季吗",
+      "我能借钱给裱画铺周转吗"
+    ],
+    "requests": [
+      "这家店能熬过去不",
+      "应急这笔借得到么"
+    ],
+    "fact": "去年我已经问遍附近几家银行",
+    "exclude": "该跟谁借就不用算了",
+    "indirect": "还想请你看看应急的钱借不借得到",
+    "reported": "应急的钱借不借得到亲戚上周已经问过我"
+  },
+  {
+    "id": "ask-tr-14",
+    "routes": [
+      "exam_rank_result",
+      "qualification_exam_outcome"
+    ],
+    "leads": [
+      "小隋的健身教练考试能排前十吗",
+      "小隋这回能通过健身教练考试吗"
+    ],
+    "requests": [
+      "名次挤得进前十不",
+      "证能考下来吗"
+    ],
+    "fact": "他早就知道补考在哪天",
+    "exclude": "以后教多少学员不算在内",
+    "indirect": "能不能拿到证我也想听个判断",
+    "reported": "能不能拿到证他昨天跟同学聊过"
+  },
+  {
+    "id": "ask-tr-15",
+    "routes": [
+      "person_contact_response",
+      "commercial_transaction"
+    ],
+    "leads": [
+      "塘边粮店会回我的报价邮件吗",
+      "我跟塘边粮店能签下送米合同吗"
+    ],
+    "requests": [
+      "信发过去会有个答复不",
+      "供货的约签得成吗"
+    ],
+    "fact": "老板昨晚问过我有没有改过报价",
+    "exclude": "后续能续几年先不用管",
+    "indirect": "还惦记那份合同签不签得下来",
+    "reported": "那份合同签不签得下来同事在会上提过"
+  },
+  {
+    "id": "ask-tr-16",
+    "routes": [
+      "receive_item",
+      "receive_item"
+    ],
+    "leads": [
+      "蜂箱配件能赶在周日前送到吗",
+      "蜂箱配件寄来时会一件不少吗"
+    ],
+    "requests": [
+      "这个周末前我能签收不",
+      "拆箱时数目会齐全吗"
+    ],
+    "fact": "客服先前问过少哪种配件",
+    "exclude": "拆包以后怎么装我有图纸",
+    "indirect": "箱子里东西齐不齐也请看一下",
+    "reported": "箱子里东西齐不齐是发货单上的老问题"
+  },
+  {
+    "id": "ask-tr-17",
+    "routes": [
+      "marriage_match",
+      "person_contact_response"
+    ],
+    "leads": [
+      "我与邻居介绍的园丁有结婚的缘分么",
+      "邻居介绍的园丁今晚会回我电话吗"
+    ],
+    "requests": [
+      "这门亲事有戏没",
+      "今晚上还会打回来不"
+    ],
+    "fact": "我妈昨天问我俩是不是见过了",
+    "exclude": "谈婚礼在哪办还太早",
+    "indirect": "今晚会不会回电也想请你看一眼",
+    "reported": "今晚会不会回电是我姐姐刚才问的"
+  },
+  {
+    "id": "ask-tr-18",
+    "routes": [
+      "inventory_purchase",
+      "inventory_sale"
+    ],
+    "leads": [
+      "布店本周适合再进夏布么",
+      "库里的夏布这周能卖清吗"
+    ],
+    "requests": [
+      "现在要不要多补点货",
+      "原来压着的能都出掉么"
+    ],
+    "fact": "库存多少我早上亲自点过了",
+    "exclude": "进价会不会降这回不用考虑",
+    "indirect": "还希望知道囤着的货出不出得去",
+    "reported": "囤着的货出不出得去我早上问过店员了"
+  },
+  {
+    "id": "ask-tr-19",
+    "routes": [
+      "travel_execution",
+      "job_application_outcome"
+    ],
+    "leads": [
+      "我下周去外地参加戏班选角能去成吗",
+      "我下周参加戏班选角能被录取吗"
+    ],
+    "requests": [
+      "人能顺利出门不",
+      "这个角色能拿下吗"
+    ],
+    "fact": "他们问我有没有登过台我已经回了",
+    "exclude": "住宿谁付先不问",
+    "indirect": "另外能不能选上也劳烦看一眼",
+    "reported": "能不能选上是面试前朋友问我的话"
+  },
+  {
+    "id": "ask-tr-20",
+    "routes": [
+      "item_purchase",
+      "receive_item"
+    ],
+    "leads": [
+      "书市上那本初印本我还能买着吗",
+      "朋友另寄的那本初印本能到手吗"
+    ],
+    "requests": [
+      "在集上还淘得到不",
+      "寄来的收得到么"
+    ],
+    "fact": "寄挂号还是平邮我朋友已经告诉我了",
+    "exclude": "书以后值多少就不问了",
+    "indirect": "再看看寄出的那本收不收得到",
+    "reported": "寄出的那本收不收得到我昨晚问过邮局"
+  }
+]
