@@ -1,0 +1,862 @@
+{
+  "source": "44e21ceed9b4bcc6c29995682d43b0a6a24e0859",
+  "digest": "3ef0fa1c640e5ce9fda69a2fbc6b796f75d6f9a054ec521feffeade3542277a8",
+  "stats": {
+    "fresh": {
+      "single": 144,
+      "multi": 48,
+      "known": 144,
+      "retained": {
+        "miss": 13,
+        "falseStop": 88,
+        "correct": 36,
+        "multiSelected": 9,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 32,
+        "falseStop": 40,
+        "correct": 50,
+        "multiSelected": 14,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 21,
+        "falseStop": 25,
+        "correct": 52,
+        "multiSelected": 10,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 19,
+        "falseStop": 32,
+        "correct": 51,
+        "multiSelected": 9,
+        "afterStop": 0
+      }
+    },
+    "last": {
+      "single": 56,
+      "multi": 72,
+      "known": 56,
+      "retained": {
+        "miss": 25,
+        "falseStop": 27,
+        "correct": 21,
+        "multiSelected": 17,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 26,
+        "falseStop": 13,
+        "correct": 31,
+        "multiSelected": 20,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 42,
+        "falseStop": 11,
+        "correct": 33,
+        "multiSelected": 31,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 41,
+        "falseStop": 12,
+        "correct": 32,
+        "multiSelected": 29,
+        "afterStop": 0
+      }
+    },
+    "grid": {
+      "single": 40,
+      "multi": 80,
+      "known": 40,
+      "retained": {
+        "miss": 28,
+        "falseStop": 23,
+        "correct": 15,
+        "multiSelected": 16,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 17,
+        "falseStop": 23,
+        "correct": 12,
+        "multiSelected": 10,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 44,
+        "falseStop": 14,
+        "correct": 21,
+        "multiSelected": 25,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 39,
+        "falseStop": 16,
+        "correct": 19,
+        "multiSelected": 22,
+        "afterStop": 0
+      }
+    },
+    "roles": {
+      "single": 36,
+      "multi": 60,
+      "known": 36,
+      "retained": {
+        "miss": 8,
+        "falseStop": 29,
+        "correct": 5,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 14,
+        "falseStop": 21,
+        "correct": 10,
+        "multiSelected": 9,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 26,
+        "falseStop": 15,
+        "correct": 15,
+        "multiSelected": 19,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 24,
+        "falseStop": 17,
+        "correct": 13,
+        "multiSelected": 17,
+        "afterStop": 0
+      }
+    },
+    "aliases": {
+      "single": 24,
+      "multi": 60,
+      "known": 24,
+      "retained": {
+        "miss": 13,
+        "falseStop": 18,
+        "correct": 5,
+        "multiSelected": 11,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 22,
+        "falseStop": 14,
+        "correct": 7,
+        "multiSelected": 16,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 27,
+        "falseStop": 12,
+        "correct": 8,
+        "multiSelected": 19,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 27,
+        "falseStop": 11,
+        "correct": 8,
+        "multiSelected": 19,
+        "afterStop": 0
+      }
+    },
+    "anchor": {
+      "single": 36,
+      "multi": 24,
+      "known": 36,
+      "retained": {
+        "miss": 4,
+        "falseStop": 22,
+        "correct": 11,
+        "multiSelected": 4,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 6,
+        "falseStop": 14,
+        "correct": 16,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 6,
+        "falseStop": 8,
+        "correct": 20,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 8,
+        "falseStop": 8,
+        "correct": 20,
+        "multiSelected": 6,
+        "afterStop": 0
+      }
+    },
+    "previous": {
+      "single": 36,
+      "multi": 24,
+      "known": 36,
+      "retained": {
+        "miss": 8,
+        "falseStop": 16,
+        "correct": 14,
+        "multiSelected": 5,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 4,
+        "falseStop": 9,
+        "correct": 18,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 4,
+        "falseStop": 5,
+        "correct": 19,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 4,
+        "falseStop": 5,
+        "correct": 20,
+        "multiSelected": 2,
+        "afterStop": 0
+      }
+    },
+    "crossed": {
+      "single": 24,
+      "multi": 24,
+      "known": 24,
+      "retained": {
+        "miss": 7,
+        "falseStop": 13,
+        "correct": 10,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 11,
+        "falseStop": 12,
+        "correct": 11,
+        "multiSelected": 10,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 11,
+        "falseStop": 9,
+        "correct": 13,
+        "multiSelected": 9,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 10,
+        "falseStop": 10,
+        "correct": 13,
+        "multiSelected": 8,
+        "afterStop": 0
+      }
+    },
+    "factor": {
+      "single": 24,
+      "multi": 24,
+      "known": 24,
+      "retained": {
+        "miss": 12,
+        "falseStop": 6,
+        "correct": 10,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 14,
+        "falseStop": 7,
+        "correct": 9,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 13,
+        "falseStop": 7,
+        "correct": 9,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 12,
+        "falseStop": 7,
+        "correct": 9,
+        "multiSelected": 7,
+        "afterStop": 0
+      }
+    },
+    "goals": {
+      "single": 21,
+      "multi": 21,
+      "known": 21,
+      "retained": {
+        "miss": 4,
+        "falseStop": 11,
+        "correct": 6,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 6,
+        "falseStop": 7,
+        "correct": 6,
+        "multiSelected": 4,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 3,
+        "falseStop": 5,
+        "correct": 6,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 4,
+        "falseStop": 7,
+        "correct": 5,
+        "multiSelected": 2,
+        "afterStop": 0
+      }
+    },
+    "related": {
+      "single": 25,
+      "multi": 23,
+      "known": 22,
+      "retained": {
+        "miss": 10,
+        "falseStop": 6,
+        "correct": 9,
+        "multiSelected": 5,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 15,
+        "falseStop": 7,
+        "correct": 10,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 12,
+        "falseStop": 4,
+        "correct": 11,
+        "multiSelected": 4,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 11,
+        "falseStop": 7,
+        "correct": 9,
+        "multiSelected": 3,
+        "afterStop": 0
+      }
+    },
+    "focus": {
+      "single": 62,
+      "multi": 8,
+      "known": 56,
+      "retained": {
+        "miss": 2,
+        "falseStop": 2,
+        "correct": 47,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 5,
+        "falseStop": 3,
+        "correct": 48,
+        "multiSelected": 5,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 3,
+        "falseStop": 1,
+        "correct": 48,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 3,
+        "falseStop": 1,
+        "correct": 48,
+        "multiSelected": 3,
+        "afterStop": 0
+      }
+    }
+  },
+  "diagnostic": {
+    "directSame": {
+      "n": 32,
+      "single": 32,
+      "multi": 0,
+      "known": 32,
+      "retained": {
+        "miss": 0,
+        "falseStop": 22,
+        "correct": 9,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 0,
+        "falseStop": 10,
+        "correct": 16,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 0,
+        "falseStop": 19,
+        "correct": 8,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 0,
+        "falseStop": 22,
+        "correct": 7,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "exact": {
+        "previous": 1,
+        "local": 1,
+        "paired": 1,
+        "oracle": 1
+      },
+      "tailRole": {
+        "local": 23,
+        "paired": 23
+      }
+    },
+    "directOutcome": {
+      "n": 32,
+      "single": 0,
+      "multi": 32,
+      "known": 0,
+      "retained": {
+        "miss": 9,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 20,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 10,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 12,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 7,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 10,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 6,
+        "afterStop": 0
+      },
+      "exact": {
+        "previous": 12,
+        "local": 20,
+        "paired": 22,
+        "oracle": 32
+      },
+      "tailRole": {
+        "local": 23,
+        "paired": 25
+      }
+    },
+    "fact": {
+      "n": 32,
+      "single": 32,
+      "multi": 0,
+      "known": 32,
+      "retained": {
+        "miss": 0,
+        "falseStop": 13,
+        "correct": 11,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 0,
+        "falseStop": 7,
+        "correct": 11,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 14,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 14,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "exact": {
+        "previous": 25,
+        "local": 32,
+        "paired": 32,
+        "oracle": 32
+      },
+      "tailRole": {
+        "local": 32,
+        "paired": 31
+      }
+    },
+    "excluded": {
+      "n": 32,
+      "single": 32,
+      "multi": 0,
+      "known": 32,
+      "retained": {
+        "miss": 0,
+        "falseStop": 20,
+        "correct": 6,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 0,
+        "falseStop": 6,
+        "correct": 13,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 13,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 0,
+        "falseStop": 2,
+        "correct": 13,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "exact": {
+        "previous": 26,
+        "local": 32,
+        "paired": 30,
+        "oracle": 32
+      },
+      "tailRole": {
+        "local": 24,
+        "paired": 26
+      }
+    },
+    "indirectOutcome": {
+      "n": 16,
+      "single": 0,
+      "multi": 16,
+      "known": 0,
+      "retained": {
+        "miss": 4,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 12,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 4,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 9,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 9,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "exact": {
+        "previous": 4,
+        "local": 7,
+        "paired": 7,
+        "oracle": 16
+      },
+      "tailRole": {
+        "local": 9,
+        "paired": 9
+      }
+    },
+    "reported": {
+      "n": 32,
+      "single": 32,
+      "multi": 0,
+      "known": 32,
+      "retained": {
+        "miss": 0,
+        "falseStop": 22,
+        "correct": 6,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 0,
+        "falseStop": 10,
+        "correct": 8,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 0,
+        "falseStop": 1,
+        "correct": 13,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 0,
+        "falseStop": 1,
+        "correct": 13,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "exact": {
+        "previous": 20,
+        "local": 31,
+        "paired": 31,
+        "oracle": 32
+      },
+      "tailRole": {
+        "local": 30,
+        "paired": 29
+      }
+    },
+    "indirectSame": {
+      "n": 16,
+      "single": 16,
+      "multi": 0,
+      "known": 16,
+      "retained": {
+        "miss": 0,
+        "falseStop": 11,
+        "correct": 4,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 0,
+        "falseStop": 7,
+        "correct": 2,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 0,
+        "falseStop": 5,
+        "correct": 4,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 0,
+        "falseStop": 7,
+        "correct": 4,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "exact": {
+        "previous": 1,
+        "local": 1,
+        "paired": 1,
+        "oracle": 1
+      },
+      "tailRole": {
+        "local": 9,
+        "paired": 9
+      }
+    }
+  },
+  "lastTail": {
+    "ellipsisOutcome": {
+      "single": 0,
+      "multi": 8,
+      "known": 0,
+      "retained": {
+        "miss": 4,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 6,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 3,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 5,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 2,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 3,
+        "falseStop": 0,
+        "correct": 0,
+        "multiSelected": 1,
+        "afterStop": 0
+      }
+    },
+    "ellipsisSame": {
+      "single": 8,
+      "multi": 0,
+      "known": 8,
+      "retained": {
+        "miss": 0,
+        "falseStop": 3,
+        "correct": 4,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 5,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 0,
+        "falseStop": 2,
+        "correct": 4,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 0,
+        "falseStop": 2,
+        "correct": 4,
+        "multiSelected": 0,
+        "afterStop": 0
+      }
+    },
+    "background": {
+      "single": 8,
+      "multi": 0,
+      "known": 8,
+      "retained": {
+        "miss": 0,
+        "falseStop": 1,
+        "correct": 5,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 5,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 5,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 5,
+        "multiSelected": 0,
+        "afterStop": 0
+      }
+    },
+    "excluded": {
+      "single": 8,
+      "multi": 0,
+      "known": 8,
+      "retained": {
+        "miss": 0,
+        "falseStop": 2,
+        "correct": 3,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "previous": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 4,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "local": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 4,
+        "multiSelected": 0,
+        "afterStop": 0
+      },
+      "paired": {
+        "miss": 0,
+        "falseStop": 0,
+        "correct": 4,
+        "multiSelected": 0,
+        "afterStop": 0
+      }
+    }
+  },
+  "diffs": [
+    {
+      "panel": "related",
+      "id": "E3-3",
+      "arm": "retained",
+      "now": [
+        false,
+        "litigation_outcome"
+      ],
+      "was": [
+        true,
+        null
+      ]
+    }
+  ],
+  "retain": false
+}
