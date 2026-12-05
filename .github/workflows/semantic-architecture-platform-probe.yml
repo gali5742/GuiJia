@@ -1,0 +1,56 @@
+name: Architecture attribution and E3-3 Arm replay
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-architecture-comparison-v01/diagnostics/inspect.mjs', '.github/workflows/semantic-architecture-platform-probe.yml']
+permissions:
+  contents: read
+jobs:
+  arm:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 18
+    env:
+      LANE: arm64
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Install pinned encoder
+        run: |
+          npm install --prefix "$RUNNER_TEMP/runtime" --no-save --package-lock=false --no-audit --no-fund @huggingface/transformers@4.2.0
+          echo "GUIJIA_TRANSFORMERS_PACKAGE_DIR=$RUNNER_TEMP/runtime/node_modules/@huggingface/transformers" >> "$GITHUB_ENV"
+          echo "GUIJIA_ENCODER_CACHE_DIR=$RUNNER_TEMP/encoder" >> "$GITHUB_ENV"
+      - run: node --require ./scripts/liuyao-semantic-v013-candidate-v07-evaluation-read-guard.cjs experiments/liuyao-architecture-comparison-v01/probe.mjs cold
+      - run: node --require ./scripts/liuyao-semantic-v013-candidate-v07-evaluation-read-guard.cjs experiments/liuyao-architecture-comparison-v01/probe.mjs primed
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arm-replay
+          path: probe-results
+  diagnostic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: mkdir -p probe-results && node experiments/liuyao-architecture-comparison-v01/diagnostics/inspect.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagnostic
+          path: probe-results
+  archive:
+    if: ${{ always() && needs.diagnostic.result == 'success' }}
+    needs: [arm, diagnostic]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          path: ${{ runner.temp }}/extra
+      - run: |
+          cp "$RUNNER_TEMP/extra/"*/*.json experiments/liuyao-architecture-comparison-v01/outputs/
+          git add -- experiments/liuyao-architecture-comparison-v01/outputs
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Archive causal diagnostics and available platform replays"
+          git push origin HEAD:refs/heads/liuyao-semantic-v013-core
