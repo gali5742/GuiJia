@@ -1,0 +1,89 @@
+{
+  "n": 40,
+  "conditionalCorrect": 24,
+  "suppressed": 0,
+  "shiftedToContext": 4,
+  "examples": [],
+  "interval": [
+    {
+      "a": "reason",
+      "b": "base",
+      "miss": [
+        -0.175,
+        0.075
+      ],
+      "release": [
+        0.08333333333333333,
+        0.35
+      ]
+    },
+    {
+      "a": "sumMatched",
+      "b": "reason",
+      "miss": [
+        0,
+        0.075
+      ],
+      "release": [
+        -0.08333333333333333,
+        0
+      ]
+    },
+    {
+      "a": "rawHeadMatched",
+      "b": "reason",
+      "miss": [
+        0.125,
+        0.325
+      ],
+      "release": [
+        0,
+        0.1
+      ]
+    },
+    {
+      "a": "mlpMatched",
+      "b": "identityMatched",
+      "miss": [
+        0,
+        0
+      ],
+      "release": [
+        0,
+        0
+      ]
+    },
+    {
+      "a": "tokensMatched",
+      "b": "mlpMatched",
+      "miss": [
+        0,
+        0.075
+      ],
+      "release": [
+        -0.03333333333333333,
+        0.06666666666666667
+      ]
+    },
+    {
+      "a": "auxMatched",
+      "b": "tokensMatched",
+      "miss": [
+        -0.075,
+        0
+      ],
+      "release": [
+        -0.08333333333333333,
+        0
+      ]
+    }
+  ],
+  "simplePairs": {
+    "reason/base": 25,
+    "sumMatched/reason": 3,
+    "rawHeadMatched/reason": 12,
+    "mlpMatched/identityMatched": 0,
+    "tokensMatched/mlpMatched": 6,
+    "auxMatched/tokensMatched": 3
+  }
+}
