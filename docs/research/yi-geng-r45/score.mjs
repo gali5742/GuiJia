@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { decisionCounts, ratio } from '../decision-metrics.mjs';
 
 function table(name, columns) {
     const [header, ...lines] = readFileSync(new URL(name, import.meta.url), 'utf8').trimEnd().split(/\r?\n/);
@@ -73,7 +74,7 @@ const outcomes = new Set(['化金','不化']);
 assert.equal(independent.length, 41);
 
 function score(method, sensitivity) {
-    let D = 0, L = 0, d = 0, c = 0;
+    const observations = [];
     const counts = {};
     for (const row of independent) {
         const stems = row.四柱.split('|').map(p => p[0]);
@@ -82,15 +83,11 @@ function score(method, sensitivity) {
         let label = labels.get(row.四柱).原文判读;
         if (sensitivity && label === '版本待核') label = '不化';
         const known = outcomes.has(label), decided = outcomes.has(guess);
-        D += Number(decided);
-        L += Number(known);
-        d += Number(known && decided);
-        c += Number(known && guess === label);
+        observations.push({ prediction: decided ? guess : null, verdict: known ? label : null });
         const cell = [known ? label : '无法核验',guess].join(' / ');
         counts[cell] = (counts[cell] || 0) + 1;
     }
-    const N = independent.length;
-    const ratio = (a,b) => b ? `${a}/${b} (${(100*a/b).toFixed(1)}%)` : '不适用';
+    const { N,D,L,d,c } = decisionCounts(observations);
     return { N,D,L,d,c,正确:c,错误:d-c,可核验待定:L-d,全体覆盖率:ratio(D,N),可核验覆盖率:ratio(d,L),
         明确判断正确率:ratio(c,d),有效命中率:ratio(c,L),交叉表:counts };
 }
