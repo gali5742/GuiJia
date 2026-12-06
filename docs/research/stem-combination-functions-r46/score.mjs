@@ -81,7 +81,7 @@ function score(rows,method) {
         const guess = method(r);
         return { prediction: guess === '待定' ? null : guess, verdict: r.原功能判读 === '未断' ? null : r.原功能判读 };
     }));
-    return { 命盘:new Set(rows.map(r=>r.四柱)).size,有可核路径的命盘:new Set(labeled.map(r=>r.四柱)).size,
+    return { N,D,L,d,c,命盘:new Set(rows.map(r=>r.四柱)).size,有可核路径的命盘:new Set(labeled.map(r=>r.四柱)).size,
         全体覆盖:ratio(D,N),可核覆盖:ratio(d,L),
         明确判断正确率:ratio(c,d),有效命中:ratio(c,L),
         错误:d-c,可核待定:L-d,
@@ -92,7 +92,13 @@ function score(rows,method) {
 const all = holdout.map(row => ({...row,...entries.get(keyOf(row))}));
 const strict = all.filter(r=>r.复核分组==='独立');
 const broad = strict.map(r=>r.四柱==='甲辰|己巳|戊辰|乙卯' ? {...r,原功能判读:'未行',归因于合:'明言因合'} : r);
-for(const [title,rows,method] of [
-    ['严格独立 H2',strict,r=>r.预测],['一律猜已行',strict,()=> '已行'],['一律猜未行',strict,()=> '未行'],
-    ['含补记既见 H2',all,r=>r.预测],['合杀留官宽读 H2',broad,r=>r.预测]
-]) console.log(title,score(rows,method));
+for(const [title,rows,method,expected] of [
+    ['严格独立 H2',strict,r=>r.预测,[35,23,3,2,2]],['一律猜已行',strict,()=> '已行',[35,35,3,3,2]],
+    ['一律猜未行',strict,()=> '未行',[35,35,3,3,1]],['含补记既见 H2',all,r=>r.预测,[36,23,4,2,2]],
+    ['合杀留官宽读 H2',broad,r=>r.预测,[35,23,4,3,3]]
+]) {
+    const result = score(rows,method);
+    const {N,D,L,d,c} = result;
+    assert.deepEqual([N,D,L,d,c],expected,title);
+    console.log(title,result);
+}

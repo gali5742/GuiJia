@@ -91,6 +91,12 @@ function score(method, sensitivity) {
     return { N,D,L,d,c,正确:c,错误:d-c,可核验待定:L-d,全体覆盖率:ratio(D,N),可核验覆盖率:ratio(d,L),
         明确判断正确率:ratio(c,d),有效命中率:ratio(c,L),交叉表:counts };
 }
-for (const sensitivity of [false,true]) {
-    for (const method of ['H1','唯一即猜化']) console.log(sensitivity ? '异文敏感性' : '主分析',method,score(method,sensitivity));
+for (const [sensitivity,method,expected] of [
+    [false,'H1',[41,9,4,2,2]], [false,'唯一即猜化',[41,34,4,3,2]],
+    [true,'H1',[41,9,5,2,2]], [true,'唯一即猜化',[41,34,5,4,2]]
+]) {
+    const result = score(method,sensitivity);
+    const {N,D,L,d,c} = result;
+    assert.deepEqual([N,D,L,d,c],expected,method);
+    console.log(sensitivity ? '异文敏感性' : '主分析',method,result);
 }
