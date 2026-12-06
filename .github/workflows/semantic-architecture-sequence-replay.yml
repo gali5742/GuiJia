@@ -1,0 +1,57 @@
+name: E3-3 same-host input order and session replay
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-architecture-comparison-v01/diagnostics/sequence.mjs', '.github/workflows/semantic-architecture-sequence-replay.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {lane: amd-a, runner: ubuntu-latest}
+          - {lane: amd-b, runner: ubuntu-latest}
+          - {lane: arm, runner: ubuntu-24.04-arm}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 25
+    env:
+      LANE: ${{ matrix.lane }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Install pinned encoder
+        run: |
+          npm install --prefix "$RUNNER_TEMP/runtime" --no-save --package-lock=false --no-audit --no-fund @huggingface/transformers@4.2.0
+          echo "GUIJIA_TRANSFORMERS_PACKAGE_DIR=$RUNNER_TEMP/runtime/node_modules/@huggingface/transformers" >> "$GITHUB_ENV"
+          echo "GUIJIA_ENCODER_CACHE_DIR=$RUNNER_TEMP/encoder" >> "$GITHUB_ENV"
+      - name: Replay one embedding session, two cold sessions, and exact score order separately
+        run: |
+          for mode in isolated dual-cold sequence; do
+            node --require ./scripts/liuyao-semantic-v013-candidate-v07-evaluation-read-guard.cjs experiments/liuyao-architecture-comparison-v01/diagnostics/sequence.mjs "$mode"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sequence-${{ matrix.lane }}
+          path: sequence-results/
+  archive:
+    needs: replay
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          path: ${{ runner.temp }}/evidence
+      - run: |
+          mkdir -p experiments/liuyao-architecture-comparison-v01/outputs/sequence
+          cp "$RUNNER_TEMP/evidence/"*/*.json experiments/liuyao-architecture-comparison-v01/outputs/sequence/
+          git add -- experiments/liuyao-architecture-comparison-v01/outputs/sequence
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Archive E3-3 within-runner sequence controls"
+          git push origin HEAD:refs/heads/liuyao-semantic-v013-core
