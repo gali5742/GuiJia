@@ -27,9 +27,7 @@ export function reviewedPaths() {
     return GuiJia.baziContextualForcePartySourceRelationPathReviewSource.CASES;
 }
 
-function chartWriter(charts, key) {
-    const nodes = charts[key] ??= {};
-    const pillars = key.split('|');
+export function relationWriter(nodes, key) {
     function put(id, kind, data = {}, refs = {}) {
         const node = { id, kind, ...data, refs };
         if (nodes[id] && JSON.stringify(nodes[id]) !== JSON.stringify(node))
@@ -37,17 +35,26 @@ function chartWriter(charts, key) {
         nodes[id] = node;
         return id;
     }
+    function pairOf(a, b) {
+        const members = [a, b].sort();
+        return put(members.join('+'), 'formal-pair', {}, { members });
+    }
+    function path(from, to, predicate) {
+        return put([from, predicate, to].join('-'), 'path', { predicate }, { from, to });
+    }
+    return { put, pairOf, path };
+}
+
+export function chartWriter(charts, key) {
+    const { put, pairOf, path } = relationWriter(charts[key] ??= {}, key);
+    const pillars = key.split('|');
     function actor(index, scope = 'visible-stem') {
         const symbol = pillars[index][scope === 'visible-stem' ? 0 : 1];
         return put((scope === 'visible-stem' ? 's' : 'b') + index, 'participant',
             { index: Number(index), symbol, scope });
     }
     function pair(left, right) {
-        const members = [actor(left), actor(right)].sort();
-        return put(members.join('+'), 'formal-pair', {}, { members });
-    }
-    function path(from, to, predicate) {
-        return put([from, predicate, to].join('-'), 'path', { predicate }, { from, to });
+        return pairOf(actor(left), actor(right));
     }
     return { put, actor, pair, path, pillars };
 }

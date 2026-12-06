@@ -1,0 +1,20 @@
+name: Offline BaZi research
+on:
+  pull_request:
+    paths:
+      - 'docs/research/**'
+      - 'js/bazi-contextual-force-party-source-relation-path-review-source.js'
+      - 'package.json'
+      - '.github/workflows/bazi-research.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: npm run research:bazi

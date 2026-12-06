@@ -1,0 +1,326 @@
+{
+  "route": "证据优先",
+  "group": "既见",
+  "independentEligible": false,
+  "books": {
+    "xu": {
+      "work": "子平真诠评注",
+      "original": "沈孝瞻《子平真诠》",
+      "voice": "徐乐吾评注（民国）",
+      "edition": "时者典籍繁体电子录文，卷二；2026-12-06 核读，段号随此录文",
+      "url": "https://dao.time.actor/ziping-zhenquan-pingzhu/juan-2",
+      "parallel": "https://getziwei.com/library/ziping-zhenquan/4"
+    },
+    "ren": {
+      "work": "滴天髓阐微",
+      "original": "《滴天髓》经文；经文、原注与任氏评语分层",
+      "voice": "任铁樵阐微命例评语（清）",
+      "edition": "维基文库 oldid 2600158 简体底稿；定位为评语行号",
+      "url": "https://zh.wikisource.org/w/index.php?title=滴天髓闡微&oldid=2600158"
+    },
+    "san": {
+      "work": "三命通会",
+      "original": "万民英编撰",
+      "voice": "明代编纂本卷五去留论述；段首引《喜忌篇》",
+      "edition": "四库全书本，维基文库繁体录文，2026-12-06 核读",
+      "url": "https://zh.wikisource.org/w/index.php?title=三命通會_(四庫全書本)/卷05&oldid=2082207"
+    },
+    "shen": {
+      "work": "子平真诠",
+      "original": "沈孝瞻",
+      "voice": "沈氏本文",
+      "edition": "《渊海子平 子平真诠》第2卷影印本，卷内第五、六叶附近，篇首“论十干配合性情与十干合而不合”",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/NLC416-13jh002326-46443_%E6%B7%B5%E6%B5%B7%E5%AD%90%E5%B9%B3_%E5%AD%90%E5%B9%B3%E7%9C%9F%E8%A9%AE_%E7%AC%AC2%E5%8D%B7.pdf#page=19"
+    }
+  },
+  "cases": [
+    {
+      "id": "ZY",
+      "chart": "乙酉|甲申|丁巳|庚戌",
+      "book": "xu",
+      "locator": "论十干合而不合 · 039 张耀曾",
+      "pair": [
+        "年乙",
+        "时庚"
+      ],
+      "combination": "明断合",
+      "quote": "雖遙隔而仍合，以庚劈甲引丁為用",
+      "basis": "申月通令与年时遥隔并见；中间又有丁。所据为徐氏所取的功能，未逐项剥离月令、坐支或居间者。",
+      "paths": [
+        {
+          "from": "时庚",
+          "predicate": "克",
+          "to": "月甲",
+          "state": "取用肯定",
+          "attribution": "庚劈甲被实际取为用；引丁是用途，不能拆成庚直接生丁。"
+        },
+        {
+          "from": "年乙",
+          "predicate": "生",
+          "to": "日丁",
+          "state": "未断",
+          "attribution": "反查合的另一方，原评没有裁定乙是否直接生丁。"
+        }
+      ]
+    },
+    {
+      "id": "LJ",
+      "chart": "丁卯|丙午|丙子|壬辰",
+      "book": "xu",
+      "locator": "论十干合而不合 · 037 龙济光",
+      "pair": [
+        "年丁",
+        "时壬"
+      ],
+      "combination": "明断合",
+      "quote": "因遙隔，壬煞不失其用",
+      "basis": "同为年时合，评注把壬煞保有制刃之用归于遥隔。靶点按刃的角色存，两丙均不能直接代入。",
+      "paths": [
+        {
+          "from": "时壬",
+          "predicate": "制",
+          "to": "刃",
+          "state": "取用肯定",
+          "attribution": "因遥隔而保用；注家以煞制刃取格。",
+          "cause": "合伴遥隔"
+        }
+      ]
+    },
+    {
+      "id": "WJ",
+      "chart": "壬寅|戊申|丙寅|癸巳",
+      "book": "xu",
+      "locator": "论十干合而不合 · 045 两家留去释名",
+      "pair": [
+        "月戊",
+        "时癸"
+      ],
+      "combination": "明断合",
+      "quote": "戊剋壬合癸",
+      "basis": "徐注以同一四柱比较两家释名。这一读法由徐氏转述，不给《三命通会》增列独立命例。",
+      "paths": [
+        {
+          "from": "月戊",
+          "predicate": "克",
+          "to": "年壬",
+          "state": "已行",
+          "attribution": "徐氏转述的去煞留官读法明列戊克壬；本章另一读法合官留煞停在格局层。"
+        }
+      ]
+    },
+    {
+      "id": "BX",
+      "chart": "丙午|辛卯|戊寅|甲寅",
+      "book": "xu",
+      "locator": "论十干配合性情 · 015 丙午造",
+      "pair": [
+        "年丙",
+        "月辛"
+      ],
+      "combination": "明断合",
+      "quote": "無丙可用辛制甲",
+      "anchors": ["丙辛合而不化", "因合而兩失其用也"],
+      "transformation": "不化",
+      "roleReading": {"actor": "年丙", "wording": "化甲", "state": "原局失用", "basis": "原评以移去辛的反事实说明丙可化甲；原局因合而失此用。"},
+      "basis": "相合且不化；两种救应用途按各少一干的假设解释，原局作者断两失其用。丙化甲是化杀的格局用语，没有直称丙克甲。",
+      "paths": [
+        {
+          "from": "月辛",
+          "predicate": "克",
+          "to": "时甲",
+          "state": "未行",
+          "attribution": "因合失去辛制甲之用；无丙是作者的反事实对照。",
+          "cause": "因合"
+        }
+      ],
+      "parallel": "https://www.mastervt.com/books/zipingzhenquanpingzhu/juan-1/chapter-006"
+    },
+    {
+      "id": "GY",
+      "chart": "己酉|丙子|戊辰|癸亥",
+      "book": "xu",
+      "locator": "论十干合而不合 · 己酉造，日主之情",
+      "pair": [
+        "日戊",
+        "时癸"
+      ],
+      "combination": "明断合",
+      "quote": "癸水虽不能越戊克丙",
+      "basis": "据简体并读本第65段核引。丙用于调候；癸到丙之间有戊，戊同时是合伴。两种机制在此造随同出现。",
+      "paths": [
+        {
+          "from": "时癸",
+          "predicate": "克",
+          "to": "月丙",
+          "state": "未行",
+          "attribution": "原句点明不能越戊；不能单独归因为合。",
+          "cause": "戊居中"
+        }
+      ],
+      "quoteUrl": "https://getziwei.com/library/ziping-zhenquan/4"
+    },
+    {
+      "id": "YZ",
+      "chart": "甲子|丁卯|己亥|戊辰",
+      "book": "xu",
+      "locator": "论十干合而不合 · 031 杨增新",
+      "pair": [
+        "年甲",
+        "日己"
+      ],
+      "combination": "隔丁不以合论",
+      "quote": "甲木生火而火生土",
+      "basis": "例置于徐氏间隔不论合段；按年甲、月丁及日己官印关系解读。对照用来区分形式可配与已合。",
+      "paths": [
+        {
+          "from": "年甲",
+          "predicate": "生",
+          "to": "月丁",
+          "state": "已行",
+          "attribution": "间丁通关，以印化官；干与角色由同段定位。"
+        }
+      ]
+    },
+    {
+      "id": "LZ",
+      "chart": "癸未|辛酉|甲申|丙寅",
+      "book": "xu",
+      "locator": "论十干配合性情 · 010 刘镇华",
+      "pair": [
+        "月辛",
+        "时丙"
+      ],
+      "combination": "明断合",
+      "quote": "丙辛相合，而官旺通根",
+      "basis": "辛官通根且得令；丙制官仍列为用，目标为合伴辛。保留双方不同谓词，不向日甲补写辛克甲。",
+      "paths": [
+        {
+          "from": "时丙",
+          "predicate": "克",
+          "to": "月辛",
+          "state": "取用肯定",
+          "attribution": "制官取用的受者为合伴，不能作第三干保用例。"
+        }
+      ],
+      "parallel": "https://www.mastervt.com/books/zipingzhenquanpingzhu/juan-1/chapter-006"
+    },
+    {
+      "id": "JH",
+      "chart": "甲辰|丁卯|壬辰|辛亥",
+      "book": "ren",
+      "locator": "十五、假化@9685",
+      "pair": [
+        "月丁",
+        "日壬"
+      ],
+      "combination": "明断合",
+      "quote": "时干辛金无根临绝，丁火合神，足以克之。辛金不能生水",
+      "basis": "仲春化神当令、甲透、时辛无根临绝。丁有能力克辛及辛不能生日壬是两条不同路径；全文随后论从合而化。",
+      "paths": [
+        {
+          "from": "月丁",
+          "predicate": "克",
+          "to": "时辛",
+          "state": "能力肯定",
+          "attribution": "足以克为能力语气，不能作为成化之后原丁仍克辛的时序证据。"
+        },
+        {
+          "from": "时辛",
+          "predicate": "生",
+          "to": "日壬",
+          "state": "未行",
+          "attribution": "辛无根且受丁制的语境；辛是合外第三方。"
+        }
+      ]
+    },
+    {
+      "id": "XG",
+      "chart": "癸丑|戊午|丙午|壬辰",
+      "book": "ren",
+      "locator": "十二、八格 · 合官留杀@4968",
+      "pair": [
+        "年癸",
+        "月戊"
+      ],
+      "combination": "明断合",
+      "quote": "不化反喜其合，则不抗呼壬水矣",
+      "anchors": ["则癸水仍得根，虽合而不化也"],
+      "transformation": "不化",
+      "basis": "底稿保留“不抗呼”疑字；按本段官杀及唯一戊壬回指。夏火势旺，癸得丑蓄水之根，不化，戊不抗壬。",
+      "paths": [
+        {
+          "from": "月戊",
+          "predicate": "克",
+          "to": "时壬",
+          "state": "未行",
+          "attribution": "依不抗壬的官杀语境释为戊未克壬；与原表另一个癸亥造分开。",
+          "cause": "因合"
+        }
+      ]
+    },
+    {
+      "id": "SM",
+      "chart": "庚申|甲申|甲子|乙亥",
+      "book": "san",
+      "locator": "卷五，贪合忘煞例，庚申甲申甲子乙亥",
+      "pair": [
+        "年庚",
+        "时乙"
+      ],
+      "combination": "明断合",
+      "quote": "二申煞重不能盡合",
+      "basis": "点名时乙合年庚，但年庚伤甲的甲有两处；又论两申煞重。余下的煞不能分配给年庚对月甲或日甲。",
+      "paths": [
+        {
+          "from": "年庚",
+          "predicate": "克",
+          "to": "甲（未分柱）",
+          "state": "合后未断",
+          "attribution": "原文先列庚伤甲为病，合后只断煞未尽。不能据此指定某一明甲仍受克。"
+        }
+      ]
+    }
+  ],
+  "statements": [
+    {
+      "id": "SM-method",
+      "book": "san",
+      "locator": "卷五，甲日官重煞轻的假如条",
+      "quote": "克去庚金與辛相合",
+      "basis": "丙与辛合，丙又克庚；同一施者兼合与克。作者限定官重煞轻、丙有力的取用语境，未给四柱、距离或命例。",
+      "actors": [
+        "丙",
+        "辛",
+        "庚"
+      ],
+      "pair": [
+        "丙",
+        "辛"
+      ],
+      "from": "丙",
+      "predicate": "克",
+      "to": "庚",
+      "state": "设例肯定"
+    },
+    {
+      "id": "SZ-method",
+      "book": "shen",
+      "locator": "论十干配合性情与十干合而不合，甲逢庚煞条",
+      "quote": "甲逢庚煞與乙作合，而煞不傷身",
+      "basis": "甲日遇乙庚合，庚不伤甲是忌神向背的通论。无四柱与柱距，不作为与张造同适用条件的实盘反例。",
+      "actors": [
+        "乙",
+        "庚",
+        "甲"
+      ],
+      "pair": [
+        "乙",
+        "庚"
+      ],
+      "from": "庚",
+      "predicate": "克",
+      "to": "甲",
+      "state": "设例未行"
+    }
+  ]
+}
