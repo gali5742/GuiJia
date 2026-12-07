@@ -1,0 +1,49 @@
+name: E3-3 optimized graph and fusion ablation
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-e3-layer-consistency-v01/diagnostics/fusions.py', '.github/workflows/semantic-e3-fusion-ablation.yml']
+permissions:
+  contents: read
+jobs:
+  trace:
+    runs-on: ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {lane: native1, runner: ubuntu-latest}
+          - {lane: native2, runner: ubuntu-24.04}
+          - {lane: arm, runner: ubuntu-24.04-arm}
+    env:
+      LANE: ${{ matrix.lane }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q numpy==2.2.6 onnx==1.19.1 onnxruntime==1.23.2 tokenizers==0.22.1
+      - run: python experiments/liuyao-e3-layer-consistency-v01/diagnostics/fusions.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fusion-${{ matrix.lane }}
+          path: fusions/
+  archive:
+    needs: trace
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          path: ${{ runner.temp }}/evidence
+      - run: |
+          mkdir -p experiments/liuyao-e3-layer-consistency-v01/outputs
+          cp "$RUNNER_TEMP/evidence/"*/*json experiments/liuyao-e3-layer-consistency-v01/outputs/
+          git add -f -- experiments/liuyao-e3-layer-consistency-v01/outputs
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Archive liuyao-e3-layer-consistency-v01 evidence"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
