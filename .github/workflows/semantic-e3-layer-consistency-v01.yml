@@ -1,0 +1,57 @@
+name: E3-3 quantized layers and Chromium WASM
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-e3-layer-consistency-v01/*.py','experiments/liuyao-e3-layer-consistency-v01/*.mjs','.github/workflows/semantic-e3-layer-consistency-v01.yml']
+permissions:
+  contents: read
+jobs:
+  trace:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {lane: x64, runner: ubuntu-latest}
+          - {lane: arm64, runner: ubuntu-24.04-arm}
+    runs-on: ${{ matrix.runner }}
+    env:
+      LANE: ${{ matrix.lane }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q numpy==2.2.6 onnx==1.19.1 onnxruntime==1.23.2 tokenizers==0.22.1
+      - run: python experiments/liuyao-e3-layer-consistency-v01/trace.py
+      - if: matrix.lane == 'x64'
+        run: |
+          pip install -q playwright==1.55.0
+          python -m playwright install chromium
+          npm install --prefix "$RUNNER_TEMP/e3-web" --no-audit --no-fund onnxruntime-web@1.23.2
+          cp -r "$RUNNER_TEMP/e3-web/node_modules/onnxruntime-web/dist" e3-site/dist
+          python experiments/liuyao-e3-layer-consistency-v01/browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trace-${{ matrix.lane }}
+          path: trace-results/
+  archive:
+    needs: trace
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          path: ${{ runner.temp }}/evidence
+      - run: |
+          mkdir -p experiments/liuyao-e3-layer-consistency-v01/outputs
+          cp "$RUNNER_TEMP/evidence/"*/*.json experiments/liuyao-e3-layer-consistency-v01/outputs/
+          git add -f -- experiments/liuyao-e3-layer-consistency-v01/outputs
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Archive liuyao-e3-layer-consistency-v01 evidence"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
