@@ -1,0 +1,60 @@
+name: Semantic binding and scenario calibration
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-binding-reliability-v01/*.mjs','experiments/liuyao-binding-reliability-v01/training.json','experiments/liuyao-binding-reliability-v01/calibration.json','experiments/liuyao-binding-reliability-v01/evaluation.json','.github/workflows/semantic-binding-reliability-v01.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      NODE_OPTIONS: --max-old-space-size=5200
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Install pinned encoder
+        run: |
+          npm install --prefix "$RUNNER_TEMP/runtime" --no-save --package-lock=false --no-audit --no-fund @huggingface/transformers@4.2.0
+          echo "GUIJIA_TRANSFORMERS_PACKAGE_DIR=$RUNNER_TEMP/runtime/node_modules/@huggingface/transformers" >> "$GITHUB_ENV"
+          echo "GUIJIA_ENCODER_CACHE_DIR=$RUNNER_TEMP/encoder" >> "$GITHUB_ENV"
+      - name: Freeze and inspect split
+        run: node experiments/liuyao-binding-reliability-v01/run.mjs audit
+      - name: Train token and binding heads
+        run: |
+          node --require ./scripts/liuyao-semantic-v013-candidate-v07-evaluation-read-guard.cjs experiments/liuyao-binding-reliability-v01/run.mjs train
+          echo "WEIGHT_LOCK=$(sha256sum binding-results/weights.json.gz | cut -d' ' -f1)" >> "$GITHUB_ENV"
+      - name: Fit thresholds on calibration families and cross-validate
+        run: |
+          node experiments/liuyao-binding-reliability-v01/run.mjs calibrate
+          echo "CAL_LOCK=$(sha256sum binding-results/calibration.json | cut -d' ' -f1)" >> "$GITHUB_ENV"
+      - name: Score locked decisions once
+        run: node experiments/liuyao-binding-reliability-v01/run.mjs evaluate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: binding-results
+          path: binding-results/
+  archive:
+    needs: compare
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          path: ${{ runner.temp }}/evidence
+      - run: |
+          mkdir -p experiments/liuyao-binding-reliability-v01/outputs
+          cp "$RUNNER_TEMP/evidence/"*/* experiments/liuyao-binding-reliability-v01/outputs/
+          git add -f -- experiments/liuyao-binding-reliability-v01/outputs
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Archive liuyao-binding-reliability-v01 evidence"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
