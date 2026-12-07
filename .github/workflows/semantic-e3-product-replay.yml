@@ -1,0 +1,63 @@
+name: E3-3 original runtime and actual product form
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-e3-product-replay-v01/*.mjs','experiments/liuyao-e3-product-replay-v01/*.py','.github/workflows/semantic-e3-product-replay.yml']
+permissions:
+  contents: read
+jobs:
+  measure:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {lane: webhost, runner: ubuntu-24.04}
+          - {lane: x1, runner: ubuntu-latest}
+          - {lane: x2, runner: ubuntu-latest}
+          - {lane: x3, runner: ubuntu-22.04}
+          - {lane: arm, runner: ubuntu-24.04-arm}
+    runs-on: ${{ matrix.runner }}
+    env:
+      LANE: ${{ matrix.lane }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Install pinned encoder
+        run: |
+          npm install --ignore-scripts --prefix "$RUNNER_TEMP/runtime" --no-save --package-lock=false --no-audit --no-fund @huggingface/transformers@4.2.0 onnxruntime-node@1.24.3
+          echo "GUIJIA_TRANSFORMERS_PACKAGE_DIR=$RUNNER_TEMP/runtime/node_modules/@huggingface/transformers" >> "$GITHUB_ENV"
+          echo "GUIJIA_ENCODER_CACHE_DIR=$RUNNER_TEMP/encoder" >> "$GITHUB_ENV"
+      - run: node experiments/liuyao-e3-product-replay-v01/run.mjs
+      - if: matrix.lane == 'webhost'
+        run: |
+          node scripts/build-pages-site.mjs
+          pip install --quiet playwright==1.55.0
+          python -m playwright install chromium
+          python experiments/liuyao-e3-product-replay-v01/page.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidence-${{ matrix.lane }}
+          path: evidence
+  archive:
+    needs: measure
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          path: ${{ runner.temp }}/evidence
+      - run: |
+          mkdir -p experiments/liuyao-e3-product-replay-v01/outputs
+          cp "$RUNNER_TEMP/evidence/"*/* experiments/liuyao-e3-product-replay-v01/outputs/
+          git add -f -- experiments/liuyao-e3-product-replay-v01/outputs
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Archive liuyao-binding-reliability-v01 evidence"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
