@@ -9,7 +9,7 @@ const norm=t=>t.normalize('NFKC').replace(/[\p{P}\p{S}\s]/gu,'');
 const digest=s=>createHash('sha256').update(s).digest('hex');
 export function history(){return [...historical(),...panel('evaluation').map(r=>({...r,panel:'binding900'}))];}
 export function pools(){
- const sorted=(rs,source)=>rs.map(r=>({...r,source,key:digest('mixture-v1/'+r.text)})).sort((a,b)=>a.key.localeCompare(b.key));
+ const sorted=(rs,source)=>[...new Map(rs.map(r=>[norm(r.text),r])).values()].map(r=>({...r,source,key:digest('mixture-v1/'+r.text)})).sort((a,b)=>a.key.localeCompare(b.key));
  return {old:sorted(earlier.training(),'old'),controlled:sorted(panel('training'),'controlled'),free:natural('training').map(r=>({...r,source:'authored'}))};
 }
 export function draw(p,pct){const rs=[...p.free];for(const y of [false,true])for(const [key,n] of [['old',pct],['controlled',100-pct]]){

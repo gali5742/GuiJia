@@ -1,0 +1,2180 @@
+[
+  {
+    "id": "隔帘听辨/自由/0",
+    "text": "听出木鱼就算过关我这一项过得了吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 2,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 0,
+        "end": 2
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "隔帘听辨/自由/1",
+    "text": "钹声我认得准么换木鱼又准不准",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 6
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 8,
+        "end": 10
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 11,
+        "end": 14
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "木工练习/自由/0",
+    "text": "门柱刨平的把握有多大",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 2,
+        "end": 4
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "木工练习/自由/1",
+    "text": "横梁平不平验收又来不来得及",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 2,
+        "end": 5
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 5,
+        "end": 13
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "绳结考核/自由/0",
+    "text": "两个人系的是同一个保护结受力时撑得住吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 15,
+        "end": 18
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "绳结考核/自由/1",
+    "text": "称人结我能一把系好吗系好能承多重",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 13,
+        "end": 16
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "行李托运/自由/0",
+    "text": "这趟联运我的两件合托算一件到得了吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 6,
+        "end": 10
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 13,
+        "end": 16
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "行李托运/自由/1",
+    "text": "红箱能转过去藤箱呢",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 6
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 6,
+        "end": 8
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "滑雪返程/自由/0",
+    "text": "我就盼大家坐的同一辆车把我们送进镇",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 7,
+        "end": 11
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 14,
+        "end": 17
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "滑雪返程/自由/1",
+    "text": "杉谷那辆能送进镇吗到镇赶得及铁路吗",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 11,
+        "end": 16
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "边城通票/自由/0",
+    "text": "周末票在不在手另说只想知道东线复驶的事",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 13,
+        "end": 15
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 15,
+        "end": 17
+      },
+      {
+        "k": "object",
+        "key": "x",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "k": "result",
+        "key": "x",
+        "start": 3,
+        "end": 7
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "边城通票/自由/1",
+    "text": "西边那条恢复了没东边那条也给看一下",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 4,
+        "end": 6
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 8,
+        "end": 12
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "旅行纪念日/自由/0",
+    "text": "排除餐厅的事只问我们纪念日见得了面吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 8,
+        "end": 10
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 13,
+        "end": 17
+      },
+      {
+        "k": "object",
+        "key": "x",
+        "start": 2,
+        "end": 4
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "旅行纪念日/自由/1",
+    "text": "阿茵这回赴得了约吗窗边还能订到吗",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 4,
+        "end": 8
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 9,
+        "end": 15
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "婚照排期/自由/0",
+    "text": "两对同拍一张全家福赶得上吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 6,
+        "end": 9
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 9,
+        "end": 12
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "婚照排期/自由/1",
+    "text": "海边那套能拍完吗精修什么时候给",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 8,
+        "end": 15
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "异地会面/自由/0",
+    "text": "哪家待几晚我都不问四个人那顿饭能聚齐吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 16,
+        "end": 18
+      },
+      {
+        "k": "object",
+        "key": "x",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "x",
+        "start": 2,
+        "end": 5
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "异地会面/自由/1",
+    "text": "我那趟出得了门吗室友探亲那趟呢",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 7
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 8,
+        "end": 14
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "展签确认/自由/0",
+    "text": "玻璃馆那份签字回来就行能等到吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 9
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "展签确认/自由/1",
+    "text": "标签他们会点头那印在书上的授权给不给",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 2,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 13,
+        "end": 18
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "邻里换班/自由/0",
+    "text": "同一封联名回话我收得到吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 3,
+        "end": 7
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 8,
+        "end": 11
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "邻里换班/自由/1",
+    "text": "早市的给回话吗夜市那位呢",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 6
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 7,
+        "end": 11
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "委托录音/自由/0",
+    "text": "录音的两个单位打算合发一封回复发得成吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 11,
+        "end": 15
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 15,
+        "end": 18
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "委托录音/自由/1",
+    "text": "广播站接不接这个活试听带能交吗",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 9
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 9,
+        "end": 14
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "毕业论证/自由/0",
+    "text": "只关心两人联报的那个课题能不能过",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 5,
+        "end": 12
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 12,
+        "end": 16
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "毕业论证/自由/1",
+    "text": "阿洛题目过得去吗导师还给不给经费",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 11,
+        "end": 16
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "古籍校录/自由/0",
+    "text": "盐志那本文稿过终审的事有几分把握",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 6
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 6,
+        "end": 9
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "古籍校录/自由/1",
+    "text": "港志审得过吗能列进秋天的书单吗",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 2,
+        "end": 5
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 7,
+        "end": 14
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "交换录取/自由/0",
+    "text": "两个人一起报的那个项目会批吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 3,
+        "end": 11
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 11,
+        "end": 13
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "交换录取/自由/1",
+    "text": "阿央能去交流吗另外阿原有没有份",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 6
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 11,
+        "end": 15
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "玩具搭建/自由/0",
+    "text": "两兄弟把木轨接成一座桥这座能搭完吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 14,
+        "end": 16
+      },
+      {
+        "k": "object",
+        "key": "a",
+        "start": 11,
+        "end": 13
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "玩具搭建/自由/1",
+    "text": "小羽那条能搭完吗重物压上去又撑不撑得住",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 14,
+        "end": 19
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "幼猫回笼/自由/0",
+    "text": "先不管猫砂长毛那只会自己回笼吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "k": "object",
+        "key": "x",
+        "start": 3,
+        "end": 5
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "幼猫回笼/自由/1",
+    "text": "虎斑能自己回去长毛那只呢",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 7
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 7,
+        "end": 11
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "少年戏曲/自由/0",
+    "text": "两人对着说同一段能不能把这段演下来",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 14,
+        "end": 17
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "少年戏曲/自由/1",
+    "text": "小池能把词背下来吗背完有份上台吗",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 11,
+        "end": 15
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "走失唱片/自由/0",
+    "text": "母带一卷能找回来就够了能有信吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 8
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "走失唱片/自由/1",
+    "text": "两张试音片甲能不能找回乙呢",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 11,
+        "end": 12
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "漏装首饰/自由/0",
+    "text": "链子先放一边项圈能原样交还吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 6,
+        "end": 8
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "k": "object",
+        "key": "x",
+        "start": 0,
+        "end": 2
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "漏装首饰/自由/1",
+    "text": "腰链找得着吗到我手里还完整吗",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 2,
+        "end": 5
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 10,
+        "end": 13
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "寄存木箱/自由/0",
+    "text": "两件东西放在一起我只找那一个寄存箱能找回吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 18,
+        "end": 20
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "寄存木箱/自由/1",
+    "text": "海图筒能追回吗标签还认得清吗",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 4,
+        "end": 6
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 7,
+        "end": 13
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "谷仓租约/自由/0",
+    "text": "两仓只签一张总约还能续吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 6,
+        "end": 8
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 10,
+        "end": 11
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "谷仓租约/自由/1",
+    "text": "北仓能续约吗房租可以减吗",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 6,
+        "end": 11
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "工坊收支/自由/0",
+    "text": "只看合营以后整家工坊年终能不能有赚头",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 6,
+        "end": 10
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 15,
+        "end": 18
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "工坊收支/自由/1",
+    "text": "漆器摊会有赚的么藤器摊呢",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 8,
+        "end": 11
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "采购折让/自由/0",
+    "text": "铜线那笔能有点让价吗付款期限先不谈",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 7,
+        "end": 9
+      },
+      {
+        "k": "result",
+        "key": "x",
+        "start": 10,
+        "end": 14
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "采购折让/自由/1",
+    "text": "铝线订货能拿折扣吗还容不容我晚付",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 14,
+        "end": 16
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "车间班长/自由/0",
+    "text": "小多的津贴按下不问只想知道他当不当得上组长",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 14,
+        "end": 21
+      },
+      {
+        "k": "result",
+        "key": "x",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "k": "object",
+        "key": "a",
+        "start": 13,
+        "end": 14
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "车间班长/自由/1",
+    "text": "阿熙能带班吗换成小多有没有机会",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 8,
+        "end": 10
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 10,
+        "end": 15
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "合同争执/自由/0",
+    "text": "调解能不能谈妥我问两个案子一起的那次",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 7
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "合同争执/自由/1",
+    "text": "隔音这案仲裁能赢吗钱又能不能执行到",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 4,
+        "end": 8
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 9,
+        "end": 17
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "升职答辩/自由/0",
+    "text": "若答辩过了只看调度主任还能不能留住原班人",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 7,
+        "end": 11
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 15,
+        "end": 20
+      },
+      {
+        "k": "result",
+        "key": "x",
+        "start": 1,
+        "end": 5
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "升职答辩/自由/1",
+    "text": "设备主管答辩过不过调度主任那个也想知道",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 9,
+        "end": 13
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "木舟竞渡/自由/0",
+    "text": "拼成一条八人船后我只占这条船的名次能夺牌吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 18,
+        "end": 20
+      },
+      {
+        "k": "object",
+        "key": "a",
+        "start": 11,
+        "end": 14
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "木舟竞渡/自由/1",
+    "text": "青篙艇能进前三吗纪录能破不",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 8,
+        "end": 12
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  },
+  {
+    "id": "同窗接单/自由/0",
+    "text": "共同画了一个封面看的是这一个能中吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 6,
+        "end": 8
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 14,
+        "end": 16
+      },
+      {
+        "k": "object",
+        "key": "a",
+        "start": 11,
+        "end": 14
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "同窗接单/自由/1",
+    "text": "小蓉的稿能选上吗小杞交的那张又怎样",
+    "multi": true,
+    "rel": "ref",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "k": "object",
+        "key": "b",
+        "start": 8,
+        "end": 14
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "b:p"
+    ]
+  },
+  {
+    "id": "街舞接力/自由/0",
+    "text": "两团联演一支舞能被留下吗",
+    "multi": false,
+    "rel": "single",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 8,
+        "end": 11
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ]
+    ],
+    "goals": [
+      "a:p"
+    ]
+  },
+  {
+    "id": "街舞接力/自由/1",
+    "text": "鸢尾能进决选吗还有它拿不拿得到编舞奖",
+    "multi": true,
+    "rel": "out",
+    "marks": [
+      {
+        "k": "object",
+        "key": "a",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "k": "result",
+        "key": "p",
+        "start": 3,
+        "end": 6
+      },
+      {
+        "k": "object",
+        "key": "a",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "k": "result",
+        "key": "r",
+        "start": 10,
+        "end": 18
+      }
+    ],
+    "links": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "goals": [
+      "a:p",
+      "a:r"
+    ]
+  }
+]
