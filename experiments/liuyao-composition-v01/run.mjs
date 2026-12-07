@@ -36,12 +36,12 @@ if(phase==='train'){
 }
 if(phase==='oracle'){
  const previousCut=JSON.parse(readFileSync(new URL(oldDir+'calibration.json',import.meta.url))).cuts.binding.matched.t;
- async function prep(s){const rs=[];for(const r of panel(s).filter(r=>r.marks)){const v=await enc.tokens(r.text),z=counterfactuals(frozen.selector,v,r,enc);rs.push({...r,...z.features,mentions:z.mentionPairs,identities:z.identityPairs});}return rs;}
+ async function prep(s){const rs=[];for(const r of panel(s).filter(r=>r.marks)){const v=await enc.tokens(r.text),z=counterfactuals(frozen.selector,v,r,enc);rs.push({...r,...z.features,mentions:z.mentionPairs,uniqueCount:z.identityPairs});}return rs;}
  const train=await prep('training'),models=Object.fromEntries(modes.map(k=>[k,fit(train,k,103)])),rows=[];
- const oral=JSON.parse(readFileSync(new URL('./diagnostics/revealed-oral.json',import.meta.url)));const originalOral=panel('evaluation').filter(r=>!r.marks);for(const r of oral){const sourceRow=originalOral.find(o=>o.id===r.id);assert.equal(sourceRow.text,r.text);assert.equal(sourceRow.multi,r.multi);const z=counterfactuals(frozen.selector,await enc.tokens(r.text),r,enc);Object.assign(r,z.features,{mentions:z.mentionPairs,identities:z.identityPairs,oral:true});}
- for(const r of [...await prep('evaluation'),...oral]){const cases={};for(const k of modes){cases[k]={frozen:probs(frozen.binding.count,r[k])[1],refit:probs(models[k],r[k])[1]};}
- rows.push({id:r.id,oral:!!r.oral,rel:r.rel,multi:r.multi,occurrences:r.mentions,identities:r.identities,cases});}
- save('oracle.json.gz',{source,previousCut,rows});process.exit(0);
+ const oral=JSON.parse(readFileSync(new URL('./diagnostics/revealed-oral.json',import.meta.url)));const originalOral=panel('evaluation').filter(r=>!r.marks);for(const r of oral){const sourceRow=originalOral.find(o=>o.id===r.id);assert.equal(sourceRow.text,r.text);assert.equal(sourceRow.multi,r.multi);const z=counterfactuals(frozen.selector,await enc.tokens(r.text),r,enc);Object.assign(r,z.features,{mentions:z.mentionPairs,uniqueCount:z.identityPairs,oral:true});}
+ for(const r of [...await prep('evaluation'),...oral]){const cases={};for(const k of modes){assert.equal(r[k].length,frozen.binding.count.weights[0].length);cases[k]={frozen:probs(frozen.binding.count,r[k])[1],refit:probs(models[k],r[k])[1]};assert(Object.values(cases[k]).every(Number.isFinite));}
+ rows.push({id:r.id,oral:!!r.oral,rel:r.rel,multi:r.multi,occurrences:r.mentions,identities:r.uniqueCount,cases});}
+ save('oracle-verified.json.gz',{source,previousCut,rows});process.exit(0);
 }
 assert.equal(digest(readFileSync(dir+'weights.json.gz')),process.env.WEIGHT_LOCK);
 const {models}=read('weights.json.gz'),keys=Object.keys(models);
