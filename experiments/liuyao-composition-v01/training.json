@@ -1,0 +1,322 @@
+[
+  {
+    "id": "training/闭眼折纸/0",
+    "family": "闭眼折纸",
+    "topic": "自己",
+    "text": "蒙着眼折得出那只纸鹤么我是指最后折成形",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/闭眼折纸/1",
+    "family": "闭眼折纸",
+    "topic": "自己",
+    "text": "纸鹤我折得出来么换纸船也行吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/说书气口/0",
+    "family": "说书气口",
+    "topic": "自己",
+    "text": "气够不够用就看这一段能不能一口念完",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/说书气口/1",
+    "family": "说书气口",
+    "topic": "自己",
+    "text": "能念完这段吗还有观众听不听得清",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/木栅便桥/0",
+    "family": "木栅便桥",
+    "topic": "出行",
+    "text": "便桥通了我才出发就想知道桥能不能走",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/木栅便桥/1",
+    "family": "木栅便桥",
+    "topic": "出行",
+    "text": "木栅桥能走吗旁边的石墩桥也看看",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/寺院接送/0",
+    "family": "寺院接送",
+    "topic": "出行",
+    "text": "接朝山客的两家拼一辆车这辆来得及到吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/寺院接送/1",
+    "family": "寺院接送",
+    "topic": "出行",
+    "text": "山门接送车能到吗到后还有没有去镇里的车",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/订花求婚/0",
+    "family": "订花求婚",
+    "topic": "感情",
+    "text": "他会点头吗我说的是求婚这件事",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/订花求婚/1",
+    "family": "订花求婚",
+    "topic": "感情",
+    "text": "她会答应结婚吗婚礼想放春天来得及吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/舞伴重逢/0",
+    "family": "舞伴重逢",
+    "topic": "感情",
+    "text": "舞伴上月回来过我现在只问我俩还有没有感情",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/舞伴重逢/1",
+    "family": "舞伴重逢",
+    "topic": "感情",
+    "text": "我和旧舞伴能再交往吗他还会留在本地吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/录音棚回话/0",
+    "family": "录音棚回话",
+    "topic": "外部",
+    "text": "昨天催过一次还是等棚主一个回复",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/录音棚回话/1",
+    "family": "录音棚回话",
+    "topic": "外部",
+    "text": "录音棚的人回我吗灯光组那边会回吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/船厂样品/0",
+    "family": "船厂样品",
+    "topic": "外部",
+    "text": "邮包到了再说验收我现在问样品能不能寄到",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/船厂样品/1",
+    "family": "船厂样品",
+    "topic": "外部",
+    "text": "样品能寄到吗收到以后船厂肯买吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/夜课论文/0",
+    "family": "夜课论文",
+    "topic": "学业",
+    "text": "我要问那门夜课的论文能否及格分数线能过就行",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/夜课论文/1",
+    "family": "夜课论文",
+    "topic": "学业",
+    "text": "论文能过吗我还想知道奖学金有没戏",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/双语证书/0",
+    "family": "双语证书",
+    "topic": "学业",
+    "text": "跟同组队员合交一份口述稿问那份能否过审",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/双语证书/1",
+    "family": "双语证书",
+    "topic": "学业",
+    "text": "德语证书会发给我吗意语那张也能领到吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/兔子认门/0",
+    "family": "兔子认门",
+    "topic": "子女",
+    "text": "是不是自己能摸回笼子说的就是这兔子认不认门",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/兔子认门/1",
+    "family": "兔子认门",
+    "topic": "子女",
+    "text": "灰兔会认门吗白兔会不会",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/孩子夏令营/0",
+    "family": "孩子夏令营",
+    "topic": "子女",
+    "text": "两孩子同演一出影戏问节目进不进闭营晚会",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/孩子夏令营/1",
+    "family": "孩子夏令营",
+    "topic": "子女",
+    "text": "孩子能留到闭营吗他上台会怯场吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/石印刀/0",
+    "family": "石印刀",
+    "topic": "失物",
+    "text": "刻刀能寻见吗找得到就行",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/石印刀/1",
+    "family": "石印刀",
+    "topic": "失物",
+    "text": "丢的印刀能找见吗那方石章呢",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/泳帽寄存/0",
+    "family": "泳帽寄存",
+    "topic": "失物",
+    "text": "帽子在不在先不提就问能取回泳镜吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/泳帽寄存/1",
+    "family": "泳帽寄存",
+    "topic": "失物",
+    "text": "泳帽取回来吗拿回来时还完好吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/茶砖赊账/0",
+    "family": "茶砖赊账",
+    "topic": "钱财",
+    "text": "分两次搬的茶砖是一笔账问总款收不收得齐",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/茶砖赊账/1",
+    "family": "茶砖赊账",
+    "topic": "钱财",
+    "text": "茶砖款能收齐吗收齐以后还有新单吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/货架转手/0",
+    "family": "货架转手",
+    "topic": "钱财",
+    "text": "架子卖得出去吗能找到接手人吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/货架转手/1",
+    "family": "货架转手",
+    "topic": "钱财",
+    "text": "东面那排架子能卖掉吗西面那排又如何",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/客房领班/0",
+    "family": "客房领班",
+    "topic": "工作",
+    "text": "岗位叫领班还是组长都指同一席这次有我吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/客房领班/1",
+    "family": "客房领班",
+    "topic": "工作",
+    "text": "我能当上领班吗同屋也会升吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/壁纸纠纷/0",
+    "family": "壁纸纠纷",
+    "topic": "工作",
+    "text": "不问何时宣判只问这起壁纸纠纷赢不赢",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/壁纸纠纷/1",
+    "family": "壁纸纠纷",
+    "topic": "工作",
+    "text": "官司有利于我吗判下来对方肯按期履行吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/轮渡杯桥牌/0",
+    "family": "轮渡杯桥牌",
+    "topic": "同辈",
+    "text": "我们两家搭一对参赛就问这对能不能出线",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/轮渡杯桥牌/1",
+    "family": "轮渡杯桥牌",
+    "topic": "同辈",
+    "text": "我跟姐姐各打各的单人赛我们分别能出线吗",
+    "multi": true,
+    "rel": "independent"
+  },
+  {
+    "id": "training/晨练竹笛/0",
+    "family": "晨练竹笛",
+    "topic": "同辈",
+    "text": "谁先吹不是问题我只想知道合奏能否合上拍",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "training/晨练竹笛/1",
+    "family": "晨练竹笛",
+    "topic": "同辈",
+    "text": "合奏能合拍吗还有排练室能不能续租",
+    "multi": true,
+    "rel": "independent"
+  }
+]

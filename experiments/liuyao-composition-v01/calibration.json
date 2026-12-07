@@ -1,0 +1,962 @@
+[
+  {
+    "id": "calibration/听写外号/0",
+    "family": "听写外号",
+    "topic": "自己",
+    "text": "我说的速记就是把听到的绰号全写下能写全不",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/听写外号/1",
+    "family": "听写外号",
+    "topic": "自己",
+    "text": "给我的两份名单一个绰号一个地名分别记不记得全",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/听写外号/2",
+    "family": "听写外号",
+    "topic": "自己",
+    "text": "我的笔记会漏字吗交上去班长认得出笔迹吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/听写外号/3",
+    "family": "听写外号",
+    "topic": "自己",
+    "text": "假定能记全只看笔迹能不能辨认",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/编织收针/0",
+    "family": "编织收针",
+    "topic": "自己",
+    "text": "这条围巾能收针吗我担心的是最后一行织不完",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/编织收针/1",
+    "family": "编织收针",
+    "topic": "自己",
+    "text": "围巾和披肩分两件哪件我能织完各看一下",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/编织收针/2",
+    "family": "编织收针",
+    "topic": "自己",
+    "text": "能织完吗成品戴着会扎吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/编织收针/3",
+    "family": "编织收针",
+    "topic": "自己",
+    "text": "针借到了我的围巾能收得住边么",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/练习停表/0",
+    "family": "练习停表",
+    "topic": "自己",
+    "text": "能停在整点就叫我按准问我这下手准不准",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/练习停表/1",
+    "family": "练习停表",
+    "topic": "自己",
+    "text": "左手按秒表右手按计数器各自准不准",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/练习停表/2",
+    "family": "练习停表",
+    "topic": "自己",
+    "text": "按得准吗教练会采纳我的记录吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/练习停表/3",
+    "family": "练习停表",
+    "topic": "自己",
+    "text": "教练提过秒表我只占自己手上准头",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/海岬接力巴/0",
+    "family": "海岬接力巴",
+    "topic": "出行",
+    "text": "海岬短驳赶得上吗说的就是我能不能坐上它",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/海岬接力巴/1",
+    "family": "海岬接力巴",
+    "topic": "出行",
+    "text": "清早那班我赶得上吗正午那班朋友赶得上吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/海岬接力巴/2",
+    "family": "海岬接力巴",
+    "topic": "出行",
+    "text": "赶得及短驳吗上去以后还能到赶海点吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/海岬接力巴/3",
+    "family": "海岬接力巴",
+    "topic": "出行",
+    "text": "两团等的是同一辆短驳车它会来吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/冰河栈道/0",
+    "family": "冰河栈道",
+    "topic": "出行",
+    "text": "冰河栈道能否恢复通行也就是游客能走过去么",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/冰河栈道/1",
+    "family": "冰河栈道",
+    "topic": "出行",
+    "text": "上游木道和下游铁梯各开放不开放",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/冰河栈道/2",
+    "family": "冰河栈道",
+    "topic": "出行",
+    "text": "栈道会开放吗到入口还要排一小时吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/冰河栈道/3",
+    "family": "冰河栈道",
+    "topic": "出行",
+    "text": "不管排队只想知道栈道对外开放否",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/古城行李车/0",
+    "family": "古城行李车",
+    "topic": "出行",
+    "text": "问的是运箱子的车能不能如约出现有人来运吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/古城行李车/1",
+    "family": "古城行李车",
+    "topic": "出行",
+    "text": "北客栈的托运车准点来吗南客栈那辆也来吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/古城行李车/2",
+    "family": "古城行李车",
+    "topic": "出行",
+    "text": "车会来运吗箱子今晚能放进房吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/古城行李车/3",
+    "family": "古城行李车",
+    "topic": "出行",
+    "text": "拼单的三件行李共用那辆车会来吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/山居订婚/0",
+    "family": "山居订婚",
+    "topic": "感情",
+    "text": "把婚事定下和两家点头在这里说的是订婚能成吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/山居订婚/1",
+    "family": "山居订婚",
+    "topic": "感情",
+    "text": "兄长的订婚说得成吗堂妹那桩又能定吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/山居订婚/2",
+    "family": "山居订婚",
+    "topic": "感情",
+    "text": "婚能订成吗老宅能拿来办席吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/山居订婚/3",
+    "family": "山居订婚",
+    "topic": "感情",
+    "text": "来客多少不问只问订婚这一桩",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/同城复合/0",
+    "family": "同城复合",
+    "topic": "感情",
+    "text": "重新做恋人还有望吗我说的重新开始就是复合",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/同城复合/1",
+    "family": "同城复合",
+    "topic": "感情",
+    "text": "阿遥跟前任能复合吗阿辛和他的前任呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/同城复合/2",
+    "family": "同城复合",
+    "topic": "感情",
+    "text": "我们能复合吗他愿意搬过来吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/同城复合/3",
+    "family": "同城复合",
+    "topic": "感情",
+    "text": "若他愿搬家我只问还能复合吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/婚纱归还/0",
+    "family": "婚纱归还",
+    "topic": "感情",
+    "text": "礼服会按期还给我吗我等的是那件婚纱归还",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/婚纱归还/1",
+    "family": "婚纱归还",
+    "topic": "感情",
+    "text": "我的礼服能还吗她另借的头纱也能还吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/婚纱归还/2",
+    "family": "婚纱归还",
+    "topic": "感情",
+    "text": "礼服能按期还吗还时还合身吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/婚纱归还/3",
+    "family": "婚纱归还",
+    "topic": "感情",
+    "text": "假设能退回来我只想知道尺寸",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/纸浆师傅/0",
+    "family": "纸浆师傅",
+    "topic": "外部",
+    "text": "我等的回音就是纸浆师傅的答复这回能等到吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/纸浆师傅/1",
+    "family": "纸浆师傅",
+    "topic": "外部",
+    "text": "纸浆师傅会回话吗颜料铺子会回吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/纸浆师傅/2",
+    "family": "纸浆师傅",
+    "topic": "外部",
+    "text": "会回消息吗然后他愿意替我赶工吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/纸浆师傅/3",
+    "family": "纸浆师傅",
+    "topic": "外部",
+    "text": "能不能赶工以后再说能给个答复吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/旧戏借景/0",
+    "family": "旧戏借景",
+    "topic": "外部",
+    "text": "后台说的批准是答应借景布这次同意借吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/旧戏借景/1",
+    "family": "旧戏借景",
+    "topic": "外部",
+    "text": "灯架借得到吗另一团的景布借得到吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/旧戏借景/2",
+    "family": "旧戏借景",
+    "topic": "外部",
+    "text": "景布能借来吗团里肯派人搭吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/旧戏借景/3",
+    "family": "旧戏借景",
+    "topic": "外部",
+    "text": "我只借一整套布景团里会借吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/旅舍回函/0",
+    "family": "旅舍回函",
+    "topic": "外部",
+    "text": "会收到旅舍的书面回复吗回函这件事有信吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/旅舍回函/1",
+    "family": "旅舍回函",
+    "topic": "外部",
+    "text": "桥头旅舍回函吗谷口旅舍回函吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/旅舍回函/2",
+    "family": "旅舍回函",
+    "topic": "外部",
+    "text": "回复会来吗回复里肯减订金吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/旅舍回函/3",
+    "family": "旅舍回函",
+    "topic": "外部",
+    "text": "给两位住客写的是一封共同回函能收到吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/昆曲手抄谱/0",
+    "family": "昆曲手抄谱",
+    "topic": "学业",
+    "text": "这本手抄谱能入库吗我问的是校方收不收录",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/昆曲手抄谱/1",
+    "family": "昆曲手抄谱",
+    "topic": "学业",
+    "text": "我的工尺谱会入库吗同门的锣鼓经也入库吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/昆曲手抄谱/2",
+    "family": "昆曲手抄谱",
+    "topic": "学业",
+    "text": "我的谱能入库吗校方会给我署名吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/昆曲手抄谱/3",
+    "family": "昆曲手抄谱",
+    "topic": "学业",
+    "text": "署名不在这次问题里谱本能收录吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/短训补录/0",
+    "family": "短训补录",
+    "topic": "学业",
+    "text": "我在候补册能补进去吗也就是最后能不能有我一席",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/短训补录/1",
+    "family": "短训补录",
+    "topic": "学业",
+    "text": "我能补进短训班吗阿思能补进另一个班吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/短训补录/2",
+    "family": "短训补录",
+    "topic": "学业",
+    "text": "能补录吗学校报销路费吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/短训补录/3",
+    "family": "短训补录",
+    "topic": "学业",
+    "text": "兄妹共报一组短训会收这组吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/口述档案/0",
+    "family": "口述档案",
+    "topic": "学业",
+    "text": "口述访谈能过审吗档案室肯接收这份访谈吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/口述档案/1",
+    "family": "口述档案",
+    "topic": "学业",
+    "text": "渔民那份访谈和船工那份都会被收吗请分着说",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/口述档案/2",
+    "family": "口述档案",
+    "topic": "学业",
+    "text": "访谈能过审吗录音还能公开吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/口述档案/3",
+    "family": "口述档案",
+    "topic": "学业",
+    "text": "若档案室接收我只问录音能不能公开",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/小狗过桩/0",
+    "family": "小狗过桩",
+    "topic": "子女",
+    "text": "问幼犬能不能一气过桩也就是会不会中途跑开",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/小狗过桩/1",
+    "family": "小狗过桩",
+    "topic": "子女",
+    "text": "花狗和黄狗各能过完这一排桩吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/小狗过桩/2",
+    "family": "小狗过桩",
+    "topic": "子女",
+    "text": "花狗能过桩吗中场休息肯回笼吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/小狗过桩/3",
+    "family": "小狗过桩",
+    "topic": "子女",
+    "text": "两只配合做一项过桩表演能完成吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/孩子得奖/0",
+    "family": "孩子得奖",
+    "topic": "子女",
+    "text": "少年组优胜就是那座奖杯我家孩子有望捧杯吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/孩子得奖/1",
+    "family": "孩子得奖",
+    "topic": "子女",
+    "text": "大孩子的作文能得奖吗小孩子的画有没有奖",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/孩子得奖/2",
+    "family": "孩子得奖",
+    "topic": "子女",
+    "text": "作文有奖吗之后能登上校刊吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/孩子得奖/3",
+    "family": "孩子得奖",
+    "topic": "子女",
+    "text": "既然已经登刊我只问能拿奖吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/幼鸟归架/0",
+    "family": "幼鸟归架",
+    "topic": "子女",
+    "text": "我只问放飞那只会否归架就是回到原来的架子",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/幼鸟归架/1",
+    "family": "幼鸟归架",
+    "topic": "子女",
+    "text": "原先两只分架放飞会不会分别归架",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/幼鸟归架/2",
+    "family": "幼鸟归架",
+    "topic": "子女",
+    "text": "那只鸟能归架吗回去后还肯开口鸣叫吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/幼鸟归架/3",
+    "family": "幼鸟归架",
+    "topic": "子女",
+    "text": "归来早晚我不占问的只是回不回",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/马具牌/0",
+    "family": "马具牌",
+    "topic": "失物",
+    "text": "号码牌有着落吗还能寻到那枚马具牌吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/马具牌/1",
+    "family": "马具牌",
+    "topic": "失物",
+    "text": "号码牌能寻到吗背带扣另一个东西能寻到吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/马具牌/2",
+    "family": "马具牌",
+    "topic": "失物",
+    "text": "能找到牌吗上面的编号还能辨认吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/马具牌/3",
+    "family": "马具牌",
+    "topic": "失物",
+    "text": "有编号也先放着就问牌能否追回",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/陶笛袋/0",
+    "family": "陶笛袋",
+    "topic": "失物",
+    "text": "陶笛的袋子会回到我手里吗我是问袋子能否寻回",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/陶笛袋/1",
+    "family": "陶笛袋",
+    "topic": "失物",
+    "text": "布袋找得回来吗里头的调音卡也能找到吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/陶笛袋/2",
+    "family": "陶笛袋",
+    "topic": "失物",
+    "text": "袋子会找回吗能赶在演出前到手吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/陶笛袋/3",
+    "family": "陶笛袋",
+    "topic": "失物",
+    "text": "假设找回得太晚只占袋子是否破损",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/校船执照/0",
+    "family": "校船执照",
+    "topic": "失物",
+    "text": "那本执照还能找出来吗问的是找着原本",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/校船执照/1",
+    "family": "校船执照",
+    "topic": "失物",
+    "text": "驾船执照能找回吗另外一张训练证也能吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/校船执照/2",
+    "family": "校船执照",
+    "topic": "失物",
+    "text": "原本找得着吗补办费能退吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/校船执照/3",
+    "family": "校船执照",
+    "topic": "失物",
+    "text": "新证已经办了我还想知道原本能不能找着",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/马场垫款/0",
+    "family": "马场垫款",
+    "topic": "钱财",
+    "text": "我能要回马料钱吗这是问垫付的那笔能否回笼",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/马场垫款/1",
+    "family": "马场垫款",
+    "topic": "钱财",
+    "text": "马料垫款回得来吗拖车费另记那笔呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/马场垫款/2",
+    "family": "马场垫款",
+    "topic": "钱财",
+    "text": "垫款能要回吗以后还肯赊我马料吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/马场垫款/3",
+    "family": "马场垫款",
+    "topic": "钱财",
+    "text": "两车草只开一张单就问这单能否清账",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/修钟分账/0",
+    "family": "修钟分账",
+    "topic": "钱财",
+    "text": "约定的修钟报酬能收齐吗师傅会不会把那笔分成结清",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/修钟分账/1",
+    "family": "修钟分账",
+    "topic": "钱财",
+    "text": "这口钟的分成能收吗隔壁座钟那份也想问",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/修钟分账/2",
+    "family": "修钟分账",
+    "topic": "钱财",
+    "text": "分成收得到吗明年还会接着分给我吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/修钟分账/3",
+    "family": "修钟分账",
+    "topic": "钱财",
+    "text": "假设明年各做各的这回的分成能收吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/藏书交易/0",
+    "family": "藏书交易",
+    "topic": "钱财",
+    "text": "有无藏家买这套旧书也就是这次能否成交",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/藏书交易/1",
+    "family": "藏书交易",
+    "topic": "钱财",
+    "text": "地方志那箱能卖吗旧诗抄那箱呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/藏书交易/2",
+    "family": "藏书交易",
+    "topic": "钱财",
+    "text": "旧书能卖掉吗买家同意先付款吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/藏书交易/3",
+    "family": "藏书交易",
+    "topic": "钱财",
+    "text": "三册合售一个价能成交吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/架灯晋级/0",
+    "family": "架灯晋级",
+    "topic": "工作",
+    "text": "我能升灯光指导吗问的就是这个指导位置",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/架灯晋级/1",
+    "family": "架灯晋级",
+    "topic": "工作",
+    "text": "我能升灯光指导吗音响那边的同事能升吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/架灯晋级/2",
+    "family": "架灯晋级",
+    "topic": "工作",
+    "text": "能升上去吗之后还让我带原组吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/架灯晋级/3",
+    "family": "架灯晋级",
+    "topic": "工作",
+    "text": "升后薪水不在问题里就问职务",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/缝纫厂索赔/0",
+    "family": "缝纫厂索赔",
+    "topic": "工作",
+    "text": "工厂的索赔案能获支持吗法院会支持我们吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/缝纫厂索赔/1",
+    "family": "缝纫厂索赔",
+    "topic": "工作",
+    "text": "布料索赔和机器索赔的胜负我各想知道",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/缝纫厂索赔/2",
+    "family": "缝纫厂索赔",
+    "topic": "工作",
+    "text": "索赔能赢吗执行的钱来得及发工资吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/缝纫厂索赔/3",
+    "family": "缝纫厂索赔",
+    "topic": "工作",
+    "text": "只问若赢了能不能拿到赔偿",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/翻译轮岗/0",
+    "family": "翻译轮岗",
+    "topic": "工作",
+    "text": "转做审校那件事能批吗我能当审校吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/翻译轮岗/1",
+    "family": "翻译轮岗",
+    "topic": "工作",
+    "text": "我转审校成不成小周申请外派成不成",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/翻译轮岗/2",
+    "family": "翻译轮岗",
+    "topic": "工作",
+    "text": "审校申请能批吗能保留轮休吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/翻译轮岗/3",
+    "family": "翻译轮岗",
+    "topic": "工作",
+    "text": "一组共同提交的交接申请能过吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/飞镖团体/0",
+    "family": "飞镖团体",
+    "topic": "同辈",
+    "text": "我们合组的队能进八强吗说的就是闯过这一轮",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/飞镖团体/1",
+    "family": "飞镖团体",
+    "topic": "同辈",
+    "text": "青组能进八强吗红组能进八强吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/飞镖团体/2",
+    "family": "飞镖团体",
+    "topic": "同辈",
+    "text": "我们能进八强吗个人单项我还能入围吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/飞镖团体/3",
+    "family": "飞镖团体",
+    "topic": "同辈",
+    "text": "个人名次放下这次只问团体成绩",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/口琴独奏/0",
+    "family": "口琴独奏",
+    "topic": "同辈",
+    "text": "阿启这段独奏能被选中吗能进音乐会名单吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/口琴独奏/1",
+    "family": "口琴独奏",
+    "topic": "同辈",
+    "text": "阿启的独奏能入选吗同学小图的重奏呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/口琴独奏/2",
+    "family": "口琴独奏",
+    "topic": "同辈",
+    "text": "独奏能入选吗演出车费会有人出吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/口琴独奏/3",
+    "family": "口琴独奏",
+    "topic": "同辈",
+    "text": "二人共奏一曲问这个曲目选得上吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "calibration/朋友借架子/0",
+    "family": "朋友借架子",
+    "topic": "同辈",
+    "text": "小吴肯借我三脚架吗我说的是借架这事能否成",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "calibration/朋友借架子/1",
+    "family": "朋友借架子",
+    "topic": "同辈",
+    "text": "小吴那架肯借吗小迟那架也肯借吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "calibration/朋友借架子/2",
+    "family": "朋友借架子",
+    "topic": "同辈",
+    "text": "肯借架子吗还愿意亲自送过来吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "calibration/朋友借架子/3",
+    "family": "朋友借架子",
+    "topic": "同辈",
+    "text": "我只借两人共用的一架他们肯不肯借",
+    "multi": false,
+    "rel": "single"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "id": "evaluation/盲摸印纹/0",
+    "family": "盲摸印纹",
+    "topic": "自己",
+    "text": "指尖摸到能认出是哪枚印我就算过关。这一关过得了吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/盲摸印纹/1",
+    "family": "盲摸印纹",
+    "topic": "自己",
+    "text": "两枚都蒙住字让我摸杉叶那枚我认得出来么鱼鳞纹那枚呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/盲摸印纹/2",
+    "family": "盲摸印纹",
+    "topic": "自己",
+    "text": "我摸得出花纹吗认完以后还能说准它是哪年的不",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/盲摸印纹/3",
+    "family": "盲摸印纹",
+    "topic": "自己",
+    "text": "师傅在旁边看我不问他给几分只占我手指认不认得出",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/仰泳触壁/0",
+    "family": "仰泳触壁",
+    "topic": "自己",
+    "text": "还差最后一下。手能碰壁不？能把这一趟游到头不？终点就是那堵墙",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/仰泳触壁/1",
+    "family": "仰泳触壁",
+    "topic": "自己",
+    "text": "大池要触壁短池也要触壁两趟我各做得到吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/仰泳触壁/2",
+    "family": "仰泳触壁",
+    "topic": "自己",
+    "text": "墙我碰得到吗翻身那一刻会不会乱掉节奏",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/仰泳触壁/3",
+    "family": "仰泳触壁",
+    "topic": "自己",
+    "text": "如果能一直仰着游我只想知道到头手能否碰壁",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/茶筅打沫/0",
+    "family": "茶筅打沫",
+    "topic": "自己",
+    "text": "细得看不见大泡才叫打好了这碗沫我能打到那样么",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/茶筅打沫/1",
+    "family": "茶筅打沫",
+    "topic": "自己",
+    "text": "抹茶这碗我打得匀么换焙茶那碗我又打得匀么",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/茶筅打沫/2",
+    "family": "茶筅打沫",
+    "topic": "自己",
+    "text": "泡沫我打得够细吗等客人进来还能撑着不塌吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/茶筅打沫/3",
+    "family": "茶筅打沫",
+    "topic": "自己",
+    "text": "碗边裂不裂不打听光看我这手能打匀吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/峭壁检修梯/0",
+    "family": "峭壁检修梯",
+    "topic": "出行",
+    "text": "问管理员说的放行：能走那段铁梯就叫放行。周末给不给走",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/峭壁检修梯/1",
+    "family": "峭壁检修梯",
+    "topic": "出行",
+    "text": "去崖顶那架梯子周末封不封下崖湾那架也请看一眼",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/峭壁检修梯/2",
+    "family": "峭壁检修梯",
+    "topic": "出行",
+    "text": "梯子让走么上去以后接得上运矿车么",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/峭壁检修梯/3",
+    "family": "峭壁检修梯",
+    "topic": "出行",
+    "text": "我们六个人只等同一个栅门开这一趟放得进去吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/凌晨米市快船/0",
+    "family": "凌晨米市快船",
+    "topic": "出行",
+    "text": "我能在收缆前上船吗米市早船我赶得上吗同一趟",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/凌晨米市快船/1",
+    "family": "凌晨米市快船",
+    "topic": "出行",
+    "text": "小刘赶得上米市头班不我从另一头跑过去能赶上不",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/凌晨米市快船/2",
+    "family": "凌晨米市快船",
+    "topic": "出行",
+    "text": "我赶得及船吗到米市还买得到那一袋新米吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/凌晨米市快船/3",
+    "family": "凌晨米市快船",
+    "topic": "出行",
+    "text": "要是船没误点单问我赶不赶得及",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/山腰寄包柜/0",
+    "family": "山腰寄包柜",
+    "topic": "出行",
+    "text": "箱子塞进柜子后能扣牢么说的就是柜门关不关得上",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/山腰寄包柜/1",
+    "family": "山腰寄包柜",
+    "topic": "出行",
+    "text": "我的大箱进得了寄包柜吗她的画筒能另外寄上吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/山腰寄包柜/2",
+    "family": "山腰寄包柜",
+    "topic": "出行",
+    "text": "能寄进柜里吗回程能在柜台下班前取出来不",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/山腰寄包柜/3",
+    "family": "山腰寄包柜",
+    "topic": "出行",
+    "text": "两件已经捆一包就问这整包能不能寄",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/写信和好/0",
+    "family": "写信和好",
+    "topic": "感情",
+    "text": "他还肯跟我重新在一起吗？重新在一起就是说和好，不另问见面的日子",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/写信和好/1",
+    "family": "写信和好",
+    "topic": "感情",
+    "text": "我跟小程还能和好吗我妹和她前男友那一对呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/写信和好/2",
+    "family": "写信和好",
+    "topic": "感情",
+    "text": "我俩和好有戏吗若成了他会主动告诉家里吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/写信和好/3",
+    "family": "写信和好",
+    "topic": "感情",
+    "text": "前任昨晚发信是缘由。我想问的只有这段关系还续不续得上",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/纪念戒改圈/0",
+    "family": "纪念戒改圈",
+    "topic": "感情",
+    "text": "我们那对旧戒能赶上周年再戴上吗改到可戴来不来得及",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/纪念戒改圈/1",
+    "family": "纪念戒改圈",
+    "topic": "感情",
+    "text": "我的戒指来得及改吗爱人另交的那一枚来得及吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/纪念戒改圈/2",
+    "family": "纪念戒改圈",
+    "topic": "感情",
+    "text": "改圈来得及吗内侧的原刻字保得住吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/纪念戒改圈/3",
+    "family": "纪念戒改圈",
+    "topic": "感情",
+    "text": "周年是哪天店里知道了我只问字还能不能留住",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/双方见证人/0",
+    "family": "双方见证人",
+    "topic": "感情",
+    "text": "说好证婚的那位肯到场不？我想知道她能不能来作见证",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/双方见证人/1",
+    "family": "双方见证人",
+    "topic": "感情",
+    "text": "女方邀的阿姨肯出席吗男方邀的老师也能到吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/双方见证人/2",
+    "family": "双方见证人",
+    "topic": "感情",
+    "text": "证婚人会到场吗她在场还肯给我们念那封信吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/双方见证人/3",
+    "family": "双方见证人",
+    "topic": "感情",
+    "text": "两家联合请的只有一位证婚人她会出席吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/窑主回样/0",
+    "family": "窑主回样",
+    "topic": "外部",
+    "text": "窑主会不会把试色结果告诉我？电话或纸条都算我只等这个答复",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/窑主回样/1",
+    "family": "窑主回样",
+    "topic": "外部",
+    "text": "山窑的人会告诉我结果吗河窑的人会不会",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/窑主回样/2",
+    "family": "窑主回样",
+    "topic": "外部",
+    "text": "窑主回不回话样砖他另寄不寄",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/窑主回样/3",
+    "family": "窑主回样",
+    "topic": "外部",
+    "text": "要是已经烧坏了也只想知道他肯不肯把结果说一声",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/桥梁测绘邀约/0",
+    "family": "桥梁测绘邀约",
+    "topic": "外部",
+    "text": "测绘队说的应邀就是接这份勘测单这单他们接不接",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/桥梁测绘邀约/1",
+    "family": "桥梁测绘邀约",
+    "topic": "外部",
+    "text": "东桥找的队肯接吗西桥那一队愿不愿意",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/桥梁测绘邀约/2",
+    "family": "桥梁测绘邀约",
+    "topic": "外部",
+    "text": "队里肯接吗能赶在涨水前给图吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/桥梁测绘邀约/3",
+    "family": "桥梁测绘邀约",
+    "topic": "外部",
+    "text": "同一个勘测项目两村共请他们会应下吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/票友会回电/0",
+    "family": "票友会回电",
+    "topic": "外部",
+    "text": "我等的不是票只等会长回电话我拨出去那通有无回音",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/票友会回电/1",
+    "family": "票友会回电",
+    "topic": "外部",
+    "text": "老马会给我回电么换成副会长老白他会回不",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/票友会回电/2",
+    "family": "票友会回电",
+    "topic": "外部",
+    "text": "会长肯回电话吗他手里还有能给我的票吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/票友会回电/3",
+    "family": "票友会回电",
+    "topic": "外部",
+    "text": "电话能接通我才有法说票。今天就问那通电话",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/群星图誊本/0",
+    "family": "群星图誊本",
+    "topic": "学业",
+    "text": "老师那句收入图册就是采用这页。我誊的这张能上吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/群星图誊本/1",
+    "family": "群星图誊本",
+    "topic": "学业",
+    "text": "冬季星图能上册吗夏季那张是否也上",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/群星图誊本/2",
+    "family": "群星图誊本",
+    "topic": "学业",
+    "text": "冬季那页收不收？图注能不能用我自己的署名",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/群星图誊本/3",
+    "family": "群星图誊本",
+    "topic": "学业",
+    "text": "四个同学合画一张星图我问这一张会不会选用",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/田野学时/0",
+    "family": "田野学时",
+    "topic": "学业",
+    "text": "把这周田野调查记进学分表成不成就是承不承认这几天",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/田野学时/1",
+    "family": "田野学时",
+    "topic": "学业",
+    "text": "河床调查这几天给学时吗山坡调查那几天也给么",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/田野学时/2",
+    "family": "田野学时",
+    "topic": "学业",
+    "text": "调查算学时吗请的课堂假还用补吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/田野学时/3",
+    "family": "田野学时",
+    "topic": "学业",
+    "text": "报告谁签字我已经清楚只问学时记不记得上",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/宿舍调配/0",
+    "family": "宿舍调配",
+    "topic": "学业",
+    "text": "调到松舍能不能办成？名单上会不会把我放到松舍",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/宿舍调配/1",
+    "family": "宿舍调配",
+    "topic": "学业",
+    "text": "我调松舍有戏吗阿梓调竹舍有戏吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/宿舍调配/2",
+    "family": "宿舍调配",
+    "topic": "学业",
+    "text": "我能调去松舍吗原先交的住宿差价会退给我吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/宿舍调配/3",
+    "family": "宿舍调配",
+    "topic": "学业",
+    "text": "若必须补差价我也同意单问能否调成",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/小马过水沟/0",
+    "family": "小马过水沟",
+    "topic": "子女",
+    "text": "小马能迈过去吗四蹄都到对面就算过了它做得到不",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/小马过水沟/1",
+    "family": "小马过水沟",
+    "topic": "子女",
+    "text": "栗色马能过沟吗白鼻梁那匹过得去吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/小马过水沟/2",
+    "family": "小马过水沟",
+    "topic": "子女",
+    "text": "马能跨沟吗跨过去之后还肯等牵绳吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/小马过水沟/3",
+    "family": "小马过水沟",
+    "topic": "子女",
+    "text": "别算另一匹跑多快只看这匹过沟",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/纸船比赛/0",
+    "family": "纸船比赛",
+    "topic": "子女",
+    "text": "娃放的小纸船能漂到旗子那儿吗终点那面旗到得了不",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/纸船比赛/1",
+    "family": "纸船比赛",
+    "topic": "子女",
+    "text": "姐姐折的纸船到得了红旗吗弟弟那只能到吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/纸船比赛/2",
+    "family": "纸船比赛",
+    "topic": "子女",
+    "text": "娃的船漂得到终点吗裁判会给它造型奖吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/纸船比赛/3",
+    "family": "纸船比赛",
+    "topic": "子女",
+    "text": "他俩一起叠了一条纸船我问这条能漂到旗子吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/猫用饮水器/0",
+    "family": "猫用饮水器",
+    "topic": "子女",
+    "text": "猫会从新水器喝吗肯碰这个水嘴我就说它会用了",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/猫用饮水器/1",
+    "family": "猫用饮水器",
+    "topic": "子女",
+    "text": "狸花会从水嘴喝吗旁边那只奶牛猫呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/猫用饮水器/2",
+    "family": "猫用饮水器",
+    "topic": "子女",
+    "text": "猫会学会喝吗学会以后还会去扒水盆吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/猫用饮水器/3",
+    "family": "猫用饮水器",
+    "topic": "子女",
+    "text": "只占两猫共用的这个饮水器今晚会不会正常出水",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/石阶挂坠/0",
+    "family": "石阶挂坠",
+    "topic": "失物",
+    "text": "还找得到那颗玻璃坠吗？我的意思是它还能回我手中吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/石阶挂坠/1",
+    "family": "石阶挂坠",
+    "topic": "失物",
+    "text": "绿玻璃坠找得回么同串的黄铜铃找不找得回",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/石阶挂坠/2",
+    "family": "石阶挂坠",
+    "topic": "失物",
+    "text": "玻璃坠能找回来吗回来时穿绳的孔还完整吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/石阶挂坠/3",
+    "family": "石阶挂坠",
+    "topic": "失物",
+    "text": "是谁扫走的不占我只想知道坠子有无下落",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/老影院底片/0",
+    "family": "老影院底片",
+    "topic": "失物",
+    "text": "暗袋里的那卷还能追回吗找原底片就是问找这卷",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/老影院底片/1",
+    "family": "老影院底片",
+    "topic": "失物",
+    "text": "广告底片有下落吗剧情照那一卷能不能也找到",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/老影院底片/2",
+    "family": "老影院底片",
+    "topic": "失物",
+    "text": "底片追得回来吗冲洗以后还能见到影像么",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/老影院底片/3",
+    "family": "老影院底片",
+    "topic": "失物",
+    "text": "能追到的话只想问胶片有没有曝光",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/刻字量尺/0",
+    "family": "刻字量尺",
+    "topic": "失物",
+    "text": "卷尺能不能物归原主说的是刻我名字的那只还找不找得着",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/刻字量尺/1",
+    "family": "刻字量尺",
+    "topic": "失物",
+    "text": "我的量尺能找回么我爸留在那里的水平仪也能找回么",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/刻字量尺/2",
+    "family": "刻字量尺",
+    "topic": "失物",
+    "text": "尺子能回来吗刻上去的两行字还能认吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/刻字量尺/3",
+    "family": "刻字量尺",
+    "topic": "失物",
+    "text": "单找收着两把尺的那个皮套套子能回来吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/修伞寄售/0",
+    "family": "修伞寄售",
+    "topic": "钱财",
+    "text": "有人愿掏钱拿走我的修复伞吗？问的就是能不能卖出",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/修伞寄售/1",
+    "family": "修伞寄售",
+    "topic": "钱财",
+    "text": "方格伞能成交吗绢面伞另外有人买吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/修伞寄售/2",
+    "family": "修伞寄售",
+    "topic": "钱财",
+    "text": "伞卖得掉吗寄售店还肯免收这回的手续费吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/修伞寄售/3",
+    "family": "修伞寄售",
+    "topic": "钱财",
+    "text": "三把绑一份不拆卖这一份能否出手",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/旧纸箱押金/0",
+    "family": "旧纸箱押金",
+    "topic": "钱财",
+    "text": "一车箱子一张押单，那钱给不给退，能要回来吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/旧纸箱押金/1",
+    "family": "旧纸箱押金",
+    "topic": "钱财",
+    "text": "纸箱的押金能退吗木托盘的押金另算退不退",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/旧纸箱押金/2",
+    "family": "旧纸箱押金",
+    "topic": "钱财",
+    "text": "这笔押金能退吗非要我再跑一趟才给么",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/旧纸箱押金/3",
+    "family": "旧纸箱押金",
+    "topic": "钱财",
+    "text": "先当木托盘不退我就问纸箱那笔",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/季末手工皂/0",
+    "family": "季末手工皂",
+    "topic": "钱财",
+    "text": "小店这季能收支相抵吗我讲的保本就是账上不亏",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/季末手工皂/1",
+    "family": "季末手工皂",
+    "topic": "钱财",
+    "text": "海盐皂这个摊能保本吗山茶皂那一摊呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/季末手工皂/2",
+    "family": "季末手工皂",
+    "topic": "钱财",
+    "text": "能保本吗到了换季还留得住门口那块摊位吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/季末手工皂/3",
+    "family": "季末手工皂",
+    "topic": "钱财",
+    "text": "两个摊合过账我只看一张总账会不会亏",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/漆工聘任/0",
+    "family": "漆工聘任",
+    "topic": "工作",
+    "text": "修复馆会聘我吗问我上不上那张正式漆工名单",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/漆工聘任/1",
+    "family": "漆工聘任",
+    "topic": "工作",
+    "text": "修复馆会聘阿杏吗同一批的阿浦会不会获聘",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/漆工聘任/2",
+    "family": "漆工聘任",
+    "topic": "工作",
+    "text": "馆里聘我吗还能安排我跟着原先的师傅吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/漆工聘任/3",
+    "family": "漆工聘任",
+    "topic": "工作",
+    "text": "面试已经过了我只占书面聘任下不下来",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/河堤用地仲裁/0",
+    "family": "河堤用地仲裁",
+    "topic": "工作",
+    "text": "堤脚那块地的裁决会支持村里吗？问村里赢不赢这一案",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/河堤用地仲裁/1",
+    "family": "河堤用地仲裁",
+    "topic": "工作",
+    "text": "东堤用地那案能赢么西堤另案也判得赢吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/河堤用地仲裁/2",
+    "family": "河堤用地仲裁",
+    "topic": "工作",
+    "text": "案子能赢么能赢的话赔款入账赶得上汛期吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/河堤用地仲裁/3",
+    "family": "河堤用地仲裁",
+    "topic": "工作",
+    "text": "费用不问我们只等裁决支持不支持",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/场馆换班/0",
+    "family": "场馆换班",
+    "topic": "工作",
+    "text": "我转值白班的申请批不批这回能换到白天吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/场馆换班/1",
+    "family": "场馆换班",
+    "topic": "工作",
+    "text": "我的白班申请会批吗大林调周末班也能批吗",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/场馆换班/2",
+    "family": "场馆换班",
+    "topic": "工作",
+    "text": "我能转白班吗换过去周三还能不排班吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/场馆换班/3",
+    "family": "场馆换班",
+    "topic": "工作",
+    "text": "几个人联签一张班表请问整张批不批",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/诗朗诵团赛/0",
+    "family": "诗朗诵团赛",
+    "topic": "同辈",
+    "text": "进最后那场就是入围决赛我们朗诵队有份不",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/诗朗诵团赛/1",
+    "family": "诗朗诵团赛",
+    "topic": "同辈",
+    "text": "白帆队进最后一场吗青鸟队呢两边各看",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/诗朗诵团赛/2",
+    "family": "诗朗诵团赛",
+    "topic": "同辈",
+    "text": "我们能进决赛吗单篇朗诵奖也能落到我头上吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/诗朗诵团赛/3",
+    "family": "诗朗诵团赛",
+    "topic": "同辈",
+    "text": "我们俩搭一组只报同一个节目能被留下吗",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/夜钓积分/0",
+    "family": "夜钓积分",
+    "topic": "同辈",
+    "text": "说钓进头三就是能上三个人的领奖台阿济上得去吗",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/夜钓积分/1",
+    "family": "夜钓积分",
+    "topic": "同辈",
+    "text": "阿济能进前三么同社的老岑呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/夜钓积分/2",
+    "family": "夜钓积分",
+    "topic": "同辈",
+    "text": "阿济能进前三吗他还有望破单尾重量纪录吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/夜钓积分/3",
+    "family": "夜钓积分",
+    "topic": "同辈",
+    "text": "两人搭船参加团体场只算一条船的名次能上台否",
+    "multi": false,
+    "rel": "single"
+  },
+  {
+    "id": "evaluation/手鼓拼场/0",
+    "family": "手鼓拼场",
+    "topic": "同辈",
+    "text": "鼓社那一曲能留在节目单吗主办愿不愿意把它留下",
+    "multi": false,
+    "rel": "equiv"
+  },
+  {
+    "id": "evaluation/手鼓拼场/1",
+    "family": "手鼓拼场",
+    "topic": "同辈",
+    "text": "鼓社的独奏能留吗隔壁社的合奏呢",
+    "multi": true,
+    "rel": "ref"
+  },
+  {
+    "id": "evaluation/手鼓拼场/2",
+    "family": "手鼓拼场",
+    "topic": "同辈",
+    "text": "曲子会留吗主办方会给我们的鼓配车接送吗",
+    "multi": true,
+    "rel": "out"
+  },
+  {
+    "id": "evaluation/手鼓拼场/3",
+    "family": "手鼓拼场",
+    "topic": "同辈",
+    "text": "拼场里我们和别社合奏同一首只占这一首留不留",
+    "multi": false,
+    "rel": "single"
+  }
+]
