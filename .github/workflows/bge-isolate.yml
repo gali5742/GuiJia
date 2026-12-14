@@ -1,0 +1,83 @@
+name: BGE isolate
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-encoder-study-v01/isolate.py','.github/workflows/bge-isolate.yml']
+permissions:
+  contents: read
+env:
+  STUDY: experiments/liuyao-encoder-study-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  operands:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: mkdir out
+      - run: pip install -q numpy==2.2.6 onnx==1.18.0 onnxruntime==1.24.3 tokenizers==0.21.4
+      - run: python "$STUDY/isolate.py" capture
+      - uses: actions/upload-artifact@v4
+        with:
+          name: operands
+          path: operands/
+          retention-days: 1
+  compare:
+    needs: operands
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: mkdir out
+      - uses: actions/download-artifact@v4
+        with:
+          name: operands
+          path: operands/
+      - run: pip install -q numpy==2.2.6 onnx==1.18.0 onnxruntime==1.24.3 tokenizers==0.21.4
+      - run: python "$STUDY/isolate.py" compare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.runner }}
+          path: out/
+          if-no-files-found: error
+
+  archive:
+    needs: [compare]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record isolate results"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
