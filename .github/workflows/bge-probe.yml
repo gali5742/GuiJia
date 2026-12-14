@@ -1,0 +1,58 @@
+name: BGE probe
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-encoder-study-v01/*.txt','experiments/liuyao-encoder-study-v01/data.mjs','experiments/liuyao-encoder-study-v01/vectors.py','experiments/liuyao-encoder-study-v01/probe.py','.github/workflows/bge-probe.yml']
+permissions:
+  contents: read
+env:
+  STUDY: experiments/liuyao-encoder-study-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: mkdir out
+      - run: node "$STUDY/data.mjs"
+      - run: |
+          pip install -q numpy==2.2.6 onnx==1.18.0 onnxruntime==1.24.3 tokenizers==0.21.4
+          pip install -q torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+      - run: python "$STUDY/probe.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-probe
+          path: out/
+          if-no-files-found: error
+
+  archive:
+    needs: [probe]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record probe results"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
