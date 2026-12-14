@@ -1,0 +1,1795 @@
+{
+  "source": "2f78a6497f2bd7044ce7cc6ee7fb1fe5458c72e1",
+  "spans": {
+    "all": {
+      "n": 90,
+      "raw": {
+        "objects": 29,
+        "results": 48,
+        "available": 15,
+        "any": 45,
+        "both": 7
+      },
+      "after": {
+        "objects": 23,
+        "results": 27,
+        "available": 12,
+        "any": 34,
+        "both": 5
+      }
+    },
+    "repeat": {
+      "n": 30,
+      "raw": {
+        "objects": 10,
+        "results": 13,
+        "available": 5,
+        "any": 14,
+        "both": 3
+      },
+      "after": {
+        "objects": 9,
+        "results": 9,
+        "available": 4,
+        "any": 13,
+        "both": 2
+      }
+    },
+    "ref": {
+      "n": 30,
+      "raw": {
+        "objects": 9,
+        "results": 20,
+        "available": 6,
+        "any": 17,
+        "both": 4
+      },
+      "after": {
+        "objects": 6,
+        "results": 12,
+        "available": 5,
+        "any": 10,
+        "both": 3
+      }
+    },
+    "out": {
+      "n": 30,
+      "raw": {
+        "objects": 10,
+        "results": 15,
+        "available": 4,
+        "any": 14,
+        "both": 0
+      },
+      "after": {
+        "objects": 8,
+        "results": 6,
+        "available": 3,
+        "any": 11,
+        "both": 0
+      }
+    }
+  },
+  "ranking": {
+    "fresh": {
+      "base": 0.7705555555555555,
+      "binding/103": 0.61,
+      "vectorOnly/103": 0.6180555555555556,
+      "maskOnly/103": 0.5888888888888889,
+      "merged/103": 0.5952777777777778,
+      "whole/103": 0.5819444444444445,
+      "binding/271": 0.6080555555555556,
+      "vectorOnly/271": 0.6188888888888889,
+      "maskOnly/271": 0.5869444444444445,
+      "merged/271": 0.5922222222222222,
+      "whole/271": 0.5786111111111111,
+      "binding/811": 0.6072222222222222,
+      "vectorOnly/811": 0.6202777777777778,
+      "maskOnly/811": 0.5869444444444445,
+      "merged/811": 0.5938888888888889,
+      "whole/811": 0.58
+    },
+    "early": {
+      "base": 0.6270483613109512,
+      "binding/103": 0.5525579536370904,
+      "vectorOnly/103": 0.5561077453826413,
+      "maskOnly/103": 0.5497023433884471,
+      "merged/103": 0.5543959569186756,
+      "whole/103": 0.6168644032142707,
+      "binding/271": 0.5553346796247213,
+      "vectorOnly/271": 0.5582744330851108,
+      "maskOnly/271": 0.5511091127098321,
+      "merged/271": 0.5559315705330472,
+      "whole/271": 0.6169222516723464,
+      "binding/811": 0.5549902183516345,
+      "vectorOnly/811": 0.5587109259960452,
+      "maskOnly/811": 0.5502887163953049,
+      "merged/811": 0.5554004165088982,
+      "whole/811": 0.6164647229584753
+    },
+    "binding900": {
+      "base": 0.6564667842445621,
+      "binding/103": 0.7605584950029395,
+      "vectorOnly/103": 0.7628747795414462,
+      "maskOnly/103": 0.7486890064667843,
+      "merged/103": 0.7456437389770723,
+      "whole/103": 0.8646678424456202,
+      "binding/271": 0.759347442680776,
+      "vectorOnly/271": 0.7611875367430923,
+      "maskOnly/271": 0.7488947677836567,
+      "merged/271": 0.7452792475014697,
+      "whole/271": 0.8646443268665491,
+      "binding/811": 0.7591710758377425,
+      "vectorOnly/811": 0.7610523221634333,
+      "maskOnly/811": 0.7487007642563198,
+      "merged/811": 0.745108759553204,
+      "whole/811": 0.8636449147560259
+    },
+    "composition120": {
+      "base": 0.6452777777777777,
+      "binding/103": 0.8255555555555556,
+      "vectorOnly/103": 0.8369444444444445,
+      "maskOnly/103": 0.8236111111111111,
+      "merged/103": 0.8272222222222222,
+      "whole/103": 0.8586111111111111,
+      "binding/271": 0.8291666666666667,
+      "vectorOnly/271": 0.8388888888888889,
+      "maskOnly/271": 0.8286111111111111,
+      "merged/271": 0.83,
+      "whole/271": 0.8597222222222223,
+      "binding/811": 0.8288888888888889,
+      "vectorOnly/811": 0.8388888888888889,
+      "maskOnly/811": 0.8266666666666667,
+      "merged/811": 0.8294444444444444,
+      "whole/811": 0.8611111111111112
+    }
+  },
+  "intervals": {
+    "default": {
+      "miss": {
+        "diff": -0.06666666666666668,
+        "low": -0.16666666666666666,
+        "high": 0.03333333333333333
+      },
+      "release": {
+        "diff": -0.07777777777777778,
+        "low": -0.18333333333333332,
+        "high": 0.02222222222222222
+      }
+    },
+    "matched": {
+      "miss": {
+        "diff": -0.04444444444444443,
+        "low": -0.17777777777777778,
+        "high": 0.08333333333333334
+      },
+      "release": {
+        "diff": -0.03333333333333333,
+        "low": -0.13333333333333333,
+        "high": 0.06666666666666667
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "evaluation/戒掉夜宵/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/戒掉夜宵/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/戒掉夜宵/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/倒车进库/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/倒车进库/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/倒车进库/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/独自走夜路/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/独自走夜路/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/独自走夜路/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/自行车上渡轮/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/自行车上渡轮/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/自行车上渡轮/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/夜宿机场/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/夜宿机场/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/夜宿机场/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/护照急办/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      }
+    },
+    {
+      "id": "evaluation/护照急办/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/护照急办/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/婚戒刻字/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/婚戒刻字/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/婚戒刻字/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/删掉相亲号/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/删掉相亲号/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/删掉相亲号/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/公开合照/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/公开合照/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/公开合照/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/店家开发票/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/店家开发票/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/店家开发票/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/房东养猫许可/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/房东养猫许可/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/房东养猫许可/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/平台解封/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/平台解封/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      }
+    },
+    {
+      "id": "evaluation/平台解封/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/论文查重/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/论文查重/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/论文查重/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/换导师申请/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/换导师申请/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/换导师申请/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/补考及格/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/补考及格/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/补考及格/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/宝宝翻身/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/宝宝翻身/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      }
+    },
+    {
+      "id": "evaluation/宝宝翻身/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/孩子住校/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/孩子住校/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/孩子住校/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/小狗学握手/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/小狗学握手/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/小狗学握手/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/储物柜钥匙/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/储物柜钥匙/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      }
+    },
+    {
+      "id": "evaluation/储物柜钥匙/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/地铁落包/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": true
+      }
+    },
+    {
+      "id": "evaluation/地铁落包/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/地铁落包/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/耳钉掉钻/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/耳钉掉钻/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/耳钉掉钻/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/尾款结清/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/尾款结清/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/尾款结清/out",
+      "rel": "out",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/摆摊回本/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/摆摊回本/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/摆摊回本/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/航班赔付/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/航班赔付/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/航班赔付/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/试用转正/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/试用转正/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/试用转正/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/年假获批/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/年假获批/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/年假获批/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/店内调薪/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/店内调薪/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/店内调薪/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/朋友伴郎/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/朋友伴郎/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/朋友伴郎/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": false,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/合伙人退群/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/合伙人退群/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": false,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/合伙人退群/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": true,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/队友借球拍/repeat",
+      "rel": "repeat",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/队友借球拍/ref",
+      "rel": "ref",
+      "raw": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": true,
+        "results": true,
+        "available": true,
+        "any": true,
+        "both": false
+      }
+    },
+    {
+      "id": "evaluation/队友借球拍/out",
+      "rel": "out",
+      "raw": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      },
+      "after": {
+        "objects": false,
+        "results": false,
+        "available": false,
+        "any": true,
+        "both": false
+      }
+    }
+  ]
+}
