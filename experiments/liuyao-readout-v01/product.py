@@ -18,6 +18,9 @@ app=(here/'entry.js').read_text()+app.replace(start,'''const calculateLiuYao = g
     module: activeModule, page: currentPage, message: errorMsg, watch, timeout: 800
 });
 const castOriginal = () => {''')
+# Load the actual domain dependency before setup if dynamic page scripts skipped it.
+dependency=(root/'js/bazi-interpretation.js').read_text()
+app='if (!window.GuiJia.baziInterpretation) {\n'+dependency+'\n}\n'+app
 class QuietHandler(SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path.split('?')[0]=='/js/app.js':
@@ -43,7 +46,7 @@ with sync_playwright() as p:
         page=browser.new_page()
         page.set_default_timeout(8000)
         errors=[]
-        page.on('pageerror',lambda e: (errors.append(str(e)),print(e.stack,flush=True)))
+        page.on('pageerror',lambda e: (errors.append(str(e)),print(str(e),flush=True)))
         page.on('console',lambda msg: print(msg.type,msg.text[:240]) if msg.type=='error' else None)
         page.add_init_script("""window.calls=[];window.queue=[];
           window.mockRecognize=text=>{
@@ -51,7 +54,7 @@ with sync_playwright() as p:
             return new Promise((resolve,reject)=>queue.push({resolve,reject}));
           };""")
         page.goto(f'http://127.0.0.1:{server.server_port}/',wait_until='domcontentloaded')
-        print(case,page.title(),page.locator('body').inner_text()[:240],page.locator('.module-tab').all_text_contents(),flush=True)
+        print(case,page.title(),page.evaluate('Object.keys(window.GuiJia)'),flush=True)
         assert not errors, errors
         page.locator('.module-tab').filter(has_text='六爻').click()
         field=page.get_by_placeholder('一卦尽量只问一件具体的事。')
