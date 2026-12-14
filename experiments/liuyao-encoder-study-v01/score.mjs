@@ -26,7 +26,7 @@ function scores(split) {
   for (const seed of seeds) {
     const info=read('out/train-'+seed+'.json');
     const bytes=readFileSync('out/'+split+'-'+seed+'.json.gz');
-    assert.equal(info.source,process.env.GITHUB_SHA);
+    assert.equal(info.source,process.env.TRAIN_SOURCE);
     assert.equal(info[split],createHash('sha256').update(bytes).digest('hex'));
     data[seed]=JSON.parse(gunzipSync(bytes));
   }
@@ -61,6 +61,10 @@ for (const r of [...fresh,...hist]) {
   const whole=await encode(r.text);
   r.s.base=probabilities(base,whole)[1];
   const actions=new Set(Object.entries(r.s).flatMap(([k,p])=>[p>=.5,p>=(cuts[k]?.t??.5)]));
+  // A held-out calibration fold may need an action absent at both main thresholds.
+  if (r.panel && ['paired','free','hard'].includes(r.panel)) {
+    for (const k of keys) for (const fold of cv[k]) actions.add(r.s[k]>=fold.cut.t);
+  }
   r.gates={};
   for (const stop of actions) r.gates[stop]=await gate(stop,r.text,whole,downstream);
 }
@@ -137,7 +141,7 @@ const mode=r=>{
   if (a===c || b===d) return 'shared';
   return r.text.slice(...r.spans[0])===r.text.slice(...r.spans[2])?'repeated':'different';
 };
-const results={source:process.env.GITHUB_SHA,fresh:count(fresh),hist:count(hist),
+const results={source:process.env.GITHUB_SHA,trainingSource:process.env.TRAIN_SOURCE,fresh:count(fresh),hist:count(hist),
   panel:group(fresh,r=>r.panel,count),topic:group(fresh,r=>r.topic,count),
   relation:group(fresh,r=>r.rel,count),history:group(hist,r=>r.panel,count),
   structure:group(fresh,r=>Math.min(2,r.text.replace(/[？。！]+$/u,'').match(/[，。！？、；]+/gu)?.length??0),count),

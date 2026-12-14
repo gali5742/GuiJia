@@ -11,6 +11,7 @@ env:
   OPENBLAS_NUM_THREADS: '1'
 jobs:
   train:
+    if: ${{ !contains(github.event.head_commit.message, '[replay-49191614602]') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     strategy:
@@ -51,6 +52,12 @@ jobs:
 
   assess:
     needs: train
+    if: ${{ always() && (needs.train.result == 'success' || (needs.train.result == 'skipped' && contains(github.event.head_commit.message, '[replay-49191614602]'))) }}
+    permissions:
+      contents: read
+      actions: read
+    env:
+      TRAIN_SOURCE: ${{ needs.train.result == 'skipped' && '2c9dcef1f27506643b1beebaa629f4caa9b6dedb' || github.sha }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -64,8 +71,17 @@ jobs:
         with:
           node-version: '22'
       - run: mkdir out
-      - uses: actions/download-artifact@v4
+      - if: needs.train.result == 'success'
+        uses: actions/download-artifact@v4
         with:
+          pattern: results-*
+          path: out/
+          merge-multiple: true
+      - if: needs.train.result == 'skipped'
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49191614602
           pattern: results-*
           path: out/
           merge-multiple: true
@@ -79,10 +95,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: results-scored
-          path: |
-            out/metrics.json
-            out/calibration.json
-            out/decisions.json.gz
+          path: out/
 
   archive:
     needs: [assess]
@@ -95,7 +108,7 @@ jobs:
           ref: liuyao-semantic-v013-core
       - uses: actions/download-artifact@v4
         with:
-          pattern: results-*
+          pattern: results-scored
           path: ${{ runner.temp }}/evidence
           merge-multiple: true
       - run: |
