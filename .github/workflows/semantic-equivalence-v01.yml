@@ -2,11 +2,12 @@ name: Automatic request equivalence and count controls
 on:
   push:
     branches: [liuyao-semantic-v013-core]
-    paths: ['experiments/liuyao-equivalence-v01/*.mjs','experiments/liuyao-equivalence-v01/training.json','experiments/liuyao-equivalence-v01/calibration.json','experiments/liuyao-equivalence-v01/evaluation.json','.github/workflows/semantic-equivalence-v01.yml']
+    paths: ['experiments/liuyao-equivalence-v01/*.mjs','experiments/liuyao-equivalence-v01/training.json','experiments/liuyao-equivalence-v01/calibration.json','experiments/liuyao-equivalence-v01/evaluation.json','experiments/liuyao-equivalence-v01/diagnostics/*.mjs','.github/workflows/semantic-equivalence-v01.yml']
 permissions:
   contents: read
 jobs:
   compare:
+    if: ${{ !contains(github.event.head_commit.message, '[revealed-only]') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 55
     env:
@@ -40,6 +41,7 @@ jobs:
           name: equivalence-results
           path: equivalence-results/
   execution:
+    if: ${{ !contains(github.event.head_commit.message, '[revealed-only]') }}
     strategy:
       fail-fast: false
       matrix:
@@ -66,6 +68,21 @@ jobs:
         with:
           name: cpu-${{ matrix.runner }}
           path: evidence/
+  revealed:
+    if: ${{ contains(github.event.head_commit.message, '[revealed-only]') }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node experiments/liuyao-equivalence-v01/diagnostics/revealed.mjs
+      - run: |
+          git add -f -- experiments/liuyao-equivalence-v01/outputs/revealed.json
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record span coverage and paired uncertainty on archived scores"
+          git push origin HEAD:liuyao-semantic-v013-core
   archive:
     needs: [compare, execution]
     if: ${{ always() && needs.compare.result == 'success' }}
