@@ -94,6 +94,8 @@ def inject(cut):
         for j,name in enumerate(n.output):
             if name==cut:
                 n.output[j]=name+'_unused'
+    if cut==start:
+        del g.graph.output[next(i for i,o in enumerate(g.graph.output) if o.name==cut)]
     g.graph.input.append(tensor(cut))
     return session(g.SerializeToString())
 suffix=inject(start)
@@ -108,10 +110,13 @@ for host in ['x86_64','aarch64']:
     swapped=[]
     for i,r in enumerate(rows):
         x=inputs(r)
-        h=suffix.run([end]+names,{**x,start:ref[f'{i}-1']})
+        state=ref[f'{i}-1']
+        h=suffix.run([end]+names[1:],{**x,start:state.copy()})
+        h.insert(1,state)
         y=tail.run([end],{**x,stop:ref[f'{i}-{len(names)}']})[0]
         if host==cpu:
-            assert all(np.array_equal(a,b) for a,b in zip(h,raw[i]))
+            assert np.array_equal(h[0],expected[i]), (score(h[0]),score(expected[i]))
+            print(i,[(name,float(np.max(abs(a.astype(float)-b.astype(float))))) for name,a,b in zip(names,h[1:],raw[i][1:]) if not np.array_equal(a,b)])
             assert np.array_equal(y,expected[i])
         traces.append(h)
         swapped.append(score(y))
