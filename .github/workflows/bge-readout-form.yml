@@ -1,0 +1,54 @@
+name: BGE readout form
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ["experiments/liuyao-readout-v01/entry.js","experiments/liuyao-readout-v01/product.py",".github/workflows/bge-readout-form.yml"]
+permissions:
+  contents: read
+env:
+  STUDY: experiments/liuyao-readout-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  form:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: mkdir out
+      - run: pip install playwright==1.55.0
+      - run: python -m playwright install chromium
+      - run: python "$STUDY/product.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-form
+          path: out/
+          if-no-files-found: error
+
+
+  archive:
+    needs: ["form"]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record readout form evidence"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
