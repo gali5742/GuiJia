@@ -1,0 +1,88 @@
+name: Automatic request equivalence and count controls
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-equivalence-v01/*.mjs','experiments/liuyao-equivalence-v01/training.json','experiments/liuyao-equivalence-v01/calibration.json','experiments/liuyao-equivalence-v01/evaluation.json','.github/workflows/semantic-equivalence-v01.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      NODE_OPTIONS: --max-old-space-size=5200
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Freeze and inspect split
+        run: node experiments/liuyao-equivalence-v01/run.mjs audit
+      - name: Install pinned encoder
+        run: |
+          npm install --ignore-scripts --prefix "$RUNNER_TEMP/runtime" --no-save --package-lock=false --no-audit --no-fund @huggingface/transformers@4.2.0 onnxruntime-node@1.24.3
+          echo "GUIJIA_TRANSFORMERS_PACKAGE_DIR=$RUNNER_TEMP/runtime/node_modules/@huggingface/transformers" >> "$GITHUB_ENV"
+          echo "GUIJIA_ENCODER_CACHE_DIR=$RUNNER_TEMP/encoder" >> "$GITHUB_ENV"
+      - name: Fit identity prototypes and paired count heads
+        run: |
+          node --require ./scripts/liuyao-semantic-v013-candidate-v07-evaluation-read-guard.cjs experiments/liuyao-equivalence-v01/run.mjs train
+          echo "WEIGHT_LOCK=$(sha256sum equivalence-results/weights.json.gz | cut -d' ' -f1)" >> "$GITHUB_ENV"
+      - name: Fit thresholds on calibration families and cross-validate
+        run: |
+          node experiments/liuyao-equivalence-v01/run.mjs calibrate
+          echo "CAL_LOCK=$(sha256sum equivalence-results/calibration.json | cut -d' ' -f1)" >> "$GITHUB_ENV"
+      - name: Score locked decisions once
+        run: node experiments/liuyao-equivalence-v01/run.mjs evaluate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: equivalence-results
+          path: equivalence-results/
+  execution:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-22.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    env:
+      LANE: ${{ matrix.runner }}
+      NODE_OPTIONS: --max-old-space-size=5200
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Install pinned encoder
+        run: |
+          npm install --ignore-scripts --prefix "$RUNNER_TEMP/runtime" --no-save --package-lock=false --no-audit --no-fund @huggingface/transformers@4.2.0 onnxruntime-node@1.24.3
+          echo "GUIJIA_TRANSFORMERS_PACKAGE_DIR=$RUNNER_TEMP/runtime/node_modules/@huggingface/transformers" >> "$GITHUB_ENV"
+          echo "GUIJIA_ENCODER_CACHE_DIR=$RUNNER_TEMP/encoder" >> "$GITHUB_ENV"
+      - run: node experiments/liuyao-equivalence-v01/execution.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cpu-${{ matrix.runner }}
+          path: evidence/
+  archive:
+    needs: [compare, execution]
+    if: ${{ always() && needs.compare.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          path: ${{ runner.temp }}/evidence
+      - run: |
+          mkdir -p experiments/liuyao-equivalence-v01/outputs
+          cp "$RUNNER_TEMP/evidence/"*/* experiments/liuyao-equivalence-v01/outputs/
+          git add -f -- experiments/liuyao-equivalence-v01/outputs
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Archive automatic equivalence and CPU optimization evidence"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
