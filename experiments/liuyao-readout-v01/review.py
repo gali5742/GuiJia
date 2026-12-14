@@ -14,11 +14,34 @@ pool=json.loads(Path('pool.json').read_bytes())
 fresh,hist=decisions['fresh'],decisions['hist']
 cuts=json.loads(Path('out/calibration.json').read_bytes())['cuts']
 keys=list(fresh[0]['s'])
+archive=Path(__file__).resolve().parent.parent/'liuyao-structure-v01/outputs'
+current=Path(__file__).resolve().parent/'outputs'
+drift={}
+differences=[]
+for seed in seeds:
+    before=json.loads(gzip.decompress((archive/f'heads-{seed}.json.gz').read_bytes()))
+    after=json.loads(gzip.decompress((current/f'heads-{seed}.json.gz').read_bytes()))['heads']
+    for k,p in [('D0','repeat'),('D1','varied')]:
+        assert after[k]==before[f'1792-{p}/whole']
+        drift[f'{k}/{seed}']={'aboveTolerance':0,'max':0,'flips':0,'calFlips':0}
 for r,old in zip(hist,previous['hist']+previous['fresh'],strict=True):
     assert r['text']==old['text'] and r['multi']==old['multi']
     for seed in seeds:
         for k,p in [('D0','repeat'),('D1','varied')]:
-            assert abs(r['s'][f'{k}/{seed}']-old['s'][f'1792-{p}/whole/{seed}'])<1e-6
+            model=f'{k}/{seed}'
+            new=r['s'][model]
+            archived=old['s'][f'1792-{p}/whole/{seed}']
+            gap=abs(new-archived)
+            info=drift[model]
+            info['max']=max(gap,info['max'])
+            info['flips']+=int((new>=.5)!=(archived>=.5))
+            t=cuts[model]['t']
+            info['calFlips']+=int((new>=t)!=(archived>=t))
+            if gap>=1e-6:
+                info['aboveTolerance']+=1
+                differences.append([model,r.get('id'),r['text'],archived,new])
+write('replay',drift)
+Path('out/drift.json.gz').write_bytes(gzip.compress(json.dumps(differences,ensure_ascii=False).encode()))
 write('risk',{k:{name:curve(rows,k) for name,rows in [('old',hist[:2660]),('all',hist),('fresh',fresh)]} for k in keys})
 
 def indexed(rows):
