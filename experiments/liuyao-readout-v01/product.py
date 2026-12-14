@@ -18,7 +18,11 @@ app=(here/'entry.js').read_text()+app.replace(start,'''const calculateLiuYao = g
     module: activeModule, page: currentPage, message: errorMsg, watch, timeout: 800
 });
 const castOriginal = () => {''')
-server=ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory=str(root)))
+class QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self,*args):
+        pass
+
+server=ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=str(root)))
 Thread(target=server.serve_forever,daemon=True).start()
 cases=['MULTIPLE','SINGLE','UNRESOLVED','ERROR','reject','timeout','invalid','duplicate',
        'stale','editBack','lineEdit','retry','policy','invalidLines']
@@ -30,14 +34,15 @@ with sync_playwright() as p:
         page=browser.new_page()
         page.set_default_timeout(8000)
         errors=[]
-        page.on('pageerror',lambda e: errors.append(str(e)))
-        page.route('**/js/app.js*',lambda route: route.fulfill(body=app,content_type='text/javascript'))
+        page.on('pageerror',lambda e: (errors.append(str(e)),print(e.stack,flush=True)))
+        page.route('**/js/app.js*',lambda route: route.fulfill(body=app,content_type='text/javascript; charset=utf-8'))
         page.add_init_script("""window.calls=[];window.queue=[];
           window.mockRecognize=text=>{
             calls.push(text);
             return new Promise((resolve,reject)=>queue.push({resolve,reject}));
           };""")
         page.goto(f'http://127.0.0.1:{server.server_port}/',wait_until='domcontentloaded')
+        assert not errors, errors
         page.locator('.module-tab').filter(has_text='六爻').click()
         field=page.get_by_placeholder('一卦尽量只问一件具体的事。')
         question='我能调动工作吗' if case in ['SINGLE','duplicate','retry'] else '我能调动工作吗他能升职吗'
