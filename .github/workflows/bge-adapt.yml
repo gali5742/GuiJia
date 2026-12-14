@@ -2,7 +2,7 @@ name: BGE adapt
 on:
   push:
     branches: [liuyao-semantic-v013-core]
-    paths: ['experiments/liuyao-encoder-study-v01/adapt.py','experiments/liuyao-encoder-study-v01/score.mjs','experiments/liuyao-encoder-study-v01/requant.py','.github/workflows/bge-adapt.yml']
+    paths: ['experiments/liuyao-encoder-study-v01/adapt.py','experiments/liuyao-encoder-study-v01/score.mjs','experiments/liuyao-encoder-study-v01/uncertainty.py','experiments/liuyao-encoder-study-v01/requant.py','.github/workflows/bge-adapt.yml']
 permissions:
   contents: read
 env:
@@ -92,6 +92,9 @@ jobs:
           echo "GUIJIA_TRANSFORMERS_PACKAGE_DIR=$RUNNER_TEMP/runtime/node_modules/@huggingface/transformers" >> "$GITHUB_ENV"
           echo "GUIJIA_ENCODER_CACHE_DIR=$RUNNER_TEMP/encoder" >> "$GITHUB_ENV"
       - run: node "$STUDY/score.mjs"
+      - run: |
+          pip install -q numpy==2.2.6
+          python "$STUDY/uncertainty.py"
       - uses: actions/upload-artifact@v4
         with:
           name: results-scored
@@ -99,6 +102,7 @@ jobs:
 
   archive:
     needs: [assess]
+    if: ${{ always() && needs.assess.result == 'success' }}
     runs-on: ubuntu-24.04
     permissions:
       contents: write
