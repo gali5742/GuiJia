@@ -40,7 +40,9 @@ jobs:
           name: weights-${{ matrix.seed }}
           path: checkpoints/
       - if: matrix.seed == 271
-        run: python "$STUDY/requant.py"
+        run: |
+          pip install -q ml_dtypes==0.5.3 onnx==1.20.1
+          python "$STUDY/requant.py"
       - uses: actions/upload-artifact@v4
         with:
           name: results-${{ matrix.seed }}
