@@ -1,0 +1,98 @@
+name: BGE diagnosis
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ['experiments/liuyao-encoder-study-v01/audit.mjs','experiments/liuyao-encoder-study-v01/assets.py','experiments/liuyao-encoder-study-v01/execution.py','experiments/liuyao-encoder-study-v01/product.py','.github/workflows/bge-diagnosis.yml']
+permissions:
+  contents: read
+env:
+  STUDY: experiments/liuyao-encoder-study-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  inspect:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {lane: source, runner: ubuntu-24.04}
+          - {lane: x64, runner: ubuntu-24.04}
+          - {lane: arm, runner: ubuntu-24.04-arm}
+          - {lane: browser, runner: ubuntu-24.04}
+    runs-on: ${{ matrix.runner }}
+    env:
+      LANE: ${{ matrix.lane }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: mkdir out
+      - if: matrix.lane != 'browser'
+        run: pip install -q numpy==2.2.6 onnx==1.18.0 onnxruntime==1.24.3 tokenizers==0.21.4
+      - if: matrix.lane == 'source'
+        run: python "$STUDY/assets.py"
+      - if: matrix.lane == 'x64' || matrix.lane == 'arm'
+        run: python "$STUDY/execution.py"
+      - if: matrix.lane == 'browser'
+        run: |
+          pip install -q playwright==1.55.0
+          python -m playwright install chromium
+          python "$STUDY/product.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.lane }}
+          path: out/
+          if-no-files-found: error
+
+  recall:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: mkdir out
+      - name: Install pinned encoder
+        run: |
+          npm install --ignore-scripts --prefix "$RUNNER_TEMP/runtime" --no-save --package-lock=false --no-audit --no-fund @huggingface/transformers@4.2.0 onnxruntime-node@1.24.3
+          echo "GUIJIA_TRANSFORMERS_PACKAGE_DIR=$RUNNER_TEMP/runtime/node_modules/@huggingface/transformers" >> "$GITHUB_ENV"
+          echo "GUIJIA_ENCODER_CACHE_DIR=$RUNNER_TEMP/encoder" >> "$GITHUB_ENV"
+      - run: node "$STUDY/audit.mjs"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-recall
+          path: out/
+          if-no-files-found: error
+
+  archive:
+    needs: [inspect, recall]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record diagnosis results"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
