@@ -2,7 +2,7 @@ name: BGE invariance lock
 on:
   push:
     branches: [liuyao-semantic-v013-core]
-    paths: ["experiments/liuyao-invariance-v01/data.mjs","experiments/liuyao-invariance-v01/*.txt",".github/workflows/bge-invariance-lock.yml"]
+    paths: ["experiments/liuyao-invariance-v01/data.mjs","experiments/liuyao-invariance-v01/controlled.txt","experiments/liuyao-invariance-v01/identity.txt","experiments/liuyao-invariance-v01/free.txt",".github/workflows/bge-invariance-lock.yml"]
 permissions:
   contents: read
 env:
@@ -50,6 +50,10 @@ jobs:
           mkdir -p "$STUDY/outputs"
           cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
           git add -f -- "$STUDY/outputs"
+          if git diff --cached --quiet -- "$STUDY/outputs"; then
+            echo "Frozen data hashes already match"
+            exit 0
+          fi
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record invariance lock evidence"
           git pull --rebase origin liuyao-semantic-v013-core
           git push origin HEAD:liuyao-semantic-v013-core
