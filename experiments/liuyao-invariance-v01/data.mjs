@@ -100,6 +100,7 @@ const prior=[...old,...probe,...take('dev'),...history,...take('cal'),...pool.ol
 const norm=s=>s.normalize('NFKC').replace(/[\p{P}\p{S}\s]/gu,'');
 const grams=s=>new Set([...s].slice(2).map((_,i)=>s.slice(i,i+3)));
 const families=new Set(prior.map(r=>r.family));
+assert.deepEqual([...new Set(fresh.map(r=>r.family))].filter(f=>families.has(f)),[]);
 const bank=prior.map(r=>({g:grams(norm(r.text)),family:r.family}));
 const seen=new Set(prior.map(r=>norm(r.text)));
 for (const r of [...extras,...fresh]) {
