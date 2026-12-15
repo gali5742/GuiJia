@@ -1,0 +1,81 @@
+name: BGE request-set downstream
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ["experiments/liuyao-request-set-v01/downstream.py",".github/workflows/bge-request-set-downstream.yml"]
+permissions:
+  contents: read
+env:
+  STUDY: experiments/liuyao-request-set-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  capture:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: mkdir out
+      - run: pip install -q numpy==2.2.6 onnx==1.18.0 onnxruntime==1.24.3 tokenizers==0.21.4
+      - run: python "$STUDY/downstream.py" capture
+      - uses: actions/upload-artifact@v4
+        with:
+          name: states-${{ matrix.os }}
+          path: '*.npz'
+  replay:
+    needs: capture
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: mkdir out
+      - run: pip install -q numpy==2.2.6 onnx==1.18.0 onnxruntime==1.24.3 tokenizers==0.21.4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: states-*
+          merge-multiple: true
+      - run: python "$STUDY/downstream.py" replay
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.os }}
+          path: out/
+
+  archive:
+    needs: ["replay"]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record request-set downstream evidence"
+          git pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
