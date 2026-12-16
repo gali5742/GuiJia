@@ -103,3 +103,38 @@ def diagnostic(rs,k):
                 default=sum(a['s'][k]<.5<=b['s'][k] for a,b in rs),
                 cal=sum(a['s'][k]<t<=b['s'][k] for a,b in rs))
 write('surface',{k:{'all':diagnostic(pairs,k),'matched':diagnostic(same,k)} for k in keys})
+
+# Post-unblinding diagnostic. Sweep score boundaries for counts only, never export an oracle cut.
+def ceiling(k):
+    marks=defaultdict(lambda:[0,0])
+    for single,multi in pairs:
+        a,b=single['s'][k],multi['s'][k]
+        if a<b:
+            marks[a][0]+=1
+            marks[b][0]-=1
+        marks[b][1]+=1
+    hits=miss=best=limited=0
+    for score,(change,missed) in sorted(marks.items()):
+        hits+=change
+        miss+=missed
+        best=max(best,hits)
+        if miss<=len(pairs)//5:
+            limited=max(limited,hits)
+    assert hits==0 and miss==len(pairs)
+    return dict(best=best,at20=limited)
+
+def condition(rows,k):
+    groups=defaultdict(dict)
+    for r in rows:
+        if r['rel'] in ('S04','M06'):
+            groups[r['family']][r['rel']]=r['s'][k]
+    t=cuts.get(k,{'t':.5})['t']
+    diffs=[g['M06']-g['S04'] for g in groups.values()]
+    return dict(n=len(groups),ordered=sum(d>0 for d in diffs),ties=diffs.count(0),
+                median=float(np.median(diffs)),both=sum(g['S04']<t<=g['M06'] for g in groups.values()))
+diagnostics={k:dict(ceiling=ceiling(k),conditions={p:condition(decisions[p],k)
+             for p in ['dev','cal','fresh']}) for k in keys}
+prior=current/'decisions.json.gz'
+if prior.exists():
+    assert json.loads(gzip.decompress(prior.read_bytes()))==decisions
+write('posthoc',diagnostics)
