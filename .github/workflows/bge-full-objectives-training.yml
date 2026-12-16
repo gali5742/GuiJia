@@ -48,5 +48,5 @@ jobs:
           git add -f -- "$STUDY/outputs"
           if git diff --cached --quiet -- "$STUDY/outputs"; then exit 0; fi
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record full-objectives training evidence"
-          git pull --rebase origin liuyao-semantic-v013-core
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com pull --rebase origin liuyao-semantic-v013-core
           git push origin HEAD:liuyao-semantic-v013-core
