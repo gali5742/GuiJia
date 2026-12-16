@@ -116,7 +116,8 @@ def render(split,item,extras):
         add('M02',[f'{a}能{p}吗{sep}{b}呢',f'{a}有望{p}吗{sep}换成{b}呢',
                    f'{a}可以{p}么{sep}{b}也行么',f'{p}的话{a}办得到不{sep}{b}又如何'][style],a+p,b+p)
     if split=='cal':
-        return rows[:2]+[rows[2+(n%2)]]
+        # Alternate independently of relation parity, while balancing each pair of topics.
+        return rows[:2]+[rows[2+((n+i//2)%2)]]
     return rows
 
 def prose():
@@ -148,6 +149,7 @@ def main():
         assert len(rs)==len(set(r['text'] for r in rs))==total
         assert len(set(r['topic'] for r in rs))==10 and sum(r['multi'] for r in rs)==total//2
         stats[split]=dict(n=total,families=len(set(r['family'] for r in rs)),labels=Counter(r['rel'] for r in rs))
+        assert set(stats[split]['labels'])=={f'{type_}{i:02}' for type_ in 'SM' for i in range(1,9)}
         for y in (0,1):
             words=[r['text'] for r in rs if r['multi']==y]
             stats[split][str(y)]=[sum(x)/len(words) for x in [[len(t) for t in words],
