@@ -52,6 +52,22 @@ def compare(a,b):
                 reconstruction=[gap(d['restored'],d['fused']) for d in (a,b)],
                 deltaResidual=gap(a['restored']-b['restored'],a['fused']-b['fused']))
 
+# Post-hoc intervention. Hold residuals local and swap only cells where codes differ.
+replay_graph = ctx['g']
+parent = next(n for n in replay_graph.graph.node if x in n.output)
+parent.output[list(parent.output).index(x)] = x+'_original'
+replay_graph.graph.input.append(info(x,TensorProto.FLOAT,[1,None,width]))
+intervene = ctx['session'](replay_graph.SerializeToString())
+def transplant(feed, value, origin, other, mask):
+    def run(activations):
+        return intervene.run([dense.output[0],ctx['end']],{**feed,ctx['after']:value,x:activations})
+    ref,hidden = run(origin['gelu'])
+    assert np.array_equal(ref,origin['fused'])
+    modified = np.where(mask,other['gelu'],origin['gelu'])
+    y,final = run(modified)
+    return dict(swapped=int(mask.sum()),control=ctx['score'](hidden),score=ctx['score'](final),
+                remaining=gap(y,other['fused']),projectionMatch=bool(np.array_equal(y,other['fused'])))
+
 report = ctx['report']
 report['operation'] = dense.name
 report['shape'] = list(weights.shape)
@@ -65,4 +81,11 @@ for i,row in enumerate(ctx['rows']):
     record = report['rows'][i]
     assert check['maxAbs']['fused'] == record['deltas'][projected_index]
     record['projection'] = check
+    mask = left['codes']!=right['codes']
+    swaps = [transplant(feed,projected,left,right,mask),
+             transplant(feed,ctx['data'][f'{i}-2'],right,left,mask)]
+    assert [r['control']['p'] for r in swaps] == record['scores'][1:]
+    for idx,r in enumerate(swaps):
+        r['finalMatch'] = r['score']['hash'] == swaps[1-idx]['control']['hash']
+    record['cellSwap'] = swaps
 Path('out/ffn-'+ctx['cpu']+'.json').write_text(json.dumps(report,allow_nan=False))
