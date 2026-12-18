@@ -113,12 +113,12 @@ def averaged(name,arm):
     return {key:float(np.mean([main[name][k][key] for k in arms[arm]]))
             for key in main[name]['base'] if key!='default'}
 
-focus = ['DDD','CCCC','TTTT','CTTT','TCTT','TTCT','TTTC','additional']
+focus = ['DDDD','CCCC','TTTT','CTTT','TCTT','TTCT','TTTC','additional']
 focus.extend(name for name in groups if '/' in name)
 write('summary',{name:{arm:averaged(name,arm) for arm in arms} for name in focus})
 
 # Each contrast has identical ordered family lists. Reuse the same draw for all seeds.
-comparisons = [('CCCC','TTTT'),('DDD','TTTT')]
+comparisons = [('CCCC','TTTT'),('DDDD','TTTT')]
 comparisons += [(name,'TTTT') for name in ('CTTT','TCTT','TTCT','TTTC')]
 comparisons += [('person/reverse','person/forward')]
 for name in groups:
@@ -162,7 +162,7 @@ def stability(names,k):
                 alwaysOrdered=int((y>x).all(1).sum()),alwaysCorrect=int(((x<t)&(t<=y)).all(1).sum()),
                 separableWithinFamily=int((x.max(1)<y.min(1)).sum()),
                 commonPeak=overlap(x.max(1),y.min(1)))
-sets={'originalStyles':['DDD','CCCC','TTTT'],'factorial':[n for n in groups if len(n)==4]}
+sets={'originalStyles':['DDDD','CCCC','TTTT'],'factorial':[n for n in groups if len(n)==4]}
 for prefix in ('scope','event','person'):
     sets[prefix]=[n for n in groups if n.startswith(prefix+'/')]
 write('stability',{label:{k:stability(names,k) for k in keys} for label,names in sets.items()})
