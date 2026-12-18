@@ -1,0 +1,53 @@
+name: BGE request-phrasing analysis
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ["experiments/liuyao-request-phrasing-v01/review.py",".github/workflows/bge-request-phrasing-analysis.yml"]
+permissions:
+  contents: read
+env:
+  STUDY: experiments/liuyao-request-phrasing-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  assess:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: mkdir out
+      - run: pip install -q numpy==2.2.6
+      - run: python "$STUDY/review.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-analysis
+          path: out/
+          if-no-files-found: error
+
+  archive:
+    needs: ["assess"]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          if git diff --cached --quiet -- "$STUDY/outputs"; then exit 0; fi
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record request-phrasing analysis evidence"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
