@@ -1,0 +1,58 @@
+name: BGE native swaps
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ["experiments/liuyao-role-balance-v01/swaps.py",".github/workflows/bge-native-swaps.yml"]
+permissions:
+  contents: read
+  actions: read
+env:
+  STUDY: experiments/liuyao-role-balance-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: mkdir out
+      - run: pip install -q numpy==2.2.6 onnx==1.18.0 onnxruntime==1.24.3 tokenizers==0.21.4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: states-*
+          run-id: 50463240497
+          github-token: ${{ github.token }}
+          merge-multiple: true
+      - run: python "$STUDY/swaps.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-swaps
+          path: out/
+
+  archive:
+    needs: ["replay"]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record native swaps evidence"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
