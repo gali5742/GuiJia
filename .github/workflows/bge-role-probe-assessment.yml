@@ -43,7 +43,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: results-assessment
-          path: out/
+          path: |
+            out/swap.json
+            out/replay.json
           if-no-files-found: error
 
   form:
@@ -62,7 +64,7 @@ jobs:
       - run: python "experiments/liuyao-readout-v01/product.py"
       - uses: actions/upload-artifact@v4
         with:
-          name: results-form
+          name: replay-form
           path: out/
           if-no-files-found: error
 
@@ -86,6 +88,6 @@ jobs:
           cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
           git add -f -- "$STUDY/outputs"
           if git diff --cached --quiet -- "$STUDY/outputs"; then exit 0; fi
-          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record role-probe assessment evidence"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Archive swap diagnostics and numerical replay without replacing locked scores"
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com pull --rebase origin liuyao-semantic-v013-core
           git push origin HEAD:liuyao-semantic-v013-core

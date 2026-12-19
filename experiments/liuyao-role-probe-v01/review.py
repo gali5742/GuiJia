@@ -179,16 +179,44 @@ for panel,n in [('test',400),('mirror',100)]:
                 out['agreement']=agreement(right,passed)
 write('roles',roles)
 
-# Post-unblinding, compare the same predicate across the two single-question assignments.
-# Guard the original panel decisions and diagnostic arrays against accidental drift.
-for name in ['decisions','test-roles','mirror-roles','mirror-scores']:
-    assert load_output(name)==json.loads(gzip.decompress((here/'outputs'/(name+'.json.gz')).read_bytes()))
+# Replays can use a different CPU. Keep the first evaluation authoritative.
+def locked(name):
+    return json.loads(gzip.decompress((here/'outputs'/(name+'.json.gz')).read_bytes()))
+
+cpu=next(s.split(':',1)[1].strip() for s in Path('/proc/cpuinfo').read_text().splitlines()
+         if s.startswith('model name'))
+replay=dict(cpu=cpu,panels={},scoreChanges=0,actionChanges=0,defaultChanges=0,maxDelta=0.)
+def delta(old,new,key):
+    x,y=np.array(old),np.array(new)
+    assert np.isfinite(x).all() and np.isfinite(y).all() and x.shape==y.shape
+    t=cuts[key]['t'] if key in cuts else .5
+    diffs=dict(scoreChanges=int((x!=y).sum()),actionChanges=int(((x>=t)!=(y>=t)).sum()),
+               defaultChanges=int(((x>=.5)!=(y>=.5)).sum()),maxDelta=float(abs(x-y).max()))
+    for field in ('scoreChanges','actionChanges','defaultChanges'):
+        replay[field]+=diffs[field]
+    replay['maxDelta']=max(replay['maxDelta'],diffs['maxDelta'])
+    return diffs
+
+original=locked('decisions')
+for name,rows in original.items():
+    current=data[name]
+    assert [r['id'] for r in rows]==[r['id'] for r in current]
+    replay['panels'][name]={k:delta([r['s'][k] for r in rows],[r['s'][k] for r in current],k)
+                            for k in keys}
+for name in ['test-roles','mirror-roles','mirror-scores']:
+    before,after=locked(name),load_output(name)
+    reference,observed=before.pop('scores'),after.pop('scores')
+    assert before==after and reference.keys()==observed.keys()
+    replay['panels'][name]={k:delta(reference[k],observed[k],k) for k in reference}
+write('replay',replay)
+data=original
+
 cal_roles=json.loads(gzip.decompress((here/'outputs/cal-roles.json.gz').read_bytes()))
 index=np.array(cal_roles['index'])
 gold=np.array(cal_roles['labels']).astype(bool)
 cal_rows=json.loads(gzip.decompress((here/'outputs/panels.json.gz').read_bytes()))['cal']
 assert [(j,span[2]) for j,row in enumerate(cal_rows) for span in row.get('roles',[])]==list(zip(index,gold))
-mirror_roles=load_output('mirror-roles')
+mirror_roles=locked('mirror-roles')
 mirror_rows=json.loads(gzip.decompress((here/'outputs/panels.json.gz').read_bytes()))['mirror']
 assert [r['family'] for r in mirror_rows[::2]]==[r['family'] for r in data['fresh'][::8]]
 diagnostic={}
