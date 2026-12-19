@@ -90,3 +90,34 @@ for pair in grid['pairs']:
         r=index[grid['rows'][pair[side]]['text']]
         panels[group].append({**r,'family':pair['family'],'variant':group})
 write('oldPairs',{name:paired(rs,2026)['matched']['points'] for name,rs in panels.items()})
+
+# After unblinding: identify which variants determine the empty within-family intervals.
+earlier=here/'outputs/decisions.json.gz'
+if earlier.exists():
+    assert json.loads(gzip.decompress(earlier.read_bytes()))==data
+families=defaultdict(dict)
+for r in data['fresh']:
+    families[r['family']].setdefault(r['variant'],[]).append(r)
+order=list(next(iter(families.values())))
+assert all(list(f)==order for f in families.values())
+details={}
+for key in keys:
+    scores=np.array([[[r['s'][key] for r in pair] for pair in variants.values()]
+                     for variants in families.values()])
+    x,y=scores[:,:,0],scores[:,:,1]
+    t=cuts[key]['t'] if key!='base' else .5
+    def by_variant(v):
+        return dict(zip(order,v.tolist()))
+    def extremes(idx):
+        return by_variant(np.bincount(idx,minlength=len(order)))
+    def keep(mask):
+        high=np.max(x[:,mask],axis=1)
+        low=np.min(y[:,mask],axis=1)
+        return dict(separable=int((high<low).sum()),correct=int(((high<t)&(t<=low)).sum()))
+    details[key]=dict(single=by_variant(x.mean(0)),multi=by_variant(y.mean(0)),
+        ordered=by_variant((x<y).sum(0)),ties=by_variant((x==y).sum(0)),
+        both=by_variant(((x<t)&(t<=y)).sum(0)),
+        highestSingle=extremes(x.argmax(1)),lowestMulti=extremes(y.argmin(1)),
+        removed={name:keep([v!=name for v in order]) for name in order},
+        margins=(y.min(1)-x.max(1)).tolist())
+write('boundaries',details)
