@@ -1,0 +1,119 @@
+{
+  "train": {
+    "patterns": {
+      "01": 263,
+      "11": 225,
+      "111": 38
+    },
+    "positions": 1090
+  },
+  "cal": {
+    "patterns": {
+      "01": 66,
+      "11": 62,
+      "111": 9
+    },
+    "positions": 283,
+    "ordered": {
+      "01": {
+        "n": 66,
+        "last": 66,
+        "MeanRole/103": 66,
+        "TokenRole/103": 66,
+        "whole/103": 0,
+        "span/103": 66,
+        "MeanRole/271": 66,
+        "TokenRole/271": 66,
+        "whole/271": 0,
+        "span/271": 66,
+        "MeanRole/811": 66,
+        "TokenRole/811": 66,
+        "whole/811": 0,
+        "span/811": 66
+      }
+    }
+  },
+  "test": {
+    "patterns": {
+      "01": 100,
+      "11": 200,
+      "10": 100
+    },
+    "positions": 800,
+    "ordered": {
+      "01": {
+        "n": 100,
+        "last": 100,
+        "MeanRole/103": 100,
+        "TokenRole/103": 100,
+        "whole/103": 0,
+        "span/103": 100,
+        "MeanRole/271": 100,
+        "TokenRole/271": 100,
+        "whole/271": 0,
+        "span/271": 100,
+        "MeanRole/811": 100,
+        "TokenRole/811": 100,
+        "whole/811": 0,
+        "span/811": 100
+      },
+      "10": {
+        "n": 100,
+        "last": 0,
+        "MeanRole/103": 2,
+        "TokenRole/103": 5,
+        "whole/103": 0,
+        "span/103": 1,
+        "MeanRole/271": 1,
+        "TokenRole/271": 4,
+        "whole/271": 0,
+        "span/271": 1,
+        "MeanRole/811": 2,
+        "TokenRole/811": 5,
+        "whole/811": 0,
+        "span/811": 1
+      }
+    }
+  },
+  "mirror": {
+    "patterns": {
+      "10": 50,
+      "01": 50
+    },
+    "positions": 200,
+    "ordered": {
+      "10": {
+        "n": 50,
+        "last": 0,
+        "MeanRole/103": 0,
+        "TokenRole/103": 1,
+        "whole/103": 0,
+        "span/103": 0,
+        "MeanRole/271": 0,
+        "TokenRole/271": 0,
+        "whole/271": 0,
+        "span/271": 0,
+        "MeanRole/811": 0,
+        "TokenRole/811": 0,
+        "whole/811": 0,
+        "span/811": 0
+      },
+      "01": {
+        "n": 50,
+        "last": 50,
+        "MeanRole/103": 50,
+        "TokenRole/103": 50,
+        "whole/103": 0,
+        "span/103": 50,
+        "MeanRole/271": 50,
+        "TokenRole/271": 50,
+        "whole/271": 0,
+        "span/271": 50,
+        "MeanRole/811": 50,
+        "TokenRole/811": 50,
+        "whole/811": 0,
+        "span/811": 50
+      }
+    }
+  }
+}
