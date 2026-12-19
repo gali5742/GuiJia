@@ -1,0 +1,51 @@
+name: BGE locked position audit
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ["experiments/liuyao-role-probe-v01/position.py",".github/workflows/bge-role-probe-position.yml"]
+permissions:
+  contents: read
+env:
+  STUDY: experiments/liuyao-role-probe-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  assess:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: mkdir out
+      - run: python "$STUDY/position.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-position
+          path: out/position.json
+          if-no-files-found: error
+  archive:
+    needs: ["assess"]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          if git diff --cached --quiet -- "$STUDY/outputs"; then exit 0; fi
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record position-only reference and role ordering on locked questions"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
