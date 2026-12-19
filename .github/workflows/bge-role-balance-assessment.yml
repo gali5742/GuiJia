@@ -1,0 +1,79 @@
+name: BGE role-balance assessment
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ["experiments/liuyao-role-balance-v01/score.mjs","experiments/liuyao-role-balance-v01/review.py",".github/workflows/bge-role-balance-assessment.yml"]
+permissions:
+  contents: read
+  actions: read
+env:
+  STUDY: experiments/liuyao-role-balance-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  assess:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: mkdir out
+      - run: node "$STUDY/score.mjs"
+      - run: pip install numpy==2.2.6
+      - run: python "$STUDY/review.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-assessment
+          path: out/
+          if-no-files-found: error
+
+  form:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: mkdir out
+      - run: pip install playwright==1.55.0
+      - run: python -m playwright install chromium
+      - run: python "experiments/liuyao-readout-v01/product.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-form
+          path: out/
+          if-no-files-found: error
+
+
+  archive:
+    needs: ["assess","form"]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: liuyao-semantic-v013-core
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          if git diff --cached --quiet -- "$STUDY/outputs"; then exit 0; fi
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Record role-balance assessment evidence"
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com pull --rebase origin liuyao-semantic-v013-core
+          git push origin HEAD:liuyao-semantic-v013-core
