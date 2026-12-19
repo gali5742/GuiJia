@@ -178,3 +178,48 @@ for panel,n in [('test',400),('mirror',100)]:
                 passed=np.array(mirror['scores'][key])<cuts[key]['t']
                 out['agreement']=agreement(right,passed)
 write('roles',roles)
+
+# Post-unblinding, compare the same predicate across the two single-question assignments.
+# Guard the original panel decisions and diagnostic arrays against accidental drift.
+for name in ['decisions','test-roles','mirror-roles','mirror-scores']:
+    assert load_output(name)==json.loads(gzip.decompress((here/'outputs'/(name+'.json.gz')).read_bytes()))
+cal_roles=json.loads(gzip.decompress((here/'outputs/cal-roles.json.gz').read_bytes()))
+index=np.array(cal_roles['index'])
+gold=np.array(cal_roles['labels']).astype(bool)
+cal_rows=json.loads(gzip.decompress((here/'outputs/panels.json.gz').read_bytes()))['cal']
+assert [(j,span[2]) for j,row in enumerate(cal_rows) for span in row.get('roles',[])]==list(zip(index,gold))
+mirror_roles=load_output('mirror-roles')
+mirror_rows=json.loads(gzip.decompress((here/'outputs/panels.json.gz').read_bytes()))['mirror']
+assert [r['family'] for r in mirror_rows[::2]]==[r['family'] for r in data['fresh'][::8]]
+diagnostic={}
+for key,values in cal_roles['scores'].items():
+    scores=np.array(values)
+    sides=defaultdict(list)
+    for j in np.unique(index):
+        active=(index==j)&gold
+        inactive=(index==j)&~gold
+        if active.any() and inactive.any():
+            assert active.sum()==inactive.sum()==1
+            sides[cal_rows[j]['rel']].append([float(scores[inactive][0]),float(scores[active][0])])
+    calibration_pairs={rel:compare(*np.array(pairs).T) for rel,pairs in sides.items()}
+    calibration_pairs['total']=compare(*np.vstack(list(sides.values())).T)
+    swap=np.array(mirror_roles['scores'][key]).reshape(-1,2,2)
+    # In the first sentence only p is asked, in the second only q is asked.
+    first=swap[:,0,0]-swap[:,1,0]
+    second=swap[:,1,1]-swap[:,0,1]
+    offset=(swap[:,:,0]-swap[:,:,1]).mean(1)
+    response=(first+second)/2
+    order_first=swap[:,0,0]>swap[:,0,1]
+    order_second=swap[:,1,1]>swap[:,1,0]
+    assert np.array_equal(order_first&order_second,response>np.abs(offset))
+    def summarize(delta):
+        return dict(up=int((delta>0).sum()),equal=int((delta==0).sum()),mean=float(delta.mean()))
+    diagnostic[key]=dict(cal=calibration_pairs,first=summarize(first),second=summarize(second),
+        bothUp=int(((first>0)&(second>0)).sum()),net=summarize(response),
+        medianAbsOffset=float(np.median(abs(offset))),medianResponse=float(np.median(response)),
+        bothRanked=int((order_first&order_second).sum()),
+        preferFirst=int(((swap[:,:,0]>swap[:,:,1]).all(1)).sum()),
+        preferSecond=int(((swap[:,:,0]<swap[:,:,1]).all(1)).sum()),
+        byFamily=[dict(family=data['fresh'][8*i]['family'],offset=float(a),response=float(b))
+                  for i,(a,b) in enumerate(zip(offset,response))])
+write('swap',diagnostic)
