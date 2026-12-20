@@ -29,8 +29,6 @@ def read(split):
 
 def candidates(split):
     data=read(split)
-    sample=next(iter(data.values()))
-    print('format',list(sample),str(sample.get('sys-usr'))[:45],list(sample['messages' if 'messages' in sample else 'message'][0]))
     for dialog,item in data.items():
         speaker=item['sys-usr']
         if isinstance(speaker,str):
