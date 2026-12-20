@@ -9,10 +9,10 @@ for (const file of ['yi-geng-r45/score.mjs', 'stem-combination-functions-r46/sco
     'mediation-evidence-r51/verify.mjs', 'clash-paths-r52/verify.mjs',
     'combinations-clashes-r53/verify.mjs', 'multiple-remedies-r54/verify.mjs',
     'period-transitions-r55/verify.mjs', 'counter-intervention-r56/verify.mjs',
-    'food-control-r57/verify.mjs']) {
+    'food-control-r57/verify.mjs', 'control-mediation-r58/verify.mjs']) {
     const { status, error } = spawnSync(process.execPath, [fileURLToPath(new URL(file, import.meta.url)), ...transcript],
         { stdio: 'inherit' });
     if (error) throw error;
     if (status !== 0) process.exit(status ?? 1);
 }
-console.log('R45–R57 offline research checks passed.');
+console.log('R45–R58 offline research checks passed.');
