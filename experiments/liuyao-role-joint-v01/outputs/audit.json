@@ -1,0 +1,1098 @@
+{
+  "material": {
+    "train": {
+      "rows": 1200,
+      "distinct": 1200,
+      "overlaps": {
+        "cal": 0,
+        "fresh": 0,
+        "hist": 0,
+        "phrasing": 0
+      }
+    },
+    "cal": {
+      "rows": 300,
+      "distinct": 300,
+      "overlaps": {
+        "train": 0,
+        "fresh": 0,
+        "hist": 0,
+        "phrasing": 37
+      }
+    },
+    "fresh": {
+      "rows": 760,
+      "distinct": 760,
+      "overlaps": {
+        "train": 0,
+        "cal": 0,
+        "hist": 0,
+        "phrasing": 0
+      }
+    },
+    "hist": {
+      "rows": 6070,
+      "distinct": 5740,
+      "overlaps": {
+        "train": 0,
+        "cal": 0,
+        "fresh": 0,
+        "phrasing": 80
+      }
+    },
+    "phrasing": {
+      "rows": 5600,
+      "distinct": 4960,
+      "overlaps": {
+        "train": 0,
+        "cal": 37,
+        "fresh": 0,
+        "hist": 80
+      }
+    }
+  },
+  "history": {
+    "early": {
+      "base": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 514,
+        "release": 1034
+      },
+      "T0/103": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 488,
+        "release": 1057
+      },
+      "T0/271": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 488,
+        "release": 1058
+      },
+      "T0/811": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 488,
+        "release": 1058
+      },
+      "Token/103": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 332,
+        "release": 833
+      },
+      "TokenRole/103": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 345,
+        "release": 857
+      },
+      "Rotated/103": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 342,
+        "release": 863
+      },
+      "Paired/103": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 339,
+        "release": 861
+      },
+      "Token/271": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 375,
+        "release": 918
+      },
+      "TokenRole/271": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 339,
+        "release": 857
+      },
+      "Rotated/271": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 348,
+        "release": 881
+      },
+      "Paired/271": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 344,
+        "release": 877
+      },
+      "Token/811": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 345,
+        "release": 865
+      },
+      "TokenRole/811": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 325,
+        "release": 832
+      },
+      "Rotated/811": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 329,
+        "release": 842
+      },
+      "Paired/811": {
+        "multi": 1416,
+        "single": 1894,
+        "miss": 334,
+        "release": 858
+      }
+    },
+    "objectives": {
+      "base": {
+        "multi": 350,
+        "single": 350,
+        "miss": 152,
+        "release": 216
+      },
+      "T0/103": {
+        "multi": 350,
+        "single": 350,
+        "miss": 145,
+        "release": 207
+      },
+      "T0/271": {
+        "multi": 350,
+        "single": 350,
+        "miss": 145,
+        "release": 207
+      },
+      "T0/811": {
+        "multi": 350,
+        "single": 350,
+        "miss": 145,
+        "release": 207
+      },
+      "Token/103": {
+        "multi": 350,
+        "single": 350,
+        "miss": 151,
+        "release": 221
+      },
+      "TokenRole/103": {
+        "multi": 350,
+        "single": 350,
+        "miss": 167,
+        "release": 235
+      },
+      "Rotated/103": {
+        "multi": 350,
+        "single": 350,
+        "miss": 174,
+        "release": 244
+      },
+      "Paired/103": {
+        "multi": 350,
+        "single": 350,
+        "miss": 173,
+        "release": 246
+      },
+      "Token/271": {
+        "multi": 350,
+        "single": 350,
+        "miss": 171,
+        "release": 242
+      },
+      "TokenRole/271": {
+        "multi": 350,
+        "single": 350,
+        "miss": 164,
+        "release": 234
+      },
+      "Rotated/271": {
+        "multi": 350,
+        "single": 350,
+        "miss": 176,
+        "release": 245
+      },
+      "Paired/271": {
+        "multi": 350,
+        "single": 350,
+        "miss": 176,
+        "release": 245
+      },
+      "Token/811": {
+        "multi": 350,
+        "single": 350,
+        "miss": 147,
+        "release": 222
+      },
+      "TokenRole/811": {
+        "multi": 350,
+        "single": 350,
+        "miss": 158,
+        "release": 231
+      },
+      "Rotated/811": {
+        "multi": 350,
+        "single": 350,
+        "miss": 166,
+        "release": 233
+      },
+      "Paired/811": {
+        "multi": 350,
+        "single": 350,
+        "miss": 168,
+        "release": 235
+      }
+    },
+    "balance": {
+      "base": {
+        "multi": 370,
+        "single": 370,
+        "miss": 102,
+        "release": 146
+      },
+      "T0/103": {
+        "multi": 370,
+        "single": 370,
+        "miss": 48,
+        "release": 134
+      },
+      "T0/271": {
+        "multi": 370,
+        "single": 370,
+        "miss": 48,
+        "release": 134
+      },
+      "T0/811": {
+        "multi": 370,
+        "single": 370,
+        "miss": 48,
+        "release": 134
+      },
+      "Token/103": {
+        "multi": 370,
+        "single": 370,
+        "miss": 40,
+        "release": 119
+      },
+      "TokenRole/103": {
+        "multi": 370,
+        "single": 370,
+        "miss": 46,
+        "release": 128
+      },
+      "Rotated/103": {
+        "multi": 370,
+        "single": 370,
+        "miss": 45,
+        "release": 128
+      },
+      "Paired/103": {
+        "multi": 370,
+        "single": 370,
+        "miss": 45,
+        "release": 127
+      },
+      "Token/271": {
+        "multi": 370,
+        "single": 370,
+        "miss": 52,
+        "release": 136
+      },
+      "TokenRole/271": {
+        "multi": 370,
+        "single": 370,
+        "miss": 41,
+        "release": 125
+      },
+      "Rotated/271": {
+        "multi": 370,
+        "single": 370,
+        "miss": 46,
+        "release": 133
+      },
+      "Paired/271": {
+        "multi": 370,
+        "single": 370,
+        "miss": 47,
+        "release": 133
+      },
+      "Token/811": {
+        "multi": 370,
+        "single": 370,
+        "miss": 46,
+        "release": 125
+      },
+      "TokenRole/811": {
+        "multi": 370,
+        "single": 370,
+        "miss": 42,
+        "release": 125
+      },
+      "Rotated/811": {
+        "multi": 370,
+        "single": 370,
+        "miss": 46,
+        "release": 125
+      },
+      "Paired/811": {
+        "multi": 370,
+        "single": 370,
+        "miss": 46,
+        "release": 126
+      }
+    },
+    "probe": {
+      "base": {
+        "multi": 280,
+        "single": 280,
+        "miss": 64,
+        "release": 108
+      },
+      "T0/103": {
+        "multi": 280,
+        "single": 280,
+        "miss": 60,
+        "release": 117
+      },
+      "T0/271": {
+        "multi": 280,
+        "single": 280,
+        "miss": 60,
+        "release": 117
+      },
+      "T0/811": {
+        "multi": 280,
+        "single": 280,
+        "miss": 60,
+        "release": 117
+      },
+      "Token/103": {
+        "multi": 280,
+        "single": 280,
+        "miss": 43,
+        "release": 70
+      },
+      "TokenRole/103": {
+        "multi": 280,
+        "single": 280,
+        "miss": 52,
+        "release": 77
+      },
+      "Rotated/103": {
+        "multi": 280,
+        "single": 280,
+        "miss": 50,
+        "release": 78
+      },
+      "Paired/103": {
+        "multi": 280,
+        "single": 280,
+        "miss": 51,
+        "release": 78
+      },
+      "Token/271": {
+        "multi": 280,
+        "single": 280,
+        "miss": 55,
+        "release": 85
+      },
+      "TokenRole/271": {
+        "multi": 280,
+        "single": 280,
+        "miss": 46,
+        "release": 75
+      },
+      "Rotated/271": {
+        "multi": 280,
+        "single": 280,
+        "miss": 48,
+        "release": 76
+      },
+      "Paired/271": {
+        "multi": 280,
+        "single": 280,
+        "miss": 49,
+        "release": 77
+      },
+      "Token/811": {
+        "multi": 280,
+        "single": 280,
+        "miss": 45,
+        "release": 75
+      },
+      "TokenRole/811": {
+        "multi": 280,
+        "single": 280,
+        "miss": 47,
+        "release": 77
+      },
+      "Rotated/811": {
+        "multi": 280,
+        "single": 280,
+        "miss": 46,
+        "release": 75
+      },
+      "Paired/811": {
+        "multi": 280,
+        "single": 280,
+        "miss": 50,
+        "release": 76
+      }
+    },
+    "position": {
+      "base": {
+        "multi": 380,
+        "single": 380,
+        "miss": 106,
+        "release": 153
+      },
+      "T0/103": {
+        "multi": 380,
+        "single": 380,
+        "miss": 122,
+        "release": 167
+      },
+      "T0/271": {
+        "multi": 380,
+        "single": 380,
+        "miss": 122,
+        "release": 167
+      },
+      "T0/811": {
+        "multi": 380,
+        "single": 380,
+        "miss": 122,
+        "release": 167
+      },
+      "Token/103": {
+        "multi": 380,
+        "single": 380,
+        "miss": 80,
+        "release": 86
+      },
+      "TokenRole/103": {
+        "multi": 380,
+        "single": 380,
+        "miss": 84,
+        "release": 97
+      },
+      "Rotated/103": {
+        "multi": 380,
+        "single": 380,
+        "miss": 87,
+        "release": 101
+      },
+      "Paired/103": {
+        "multi": 380,
+        "single": 380,
+        "miss": 92,
+        "release": 101
+      },
+      "Token/271": {
+        "multi": 380,
+        "single": 380,
+        "miss": 97,
+        "release": 99
+      },
+      "TokenRole/271": {
+        "multi": 380,
+        "single": 380,
+        "miss": 89,
+        "release": 94
+      },
+      "Rotated/271": {
+        "multi": 380,
+        "single": 380,
+        "miss": 92,
+        "release": 107
+      },
+      "Paired/271": {
+        "multi": 380,
+        "single": 380,
+        "miss": 90,
+        "release": 102
+      },
+      "Token/811": {
+        "multi": 380,
+        "single": 380,
+        "miss": 87,
+        "release": 92
+      },
+      "TokenRole/811": {
+        "multi": 380,
+        "single": 380,
+        "miss": 89,
+        "release": 103
+      },
+      "Rotated/811": {
+        "multi": 380,
+        "single": 380,
+        "miss": 87,
+        "release": 103
+      },
+      "Paired/811": {
+        "multi": 380,
+        "single": 380,
+        "miss": 91,
+        "release": 106
+      }
+    }
+  },
+  "fresh": {
+    "assume": {
+      "TokenRole/103": {
+        "pairs": 160,
+        "ranked": 158,
+        "roles": 81,
+        "globalAction": 100,
+        "autoMiss": 24,
+        "autoRelease": 121,
+        "autoBoth": 97,
+        "directMiss": 33,
+        "directRelease": 154,
+        "directBoth": 121,
+        "defaultDirectMiss": 51,
+        "defaultDirectRelease": 157,
+        "defaultDirectBoth": 106
+      },
+      "Rotated/103": {
+        "pairs": 160,
+        "ranked": 158,
+        "roles": 83,
+        "globalAction": 108,
+        "autoMiss": 23,
+        "autoRelease": 111,
+        "autoBoth": 88,
+        "directMiss": 32,
+        "directRelease": 152,
+        "directBoth": 120,
+        "defaultDirectMiss": 49,
+        "defaultDirectRelease": 156,
+        "defaultDirectBoth": 107
+      },
+      "Paired/103": {
+        "pairs": 160,
+        "ranked": 158,
+        "roles": 83,
+        "globalAction": 108,
+        "autoMiss": 23,
+        "autoRelease": 111,
+        "autoBoth": 88,
+        "directMiss": 33,
+        "directRelease": 152,
+        "directBoth": 119,
+        "defaultDirectMiss": 51,
+        "defaultDirectRelease": 156,
+        "defaultDirectBoth": 105
+      },
+      "TokenRole/271": {
+        "pairs": 160,
+        "ranked": 159,
+        "roles": 65,
+        "globalAction": 103,
+        "autoMiss": 22,
+        "autoRelease": 117,
+        "autoBoth": 95,
+        "directMiss": 13,
+        "directRelease": 136,
+        "directBoth": 123,
+        "defaultDirectMiss": 52,
+        "defaultDirectRelease": 159,
+        "defaultDirectBoth": 107
+      },
+      "Rotated/271": {
+        "pairs": 160,
+        "ranked": 159,
+        "roles": 77,
+        "globalAction": 101,
+        "autoMiss": 22,
+        "autoRelease": 119,
+        "autoBoth": 97,
+        "directMiss": 28,
+        "directRelease": 145,
+        "directBoth": 117,
+        "defaultDirectMiss": 59,
+        "defaultDirectRelease": 158,
+        "defaultDirectBoth": 99
+      },
+      "Paired/271": {
+        "pairs": 160,
+        "ranked": 159,
+        "roles": 74,
+        "globalAction": 100,
+        "autoMiss": 22,
+        "autoRelease": 119,
+        "autoBoth": 97,
+        "directMiss": 28,
+        "directRelease": 147,
+        "directBoth": 119,
+        "defaultDirectMiss": 60,
+        "defaultDirectRelease": 158,
+        "defaultDirectBoth": 98
+      },
+      "TokenRole/811": {
+        "pairs": 160,
+        "ranked": 158,
+        "roles": 63,
+        "globalAction": 103,
+        "autoMiss": 23,
+        "autoRelease": 117,
+        "autoBoth": 94,
+        "directMiss": 20,
+        "directRelease": 146,
+        "directBoth": 126,
+        "defaultDirectMiss": 58,
+        "defaultDirectRelease": 158,
+        "defaultDirectBoth": 100
+      },
+      "Rotated/811": {
+        "pairs": 160,
+        "ranked": 159,
+        "roles": 79,
+        "globalAction": 101,
+        "autoMiss": 24,
+        "autoRelease": 115,
+        "autoBoth": 91,
+        "directMiss": 31,
+        "directRelease": 148,
+        "directBoth": 117,
+        "defaultDirectMiss": 53,
+        "defaultDirectRelease": 157,
+        "defaultDirectBoth": 104
+      },
+      "Paired/811": {
+        "pairs": 160,
+        "ranked": 159,
+        "roles": 73,
+        "globalAction": 102,
+        "autoMiss": 24,
+        "autoRelease": 118,
+        "autoBoth": 94,
+        "directMiss": 31,
+        "directRelease": 149,
+        "directBoth": 118,
+        "defaultDirectMiss": 62,
+        "defaultDirectRelease": 157,
+        "defaultDirectBoth": 95
+      }
+    },
+    "exclude": {
+      "TokenRole/103": {
+        "pairs": 160,
+        "ranked": 92,
+        "roles": 5,
+        "globalAction": 9,
+        "autoMiss": 11,
+        "autoRelease": 22,
+        "autoBoth": 11,
+        "directMiss": 28,
+        "directRelease": 35,
+        "directBoth": 9,
+        "defaultDirectMiss": 40,
+        "defaultDirectRelease": 55,
+        "defaultDirectBoth": 17
+      },
+      "Rotated/103": {
+        "pairs": 160,
+        "ranked": 95,
+        "roles": 5,
+        "globalAction": 7,
+        "autoMiss": 11,
+        "autoRelease": 21,
+        "autoBoth": 10,
+        "directMiss": 29,
+        "directRelease": 37,
+        "directBoth": 8,
+        "defaultDirectMiss": 45,
+        "defaultDirectRelease": 58,
+        "defaultDirectBoth": 15
+      },
+      "Paired/103": {
+        "pairs": 160,
+        "ranked": 95,
+        "roles": 4,
+        "globalAction": 8,
+        "autoMiss": 11,
+        "autoRelease": 21,
+        "autoBoth": 10,
+        "directMiss": 28,
+        "directRelease": 38,
+        "directBoth": 10,
+        "defaultDirectMiss": 45,
+        "defaultDirectRelease": 58,
+        "defaultDirectBoth": 15
+      },
+      "TokenRole/271": {
+        "pairs": 160,
+        "ranked": 88,
+        "roles": 7,
+        "globalAction": 10,
+        "autoMiss": 11,
+        "autoRelease": 17,
+        "autoBoth": 6,
+        "directMiss": 8,
+        "directRelease": 14,
+        "directBoth": 6,
+        "defaultDirectMiss": 41,
+        "defaultDirectRelease": 59,
+        "defaultDirectBoth": 19
+      },
+      "Rotated/271": {
+        "pairs": 160,
+        "ranked": 94,
+        "roles": 6,
+        "globalAction": 10,
+        "autoMiss": 12,
+        "autoRelease": 22,
+        "autoBoth": 10,
+        "directMiss": 21,
+        "directRelease": 28,
+        "directBoth": 8,
+        "defaultDirectMiss": 48,
+        "defaultDirectRelease": 59,
+        "defaultDirectBoth": 13
+      },
+      "Paired/271": {
+        "pairs": 160,
+        "ranked": 96,
+        "roles": 7,
+        "globalAction": 11,
+        "autoMiss": 12,
+        "autoRelease": 22,
+        "autoBoth": 10,
+        "directMiss": 22,
+        "directRelease": 27,
+        "directBoth": 6,
+        "defaultDirectMiss": 49,
+        "defaultDirectRelease": 65,
+        "defaultDirectBoth": 17
+      },
+      "TokenRole/811": {
+        "pairs": 160,
+        "ranked": 89,
+        "roles": 9,
+        "globalAction": 11,
+        "autoMiss": 11,
+        "autoRelease": 22,
+        "autoBoth": 11,
+        "directMiss": 15,
+        "directRelease": 24,
+        "directBoth": 9,
+        "defaultDirectMiss": 44,
+        "defaultDirectRelease": 61,
+        "defaultDirectBoth": 20
+      },
+      "Rotated/811": {
+        "pairs": 160,
+        "ranked": 94,
+        "roles": 5,
+        "globalAction": 11,
+        "autoMiss": 12,
+        "autoRelease": 22,
+        "autoBoth": 10,
+        "directMiss": 23,
+        "directRelease": 36,
+        "directBoth": 13,
+        "defaultDirectMiss": 43,
+        "defaultDirectRelease": 53,
+        "defaultDirectBoth": 11
+      },
+      "Paired/811": {
+        "pairs": 160,
+        "ranked": 93,
+        "roles": 5,
+        "globalAction": 11,
+        "autoMiss": 13,
+        "autoRelease": 23,
+        "autoBoth": 10,
+        "directMiss": 27,
+        "directRelease": 37,
+        "directBoth": 11,
+        "defaultDirectMiss": 47,
+        "defaultDirectRelease": 58,
+        "defaultDirectBoth": 13
+      }
+    }
+  },
+  "previous": {
+    "assume": {
+      "TokenRole/103": {
+        "pairs": 160,
+        "ranked": 121,
+        "roles": 26,
+        "globalAction": 7,
+        "autoMiss": 36,
+        "autoRelease": 32,
+        "autoBoth": 6,
+        "directMiss": 47,
+        "directRelease": 93,
+        "directBoth": 46,
+        "defaultDirectMiss": 74,
+        "defaultDirectRelease": 114,
+        "defaultDirectBoth": 40
+      },
+      "Rotated/103": {
+        "pairs": 160,
+        "ranked": 129,
+        "roles": 35,
+        "globalAction": 6,
+        "autoMiss": 32,
+        "autoRelease": 29,
+        "autoBoth": 7,
+        "directMiss": 45,
+        "directRelease": 82,
+        "directBoth": 38,
+        "defaultDirectMiss": 68,
+        "defaultDirectRelease": 116,
+        "defaultDirectBoth": 50
+      },
+      "Paired/103": {
+        "pairs": 160,
+        "ranked": 128,
+        "roles": 33,
+        "globalAction": 4,
+        "autoMiss": 33,
+        "autoRelease": 30,
+        "autoBoth": 7,
+        "directMiss": 43,
+        "directRelease": 80,
+        "directBoth": 37,
+        "defaultDirectMiss": 67,
+        "defaultDirectRelease": 116,
+        "defaultDirectBoth": 51
+      },
+      "TokenRole/271": {
+        "pairs": 160,
+        "ranked": 121,
+        "roles": 26,
+        "globalAction": 2,
+        "autoMiss": 37,
+        "autoRelease": 32,
+        "autoBoth": 6,
+        "directMiss": 30,
+        "directRelease": 53,
+        "directBoth": 23,
+        "defaultDirectMiss": 85,
+        "defaultDirectRelease": 124,
+        "defaultDirectBoth": 40
+      },
+      "Rotated/271": {
+        "pairs": 160,
+        "ranked": 129,
+        "roles": 23,
+        "globalAction": 6,
+        "autoMiss": 36,
+        "autoRelease": 32,
+        "autoBoth": 7,
+        "directMiss": 38,
+        "directRelease": 68,
+        "directBoth": 32,
+        "defaultDirectMiss": 79,
+        "defaultDirectRelease": 113,
+        "defaultDirectBoth": 37
+      },
+      "Paired/271": {
+        "pairs": 160,
+        "ranked": 127,
+        "roles": 27,
+        "globalAction": 3,
+        "autoMiss": 37,
+        "autoRelease": 31,
+        "autoBoth": 7,
+        "directMiss": 38,
+        "directRelease": 70,
+        "directBoth": 34,
+        "defaultDirectMiss": 80,
+        "defaultDirectRelease": 118,
+        "defaultDirectBoth": 40
+      },
+      "TokenRole/811": {
+        "pairs": 160,
+        "ranked": 118,
+        "roles": 25,
+        "globalAction": 7,
+        "autoMiss": 33,
+        "autoRelease": 35,
+        "autoBoth": 10,
+        "directMiss": 38,
+        "directRelease": 71,
+        "directBoth": 33,
+        "defaultDirectMiss": 84,
+        "defaultDirectRelease": 120,
+        "defaultDirectBoth": 38
+      },
+      "Rotated/811": {
+        "pairs": 160,
+        "ranked": 123,
+        "roles": 25,
+        "globalAction": 8,
+        "autoMiss": 34,
+        "autoRelease": 35,
+        "autoBoth": 9,
+        "directMiss": 41,
+        "directRelease": 75,
+        "directBoth": 35,
+        "defaultDirectMiss": 73,
+        "defaultDirectRelease": 109,
+        "defaultDirectBoth": 38
+      },
+      "Paired/811": {
+        "pairs": 160,
+        "ranked": 122,
+        "roles": 28,
+        "globalAction": 7,
+        "autoMiss": 34,
+        "autoRelease": 35,
+        "autoBoth": 9,
+        "directMiss": 45,
+        "directRelease": 79,
+        "directBoth": 34,
+        "defaultDirectMiss": 76,
+        "defaultDirectRelease": 118,
+        "defaultDirectBoth": 44
+      }
+    },
+    "exclude": {
+      "TokenRole/103": {
+        "pairs": 160,
+        "ranked": 120,
+        "roles": 10,
+        "globalAction": 11,
+        "autoMiss": 21,
+        "autoRelease": 29,
+        "autoBoth": 8,
+        "directMiss": 69,
+        "directRelease": 71,
+        "directBoth": 7,
+        "defaultDirectMiss": 91,
+        "defaultDirectRelease": 93,
+        "defaultDirectBoth": 11
+      },
+      "Rotated/103": {
+        "pairs": 160,
+        "ranked": 117,
+        "roles": 9,
+        "globalAction": 10,
+        "autoMiss": 18,
+        "autoRelease": 27,
+        "autoBoth": 9,
+        "directMiss": 59,
+        "directRelease": 57,
+        "directBoth": 6,
+        "defaultDirectMiss": 90,
+        "defaultDirectRelease": 92,
+        "defaultDirectBoth": 12
+      },
+      "Paired/103": {
+        "pairs": 160,
+        "ranked": 117,
+        "roles": 15,
+        "globalAction": 11,
+        "autoMiss": 19,
+        "autoRelease": 28,
+        "autoBoth": 9,
+        "directMiss": 54,
+        "directRelease": 58,
+        "directBoth": 6,
+        "defaultDirectMiss": 90,
+        "defaultDirectRelease": 100,
+        "defaultDirectBoth": 18
+      },
+      "TokenRole/271": {
+        "pairs": 160,
+        "ranked": 119,
+        "roles": 8,
+        "globalAction": 9,
+        "autoMiss": 20,
+        "autoRelease": 28,
+        "autoBoth": 9,
+        "directMiss": 35,
+        "directRelease": 35,
+        "directBoth": 5,
+        "defaultDirectMiss": 95,
+        "defaultDirectRelease": 98,
+        "defaultDirectBoth": 11
+      },
+      "Rotated/271": {
+        "pairs": 160,
+        "ranked": 118,
+        "roles": 8,
+        "globalAction": 11,
+        "autoMiss": 23,
+        "autoRelease": 31,
+        "autoBoth": 8,
+        "directMiss": 49,
+        "directRelease": 51,
+        "directBoth": 7,
+        "defaultDirectMiss": 92,
+        "defaultDirectRelease": 93,
+        "defaultDirectBoth": 11
+      },
+      "Paired/271": {
+        "pairs": 160,
+        "ranked": 117,
+        "roles": 12,
+        "globalAction": 13,
+        "autoMiss": 23,
+        "autoRelease": 30,
+        "autoBoth": 7,
+        "directMiss": 54,
+        "directRelease": 55,
+        "directBoth": 4,
+        "defaultDirectMiss": 93,
+        "defaultDirectRelease": 101,
+        "defaultDirectBoth": 15
+      },
+      "TokenRole/811": {
+        "pairs": 160,
+        "ranked": 118,
+        "roles": 12,
+        "globalAction": 8,
+        "autoMiss": 22,
+        "autoRelease": 27,
+        "autoBoth": 9,
+        "directMiss": 52,
+        "directRelease": 57,
+        "directBoth": 10,
+        "defaultDirectMiss": 99,
+        "defaultDirectRelease": 105,
+        "defaultDirectBoth": 14
+      },
+      "Rotated/811": {
+        "pairs": 160,
+        "ranked": 116,
+        "roles": 12,
+        "globalAction": 7,
+        "autoMiss": 22,
+        "autoRelease": 30,
+        "autoBoth": 8,
+        "directMiss": 57,
+        "directRelease": 64,
+        "directBoth": 9,
+        "defaultDirectMiss": 85,
+        "defaultDirectRelease": 92,
+        "defaultDirectBoth": 14
+      },
+      "Paired/811": {
+        "pairs": 160,
+        "ranked": 117,
+        "roles": 11,
+        "globalAction": 7,
+        "autoMiss": 22,
+        "autoRelease": 30,
+        "autoBoth": 8,
+        "directMiss": 58,
+        "directRelease": 66,
+        "directBoth": 10,
+        "defaultDirectMiss": 95,
+        "defaultDirectRelease": 102,
+        "defaultDirectBoth": 15
+      }
+    }
+  }
+}
