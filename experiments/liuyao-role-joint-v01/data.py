@@ -117,8 +117,12 @@ def paired(rows):
                 assert phrases(s)==phrases(m)
             total+=1
     return total
-pairs={p:paired(panels[p]) for p in ['train','cal','test','written']}
-assert pairs==dict(train=225,cal=62,test=320,written=20)
+pairs={p:paired(panels[p]) for p in ['train','test','written']}
+# Calibration has three rows per family. Only the first two form a complete pair.
+cal=panels['cal']
+assert len(cal)==300 and all(len({r['family'] for r in cal[i:i+3]})==1 for i in range(0,300,3))
+pairs['cal']=paired([r for i,r in enumerate(cal) if i%3!=2])
+assert pairs==dict(train=225,cal=50,test=320,written=20)
 assert all(len({r['family'] for r in panels[p]} & {r['family'] for r in panels[q]})==0
            for p,q in [('train','cal'),('train','test'),('cal','test')])
 payload=json.dumps(panels,ensure_ascii=False,separators=(',',':')).encode()
