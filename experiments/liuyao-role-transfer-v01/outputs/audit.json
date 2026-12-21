@@ -1,0 +1,342 @@
+{
+  "decisions": 191667,
+  "bounds": {
+    "top2": {
+      "onlyOne": 360,
+      "falseStops": 598,
+      "forcedFalse": 398,
+      "onlyMain": 297,
+      "onlyOther": 101,
+      "stops": 821,
+      "forcedStop": 441
+    },
+    "rank2": {
+      "onlyOne": 392,
+      "falseStops": 664,
+      "forcedFalse": 460,
+      "onlyMain": 369,
+      "onlyOther": 91,
+      "stops": 812,
+      "forcedStop": 455
+    },
+    "top4": {
+      "onlyOne": 82,
+      "falseStops": 811,
+      "forcedFalse": 99,
+      "onlyMain": 78,
+      "onlyOther": 21,
+      "stops": 912,
+      "forcedStop": 92
+    },
+    "links": {
+      "onlyOne": 124,
+      "falseStops": 763,
+      "forcedFalse": 172,
+      "onlyMain": 145,
+      "onlyOther": 27,
+      "stops": 886,
+      "forcedStop": 122
+    },
+    "near": {
+      "onlyOne": 124,
+      "falseStops": 576,
+      "forcedFalse": 98,
+      "onlyMain": 79,
+      "onlyOther": 19,
+      "stops": 818,
+      "forcedStop": 92
+    }
+  },
+  "crossed": {
+    "能否/base": [
+      {
+        "flip": 20,
+        "correct": 0,
+        "reverse": 10,
+        "allFour": 0,
+        "allEight": 0,
+        "ordered": 20,
+        "oracle": 3
+      },
+      {
+        "flip": 20,
+        "correct": 0,
+        "reverse": 10,
+        "allFour": 0,
+        "allEight": 0,
+        "ordered": 20,
+        "oracle": 3
+      },
+      {
+        "flip": 20,
+        "correct": 0,
+        "reverse": 10,
+        "allFour": 0,
+        "allEight": 0,
+        "ordered": 20,
+        "oracle": 3
+      }
+    ],
+    "能否/T0": [
+      {
+        "flip": 38,
+        "correct": 21,
+        "reverse": 0,
+        "allFour": 21,
+        "allEight": 17,
+        "ordered": 158,
+        "oracle": 30
+      },
+      {
+        "flip": 38,
+        "correct": 21,
+        "reverse": 0,
+        "allFour": 21,
+        "allEight": 17,
+        "ordered": 158,
+        "oracle": 30
+      },
+      {
+        "flip": 38,
+        "correct": 21,
+        "reverse": 0,
+        "allFour": 21,
+        "allEight": 17,
+        "ordered": 158,
+        "oracle": 30
+      }
+    ],
+    "能否/count": [
+      {
+        "flip": 31,
+        "correct": 30,
+        "reverse": 0,
+        "allFour": 30,
+        "allEight": 8,
+        "ordered": 160,
+        "oracle": 55
+      },
+      {
+        "flip": 25,
+        "correct": 18,
+        "reverse": 0,
+        "allFour": 18,
+        "allEight": 4,
+        "ordered": 160,
+        "oracle": 56
+      },
+      {
+        "flip": 33,
+        "correct": 22,
+        "reverse": 0,
+        "allFour": 22,
+        "allEight": 4,
+        "ordered": 160,
+        "oracle": 52
+      }
+    ],
+    "能否/span": [
+      {
+        "flip": 14,
+        "correct": 14,
+        "reverse": 0,
+        "allFour": 14,
+        "allEight": 8,
+        "ordered": 124,
+        "oracle": 21
+      },
+      {
+        "flip": 14,
+        "correct": 10,
+        "reverse": 0,
+        "allFour": 10,
+        "allEight": 7,
+        "ordered": 138,
+        "oracle": 22
+      },
+      {
+        "flip": 14,
+        "correct": 14,
+        "reverse": 1,
+        "allFour": 14,
+        "allEight": 6,
+        "ordered": 128,
+        "oracle": 19
+      }
+    ],
+    "能否/near": [
+      {
+        "flip": 25,
+        "correct": 24,
+        "reverse": 3,
+        "allFour": 19,
+        "allEight": 7,
+        "ordered": 124,
+        "oracle": 34
+      },
+      {
+        "flip": 27,
+        "correct": 18,
+        "reverse": 4,
+        "allFour": 16,
+        "allEight": 5,
+        "ordered": 120,
+        "oracle": 35
+      },
+      {
+        "flip": 23,
+        "correct": 25,
+        "reverse": 4,
+        "allFour": 21,
+        "allEight": 9,
+        "ordered": 120,
+        "oracle": 35
+      }
+    ],
+    "能不能/base": [
+      {
+        "flip": 11,
+        "correct": 0,
+        "reverse": 5,
+        "allFour": 0,
+        "allEight": 0,
+        "ordered": 10,
+        "oracle": 3
+      },
+      {
+        "flip": 11,
+        "correct": 0,
+        "reverse": 5,
+        "allFour": 0,
+        "allEight": 0,
+        "ordered": 10,
+        "oracle": 3
+      },
+      {
+        "flip": 11,
+        "correct": 0,
+        "reverse": 5,
+        "allFour": 0,
+        "allEight": 0,
+        "ordered": 10,
+        "oracle": 3
+      }
+    ],
+    "能不能/T0": [
+      {
+        "flip": 68,
+        "correct": 7,
+        "reverse": 1,
+        "allFour": 7,
+        "allEight": 6,
+        "ordered": 134,
+        "oracle": 20
+      },
+      {
+        "flip": 68,
+        "correct": 7,
+        "reverse": 1,
+        "allFour": 7,
+        "allEight": 6,
+        "ordered": 134,
+        "oracle": 20
+      },
+      {
+        "flip": 68,
+        "correct": 7,
+        "reverse": 1,
+        "allFour": 7,
+        "allEight": 6,
+        "ordered": 134,
+        "oracle": 20
+      }
+    ],
+    "能不能/count": [
+      {
+        "flip": 49,
+        "correct": 13,
+        "reverse": 0,
+        "allFour": 13,
+        "allEight": 4,
+        "ordered": 157,
+        "oracle": 40
+      },
+      {
+        "flip": 48,
+        "correct": 12,
+        "reverse": 0,
+        "allFour": 12,
+        "allEight": 8,
+        "ordered": 158,
+        "oracle": 35
+      },
+      {
+        "flip": 49,
+        "correct": 16,
+        "reverse": 0,
+        "allFour": 16,
+        "allEight": 7,
+        "ordered": 157,
+        "oracle": 33
+      }
+    ],
+    "能不能/span": [
+      {
+        "flip": 15,
+        "correct": 10,
+        "reverse": 3,
+        "allFour": 10,
+        "allEight": 6,
+        "ordered": 111,
+        "oracle": 12
+      },
+      {
+        "flip": 19,
+        "correct": 5,
+        "reverse": 2,
+        "allFour": 5,
+        "allEight": 3,
+        "ordered": 119,
+        "oracle": 18
+      },
+      {
+        "flip": 17,
+        "correct": 7,
+        "reverse": 0,
+        "allFour": 7,
+        "allEight": 3,
+        "ordered": 114,
+        "oracle": 14
+      }
+    ],
+    "能不能/near": [
+      {
+        "flip": 28,
+        "correct": 16,
+        "reverse": 7,
+        "allFour": 14,
+        "allEight": 2,
+        "ordered": 105,
+        "oracle": 28
+      },
+      {
+        "flip": 32,
+        "correct": 13,
+        "reverse": 3,
+        "allFour": 9,
+        "allEight": 6,
+        "ordered": 111,
+        "oracle": 26
+      },
+      {
+        "flip": 30,
+        "correct": 11,
+        "reverse": 8,
+        "allFour": 9,
+        "allEight": 3,
+        "ordered": 106,
+        "oracle": 26
+      }
+    ]
+  }
+}
