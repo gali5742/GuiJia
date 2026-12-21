@@ -27,7 +27,7 @@ payload=gzip.decompress((source/'panels.json.gz').read_bytes())
 assert hashlib.sha256(payload).hexdigest()==manifest['panels']
 panels=json.loads(payload)
 alignment=json.loads(gzip.decompress((source/'alignment.json.gz').read_bytes()))
-tokens=np.memmap('cache/tokens.bin',mode='r',dtype='<f4',shape=(manifest['tokens'],512))
+tokens=np.memmap('cache/cache/tokens.bin',mode='r',dtype='<f4',shape=(manifest['tokens'],512))
 lookup=defaultdict(list)
 for panel,identity,start,n,marks in alignment:
     assert panels[panel][len(lookup[panel])]['id']==identity
