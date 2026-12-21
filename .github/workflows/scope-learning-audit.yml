@@ -1,0 +1,31 @@
+name: Scope learning independent audit
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ["experiments/liuyao-scope-learning-v01/audit.mjs","experiments/liuyao-scope-learning-v01/outputs/**",".github/workflows/scope-learning-audit.yml"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          d=experiments/liuyao-scope-learning-v01
+          node "$d/audit.mjs"
+          pip install -q numpy==2.2.6
+          mkdir proof
+          cp "$d"/outputs/{scores.json.gz,routing.json.gz} proof/
+          OPENBLAS_NUM_THREADS=1 python "$d/analysis.py"
+          for name in means.json metrics.json families.json.gz contrasts.json; do
+            cmp "proof/$name" "$d/outputs/$name"
+          done
