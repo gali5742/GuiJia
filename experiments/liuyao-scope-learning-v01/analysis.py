@@ -26,6 +26,17 @@ def average(records):
     return {k:r([z[k] for z in records][0]) if len(records)==1 else r(mean([z[k] for z in records])) for k in records[0]}
 def armkey(k):return k.split('/')[0]
 
+# The immutable role cut is a logit. Check a probability-space tie-break separately.
+def sigmoid(x):
+    return 1/(1+np.exp(-x))
+def probability_cut(pair):
+    z=sigmoid(np.array(pair).reshape(-1,3,2))
+    def objective(t):
+        ok=((z>=t)==np.array([[1,0],[0,1],[1,1]])).all(2)
+        return (ok[:,:2].all(1).sum(),ok.all(1).sum(),-abs(t-.5),t)
+    return float(max(objective(t) for t in np.unique(np.r_[z.flatten(),0.,.5,1.]))[-1])
+alternate={k:probability_cut(v[1]) for k,v in read(root/'cal.json.gz')['validation'].items()}
+write('sensitivity.json',alternate)
 metrics={}
 family_scores={}
 for name,by_model in scores.items():
@@ -102,9 +113,11 @@ for name,by_model in scores.items():
             def twice(x):return np.repeat(x[:,None,:],2,axis=1)
             vals.update(rank=(kept>off[...,::-1]).all(-1),
                 swap=ok[...,:2].all(-1),six=ok.all(-1),
-                swap50=((z[...,:2,:]>=.5)==gold[:2]).all((-2,-1)),
+                swapLogitHalf=((z[...,:2,:]>=.5)==gold[:2]).all((-2,-1)),
+                swap50=((z[...,:2,:]>=0)==gold[:2]).all((-2,-1)),
+                swapProb=((sigmoid(z[...,:2,:])>=alternate[k])==gold[:2]).all((-2,-1)),
                 predicate=twice(pred),position=twice(same&~pred),
-                keepDrift=np.abs(both-kept).mean(-1),
+                keepDrift=np.abs(sigmoid(both)-sigmoid(kept)).mean(-1),keepLogitDrift=np.abs(both-kept).mean(-1),
                 keepFlip=((both>=t)!=(kept>=t)).mean(-1),
                 addedUp=(both>off).mean(-1),
                 main=(kept>=t).mean(-1),excluded=(off>=t).mean(-1),

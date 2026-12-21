@@ -46,8 +46,8 @@ with torch.inference_mode():
                 change=v[f]-u[f]
                 drift=v[1-f]-u[1-f]
                 p,q=1/(1+np.exp(-np.array([u,v])))
-                ok=(p[f]<cut and p[1-f]>=cut and q.min()>=cut)
-                data[kind].append([abs(p[1-f]-q[1-f]),(p[1-f]>=cut)!=(q[1-f]>=cut),
+                ok=(u[f]<cut and u[1-f]>=cut and min(v)>=cut)
+                data[kind].append([abs(p[1-f]-q[1-f]),(u[1-f]>=cut)!=(v[1-f]>=cut),
                                    change>drift,change>0,ok])
         stats[k]={name:np.mean(rows,axis=0).tolist() for name,rows in data.items()}
 emit('local.json.gz',dict(indices=which,logits=records))
