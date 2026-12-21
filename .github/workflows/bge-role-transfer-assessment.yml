@@ -1,0 +1,91 @@
+name: BGE role-transfer assessment
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ["experiments/liuyao-role-transfer-v01/route.mjs","experiments/liuyao-role-transfer-v01/evaluate.py","experiments/liuyao-role-transfer-v01/report.py",".github/workflows/bge-role-transfer-assessment.yml"]
+permissions:
+  contents: read
+  actions: read
+env:
+  STUDY: experiments/liuyao-role-transfer-v01
+  OMP_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  assess:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: mkdir out proof
+      - name: Load sealed token tensors
+        id: lock
+        run: |
+          python -c "import json,os; print('run='+json.load(open(os.environ['STUDY']+'/outputs/snapshot.json'))['run'])" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: frozen-tokens
+          run-id: ${{ steps.lock.outputs.run }}
+          github-token: ${{ github.token }}
+          path: cache
+      - run: pip install -q numpy==2.2.6
+      - run: pip install -q torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+      - run: python "$STUDY/data.py"
+      - run: python "$STUDY/evaluate.py"
+      - run: node "$STUDY/route.mjs"
+      - run: python "$STUDY/report.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-assessment
+          path: proof/
+          if-no-files-found: error
+
+  form:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: mkdir out
+      - run: pip install playwright==1.55.0
+      - run: python -m playwright install chromium
+      - run: python "experiments/liuyao-readout-v01/product.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-form
+          path: out/
+          if-no-files-found: error
+
+
+  archive:
+    needs: ["assess","form"]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          path: ${{ runner.temp }}/evidence
+          merge-multiple: true
+      - run: |
+          mkdir -p "$STUDY/outputs"
+          cp "$RUNNER_TEMP/evidence/"* "$STUDY/outputs/"
+          git add -f -- "$STUDY/outputs"
+          if git diff --cached --quiet -- "$STUDY/outputs"; then exit 0; fi
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Archive frozen transfer diagnostics and form regression"
+          git push origin HEAD:liuyao-semantic-v013-core
