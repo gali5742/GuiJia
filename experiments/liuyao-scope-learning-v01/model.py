@@ -146,6 +146,7 @@ def fit():
             opt=torch.optim.Adam(model.parameters(),lr=.001)
             x,u,regions,targets=extra['local' if arm[0]=='L' else 'broad']
             total=torch.zeros(5)
+            empty=0
             for i,j in zip(torch.from_numpy(old_order),torch.from_numpy(more),strict=True):
                 scores,h=model(a[i],w[i])
                 more_scores,mh=model(x[j],u[j])
@@ -157,7 +158,12 @@ def fit():
                 labels=ry[select]
                 pred=model.roles(h,mapping[ri[select]],rg[select])
                 ce=F.binary_cross_entropy_with_logits(pred,labels,reduction='none')
-                old_loss=torch.stack([ce[labels==v].mean() for v in (0,1) if (labels==v).any()]).mean()
+                # Some archived families have no role annotations. Keep their count supervision.
+                if labels.numel()==0:
+                    old_loss=scores.new_zeros(())
+                    empty+=1
+                else:
+                    old_loss=torch.stack([ce[labels==v].mean() for v in (0,1) if (labels==v).any()]).mean()
                 z=model.role(torch.bmm(regions[j],mh.tanh())).squeeze(-1)
                 points=F.binary_cross_entropy_with_logits(z,targets[j])
                 bind,local=paired(z.reshape(-1,3,2))
@@ -168,7 +174,7 @@ def fit():
                 total+=torch.stack([count,old_loss,points,bind,local]).detach()
             assert torch.isfinite(total).all()
             states[key]=model.state_dict()
-            records[key]=dict(order=orderhash,mean=(total/900).tolist())
+            records[key]=dict(order=orderhash,empty=empty,mean=(total/900).tolist())
             print(key,records[key],flush=True)
     torch.save(states,out/'heads.pt')
     return records
