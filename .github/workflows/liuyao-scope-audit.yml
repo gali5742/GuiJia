@@ -1,0 +1,28 @@
+name: Scope evidence audit
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths:
+      - 'experiments/liuyao-scope-v01/audit.mjs'
+      - 'experiments/liuyao-scope-v01/outputs/**'
+      - '.github/workflows/liuyao-scope-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: |
+          study=experiments/liuyao-scope-v01
+          node "$study/audit.mjs"
+          mkdir proof
+          cp "$study"/outputs/{transfer.json.gz,replay.json} proof/
+          node "$study/report.mjs"
+          cmp "$study/outputs/summary.json" proof/summary.json
