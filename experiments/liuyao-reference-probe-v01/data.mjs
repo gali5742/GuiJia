@@ -76,8 +76,12 @@ for(const panel of ['train','test']){
 assert.equal(panels.train.length,1600);
 assert.equal(panels.test.length,6000);
 assert.equal(terms.size,160);
-const duplicate=prior.filter(s=>used.has(s));
-const material={train:1600,test:6000,overlap,duplicate:duplicate.length};
+const seen=new Set(prior);
+const reusedTrain=panels.train.filter(r=>seen.has(norm(r.text)));
+const duplicate=panels.test.filter(r=>seen.has(norm(r.text)));
+assert(reusedTrain.every(r=>r.kind==='number'));
+assert.equal(reusedTrain.length,240);
+const material={train:1600,test:6000,overlap,duplicate:duplicate.length,reusedTrain:reusedTrain.length};
 console.log(material);
 assert.equal(duplicate.length,0);
 writeFileSync('out/material.json',JSON.stringify(material));
