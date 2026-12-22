@@ -21,6 +21,8 @@ jobs:
           python-version: '3.11'
       - name: Independent checks and paired event swaps
         run: node experiments/liuyao-reference-probe-v01/audit.mjs
+      - name: Post-hoc positional checks on sealed scores
+        run: node experiments/liuyao-reference-probe-v01/relative.mjs
       - name: Recompute summary, paired intervals and manifest
         env:
           OPENBLAS_NUM_THREADS: '1'
