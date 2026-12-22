@@ -1,0 +1,33 @@
+name: Verify reference diagnostics
+on:
+  push:
+    branches: [liuyao-semantic-v013-core]
+    paths: ["experiments/liuyao-reference-probe-v01/**",".github/workflows/reference-probe-audit.yml"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Independent checks and paired event swaps
+        run: node experiments/liuyao-reference-probe-v01/audit.mjs
+      - name: Recompute summary, paired intervals and manifest
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          pip install -q numpy==2.2.6
+          d=experiments/liuyao-reference-probe-v01
+          mkdir proof
+          cp "$d"/outputs/{scores.json.gz,route.json.gz,probes.json.gz,lock.json} proof/
+          python "$d/analysis.py"
+          for name in summary.json intervals.json manifest.json; do cmp "proof/$name" "$d/outputs/$name"; done
