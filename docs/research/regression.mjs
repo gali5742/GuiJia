@@ -14,10 +14,11 @@ for (const file of ['yi-geng-r45/score.mjs', 'stem-combination-functions-r46/sco
     'wealth-intervention-r61/verify.mjs', 'official-bridge-r62/verify.mjs',
     'multiple-seals-r63/verify.mjs', 'shared-roots-r64/verify.mjs',
     'receiving-support-r65/verify.mjs', 'theory-synthesis-r66/verify.mjs',
-    'capacity-r67/verify.mjs', 'support-paths-r68/verify.mjs']) {
+    'capacity-r67/verify.mjs', 'support-paths-r68/verify.mjs',
+    'source-collation-r69/verify.mjs']) {
     const { status, error } = spawnSync(process.execPath, [fileURLToPath(new URL(file, import.meta.url)), ...transcript],
         { stdio: 'inherit' });
     if (error) throw error;
     if (status !== 0) process.exit(status ?? 1);
 }
-console.log('R45–R68 offline research checks passed.');
+console.log('R45–R69 offline research checks passed.');
