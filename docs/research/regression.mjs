@@ -22,10 +22,10 @@ for (const file of ['yi-geng-r45/score.mjs', 'stem-combination-functions-r46/sco
     'reinforcement-r77/verify.mjs', 'role-transitions-r78/verify.mjs',
     'semantics-r79/verify.mjs', 'evidence-graph-r80/verify.mjs',
     'transfer-r81/verify.mjs', 'capability-r82/verify.mjs', 'environment-r83/verify.mjs',
-    'support-outcomes-r84/verify.mjs', 'downstream-r85/verify.mjs']) {
+    'support-outcomes-r84/verify.mjs', 'downstream-r85/verify.mjs', 'recovery-r86/verify.mjs']) {
     const { status, error } = spawnSync(process.execPath, [fileURLToPath(new URL(file, import.meta.url)), ...transcript],
         { stdio: 'inherit' });
     if (error) throw error;
     if (status !== 0) process.exit(status ?? 1);
 }
-console.log('R45–R85 offline research checks passed.');
+console.log('R45–R86 offline research checks passed.');
