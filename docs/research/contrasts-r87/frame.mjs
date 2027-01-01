@@ -23,13 +23,17 @@ export function bindings(c) {
     return [...top(c)].flatMap((a,i)=>[...top(c)].flatMap((b,j)=>
         i<j && Math.abs(stems.indexOf(a)-stems.indexOf(b))===5?[positions[i]+a+positions[j]+b]:[]));
 }
-export function structure(file,correct=true) {
+export function distinctCharts(file,correct=true) {
     const cases=new Map();
     for (const t of scan(file)) {
         const chart=(correct && corrections[t.number])||t.chart;
         if (!cases.has(chart)) cases.set(chart,[]);
         cases.get(chart).push(t.number);
     }
+    return cases;
+}
+export function structure(file,correct=true) {
+    const cases=distinctCharts(file,correct);
     const charts=[...cases.keys()];
     const pairs=[];
     for (const [i,b] of charts.entries()) for (const a of charts.slice(0,i)) {
@@ -45,7 +49,7 @@ const cue=/前造|上造|前命|前局|上命|前两|彼造|两造|二造|两命
 export function mentions(d,f) {
     const pick=(id,p)=>cue.test(p)?[{号:id,检词:p.match(cue)[0]}]:[];
     return [...scan(d).flatMap(t=>pick('D'+t.number,t.passage)),
-        ...external(f).flatMap((p,i)=>pick('F'+(i+1),p))];
+        ...(f?external(f):[]).flatMap((p,i)=>pick('F'+(i+1),p))];
 }
 if (process.argv[1] && pathToFileURL(process.argv[1]).href===import.meta.url) {
     const [, ,mode,d,f]=process.argv;
